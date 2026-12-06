@@ -1,0 +1,437 @@
+[
+  {
+    "old": "<html lang=\"en\">",
+    "new": "<html lang=\"vi\">",
+    "count": 1
+  },
+  {
+    "old": "Kage — Where stillness reveals the unseen",
+    "new": "Nexus — Nơi giá trị tìm thấy kết nối",
+    "count": 1
+  },
+  {
+    "old": "A five-chapter night walk through a Kyoto mountain temple. Charred cypress, lantern light and a vermilion moon, rendered live in WebGL.",
+    "new": "Nexus Personal Lab — khám phá, mua sắm và đấu giá trong một không gian kết nối những giá trị riêng.",
+    "count": 1
+  },
+  {
+    "old": "secret-pathways-assets/fonts.css",
+    "new": "secret-pathways-assets/fonts-local.css",
+    "count": 1
+  },
+  {
+    "old": ">KAGE<",
+    "new": ">NEXUS<",
+    "count": 2
+  },
+  {
+    "old": "HIDDEN REALMS OF KYOTO",
+    "new": "MARKETPLACE & AUCTIONS",
+    "count": 1
+  },
+  {
+    "old": ">Temples<",
+    "new": ">Khám phá<",
+    "count": 1
+  },
+  {
+    "old": ">Gardens<",
+    "new": ">Bộ sưu tập<",
+    "count": 1
+  },
+  {
+    "old": ">Rituals<",
+    "new": ">Kết nối<",
+    "count": 1
+  },
+  {
+    "old": ">Afterlight<",
+    "new": ">Bắt đầu<",
+    "count": 3
+  },
+  {
+    "old": "Chapter 00 — The Hidden Gate",
+    "new": "KHỞI ĐẦU MỘT KẾT NỐI MỚI",
+    "count": 1
+  },
+  {
+    "old": "Where stillness",
+    "new": "Giá trị riêng.",
+    "count": 1
+  },
+  {
+    "old": "reveals the",
+    "new": "Câu chuyện mới.",
+    "count": 1
+  },
+  {
+    "old": ">unseen.<",
+    "new": ">Tại Nexus.<",
+    "count": 1
+  },
+  {
+    "old": "Enter Kyoto through its quiet thresholds, where ritual, craft, and memory shape the path.",
+    "new": "Có những giá trị chỉ chờ đúng người trân trọng. Khám phá, mua sắm và đấu giá — theo cách của bạn.",
+    "count": 1
+  },
+  {
+    "old": "Scroll to enter",
+    "new": "Cuộn để khám phá",
+    "count": 1
+  },
+  {
+    "old": ">Thresholds<",
+    "new": ">Khám phá<",
+    "count": 1
+  },
+  {
+    "old": "Discover the hidden gates that open on to deeper paths.",
+    "new": "Tìm vật phẩm phù hợp với phong cách riêng.",
+    "count": 1
+  },
+  {
+    "old": ">Still Gardens<",
+    "new": ">Bộ sưu tập<",
+    "count": 2
+  },
+  {
+    "old": "Witness the courts where silence gently unfolds.",
+    "new": "Mỗi lựa chọn mở ra một câu chuyện mới.",
+    "count": 1
+  },
+  {
+    "old": ">Sacred Craft<",
+    "new": ">Đấu giá<",
+    "count": 2
+  },
+  {
+    "old": "Embrace the hands and heritage that shape devotion.",
+    "new": "Đặt giá thủ công cho điều bạn mong muốn.",
+    "count": 1
+  },
+  {
+    "old": ">Night Rituals<",
+    "new": ">Kết nối<",
+    "count": 1
+  },
+  {
+    "old": "Explore the rites that awaken when the day is done.",
+    "new": "Trao giá trị một hành trình tiếp theo.",
+    "count": 1
+  },
+  {
+    "old": "Preview: Sanmon, before the bell",
+    "new": "Xem trước không gian Nexus",
+    "count": 1
+  },
+  {
+    "old": "Sanmon — before the bell",
+    "new": "Nexus — một góc nhìn khác",
+    "count": 1
+  },
+  {
+    "old": "影の道",
+    "new": "NEXUS",
+    "count": 2
+  },
+  {
+    "old": "伽藍",
+    "new": "KHÁM PHÁ",
+    "count": 1
+  },
+  {
+    "old": "庭園",
+    "new": "TUYỂN CHỌN",
+    "count": 2
+  },
+  {
+    "old": "神事",
+    "new": "KẾT NỐI",
+    "count": 1
+  },
+  {
+    "old": "残光",
+    "new": "BẮT ĐẦU",
+    "count": 1
+  },
+  {
+    "old": "山門",
+    "new": "01",
+    "count": 3
+  },
+  {
+    "old": "参道",
+    "new": "01",
+    "count": 1
+  },
+  {
+    "old": "灯籠",
+    "new": "02",
+    "count": 2
+  },
+  {
+    "old": "月影",
+    "new": "03",
+    "count": 1
+  },
+  {
+    "old": "手業",
+    "new": "03",
+    "count": 1
+  },
+  {
+    "old": "借景",
+    "new": "02",
+    "count": 1
+  },
+  {
+    "old": "焼杉",
+    "new": "03",
+    "count": 1
+  },
+  {
+    "old": "朱月",
+    "new": "05",
+    "count": 1
+  },
+  {
+    "old": "Raising the mountain temple",
+    "new": "Đang mở không gian Nexus",
+    "count": 1
+  },
+  {
+    "old": "The Sanmon",
+    "new": "Khám phá giá trị riêng",
+    "count": 2
+  },
+  {
+    "old": "Charred cypress, worn stone, one gate left open.",
+    "new": "Mỗi vật phẩm. Một câu chuyện. Một kết nối.",
+    "count": 1
+  },
+  {
+    "old": "Kage begins where the city stops: a mountain gate of cedar burned black, standing in its own weather. The soot is not decoration. It is how a board is taught to survive a hundred rainy seasons, and the first thing this place asks you to understand.",
+    "new": "Nexus bắt đầu từ những điều bạn trân trọng: một món đồ có cá tính, một thiết kế bền với thời gian, hay một vật phẩm mang câu chuyện riêng. Khám phá những lựa chọn được kiểm duyệt trước khi niêm yết.",
+    "count": 1
+  },
+  {
+    "old": "Climb the worn steps and the worship hall lifts out of the mist, its paper screens lit from inside like a lantern the size of a house. Above the eaves a vermilion moon holds its place, patient, half hidden. Nothing here is in a hurry. Neither, for the next ninety minutes, are you.",
+    "new": "Mua trực tiếp trên Marketplace hoặc tham gia phiên đấu giá thủ công. Theo dõi đơn hàng, vận chuyển và hậu mãi trong cùng một nơi. Đây là Personal Lab: mọi thanh toán và vận chuyển đều được mô phỏng để bạn tự kiểm thử.",
+    "count": 1
+  },
+  {
+    "old": "Cross the threshold",
+    "new": "Khám phá Marketplace",
+    "count": 1
+  },
+  {
+    "old": ">Approach<",
+    "new": ">Khám phá<",
+    "count": 1
+  },
+  {
+    "old": "The long climb",
+    "new": "Những lựa chọn có cá tính",
+    "count": 1
+  },
+  {
+    "old": ">Lanterns<",
+    "new": ">Đấu giá<",
+    "count": 1
+  },
+  {
+    "old": "Lantern court",
+    "new": "Một lượt giá, một cơ hội",
+    "count": 1
+  },
+  {
+    "old": ">Moonwater<",
+    "new": ">Ký gửi<",
+    "count": 1
+  },
+  {
+    "old": "The wet court",
+    "new": "Mở hành trình tiếp theo",
+    "count": 1
+  },
+  {
+    "old": "Five chapters. Ninety minutes. One quiet mind.",
+    "new": "Tìm thấy điều bạn yêu. Kết nối theo cách riêng.",
+    "count": 1
+  },
+  {
+    "old": "Each chapter is a walk, not a lecture. You arrive at the gate, climb the steps, sit with the lantern, and leave with one thing worth keeping.",
+    "new": "Từ lần khám phá đầu tiên đến khi nhận vật phẩm, Nexus giúp bạn theo dõi từng bước. Rõ ràng về trạng thái, minh bạch trong mỗi giao dịch.",
+    "count": 1
+  },
+  {
+    "old": "The Hidden Gate",
+    "new": "Khám phá Marketplace",
+    "count": 1
+  },
+  {
+    "old": "Why a gate is a sentence, and what you agree to when you walk under one.",
+    "new": "Chọn danh mục, xem tình trạng và tìm vật phẩm bạn yêu thích.",
+    "count": 1
+  },
+  {
+    "old": "Borrowed Scenery",
+    "new": "Mua sắm an tâm",
+    "count": 1
+  },
+  {
+    "old": "Shakkei: composing with a mountain you will never own.",
+    "new": "Đọc thông tin đã kiểm duyệt, thêm vào giỏ và thanh toán mock.",
+    "count": 1
+  },
+  {
+    "old": "Charred Cypress",
+    "new": "Đấu giá thủ công",
+    "count": 1
+  },
+  {
+    "old": "Yakisugi: burning a board black so the weather will let it live.",
+    "new": "Cọc 10% giá khởi điểm, theo dõi lượt giá và thời gian còn lại.",
+    "count": 1
+  },
+  {
+    "old": "Lantern Light",
+    "new": "Trao một hành trình mới",
+    "count": 1
+  },
+  {
+    "old": "How a single ember decides the scale of everything around it.",
+    "new": "Xác minh Seller, đăng vật phẩm hoặc gửi hồ sơ ký gửi đấu giá.",
+    "count": 1
+  },
+  {
+    "old": "The Vermilion Moon",
+    "new": "Kết nối dài lâu",
+    "count": 1
+  },
+  {
+    "old": "Why the moon burns red over the valley, and what the garden does with it.",
+    "new": "Theo dõi đơn hàng và gửi yêu cầu hậu mãi trong thời hạn phù hợp.",
+    "count": 1
+  },
+  {
+    "old": "14 min",
+    "new": "01 / KHÁM PHÁ",
+    "count": 1
+  },
+  {
+    "old": "18 min",
+    "new": "02 / MUA SẮM",
+    "count": 1
+  },
+  {
+    "old": "21 min",
+    "new": "03 / ĐẤU GIÁ",
+    "count": 1
+  },
+  {
+    "old": "17 min",
+    "new": "04 / KÝ GỬI",
+    "count": 1
+  },
+  {
+    "old": "22 min",
+    "new": "05 / HẬU MÃI",
+    "count": 1
+  },
+  {
+    "old": "Chapter 04 — Afterlight",
+    "new": "MỘT HÀNH TRÌNH MỚI",
+    "count": 1
+  },
+  {
+    "old": "The gate does not close behind you. Take the walk whenever the noise gets loud — it is always the same path, and never the same light.",
+    "new": "Bộ sưu tập tiếp theo bắt đầu từ bạn. Tạo tài khoản để mua sắm, tham gia đấu giá và khám phá những kết nối mới tại Nexus.",
+    "count": 1
+  },
+  {
+    "old": "Begin the walk",
+    "new": "Tạo tài khoản Nexus",
+    "count": 1
+  },
+  {
+    "old": "A five-chapter night walk through a Kyoto mountain temple. Three illustrated garden field notes sit inside a live Three.js sanctuary.",
+    "new": "Nơi giá trị tìm thấy người trân trọng. Nexus Personal Lab là không gian thử nghiệm độc lập; giao dịch, thanh toán và vận chuyển đều là mô phỏng.",
+    "count": 1
+  },
+  {
+    "old": ">Chapters<",
+    "new": ">Khám phá<",
+    "count": 2
+  },
+  {
+    "old": ">Practice<",
+    "new": ">Hành trình<",
+    "count": 1
+  },
+  {
+    "old": ">Elsewhere<",
+    "new": ">Tài khoản<",
+    "count": 1
+  },
+  {
+    "old": "Raked gravel",
+    "new": "Hỗ trợ giao dịch",
+    "count": 1
+  },
+  {
+    "old": ">Journal<",
+    "new": ">Đăng nhập<",
+    "count": 1
+  },
+  {
+    "old": ">Field notes<",
+    "new": ">Đăng ký<",
+    "count": 1
+  },
+  {
+    "old": ">Colophon<",
+    "new": ">Về Nexus<",
+    "count": 1
+  },
+  {
+    "old": "© 2026 Kage — Kage no Michi",
+    "new": "© 2026 Nexus · Personal Lab",
+    "count": 1
+  },
+  {
+    "old": "静けさは一つの技である",
+    "new": "Nơi giá trị tìm thấy kết nối",
+    "count": 1
+  },
+  {
+    "old": "WebGL · Onest · Kyoto",
+    "new": "Nexus adaptation · Kage / ThreeUI",
+    "count": 1
+  },
+  {
+    "old": "— Still Gardens",
+    "new": "— Bộ sưu tập",
+    "count": 1
+  },
+  {
+    "old": "— Sacred Craft",
+    "new": "— Kết nối",
+    "count": 1
+  },
+  {
+    "old": ">Borrowed scenery<",
+    "new": ">Mua sắm an tâm<",
+    "count": 1
+  },
+  {
+    "old": ">Lantern light<",
+    "new": ">Theo dõi đơn hàng<",
+    "count": 1
+  },
+  {
+    "old": ">Charred cypress<",
+    "new": ">Ký gửi đấu giá<",
+    "count": 1
+  }
+]

@@ -1,0 +1,25 @@
+# ==============================================================================
+# TORII HTTPS Staging Profile Defaults (QA-3A Security Hardening)
+# Note: Trusted reverse-proxy RemoteIpValve settings MUST be supplied by
+# infrastructure with exact verified ingress proxy CIDRs (do NOT trust all).
+# ==============================================================================
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+management:
+  endpoint:
+    health:
+      show-details: never
+
+nexus:
+  jwt:
+    cookie-secure: ${TORII_COOKIE_SECURE:true}
+  wallet:
+    allow-direct-topup: false
+
+torii:
+  test-carrier: false

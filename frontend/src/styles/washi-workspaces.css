@@ -1,0 +1,1774 @@
+/**
+ * TORII WARM WASHI — UNIFIED WORKSPACES & SHARED STATES
+ *
+ * Strictly scoped under [data-torii-theme="washi"].
+ * Covers:
+ *   - G1: Auth portals, Register, OTP, Session Expired, 403/404
+ *   - G2: Buyer Wallet, Notifications, Profile & Address Management
+ *   - G3: Seller Onboarding / KYC consistency
+ *   - G4: Staff Workspace (Shared Sidebar + 5 Operational Centers)
+ *   - G5: Admin Workspace & Policy Workspace
+ *   - G6: Public Editorial Pages (About, Help, Policies, Auction Rules)
+ *
+ * Preserves exact Warm Washi tokens from washi-theme.css:
+ *   Canvas #FBF9F5 | Card #FFFFFF | Warm #F5F3EF | Ink #1B1C1A | Vermilion #941D17
+ */
+
+/* ==========================================================================
+   1. WARM WASHI NORMALIZATION FOR SHARED PRIMITIVES & LEGACY CLASSES
+   ========================================================================== */
+
+[data-torii-theme="washi"] {
+  --color-surface-root: var(--washi-bg);
+  --color-surface-panel: var(--washi-card);
+  --color-surface-elevated: var(--washi-warm);
+  --color-surface-hover: var(--washi-tray);
+  --color-border-subtle: var(--washi-border-subtle);
+  --color-border-default: var(--washi-border);
+  --color-border-strong: var(--washi-border-strong);
+  --color-text-primary: var(--washi-ink);
+  --color-text-secondary: var(--washi-ink-secondary);
+  --color-text-muted: var(--washi-ink-muted);
+  --color-accent-vermilion: var(--washi-vermilion);
+  --color-accent-amber: var(--washi-gold);
+  --color-accent-amber-light: var(--washi-gold);
+  --surface: var(--washi-card);
+  --raised: var(--washi-warm);
+  --paper: var(--washi-bg);
+  --line: var(--washi-border);
+  --muted: var(--washi-ink-secondary);
+  --text: var(--washi-ink);
+  --accent: var(--washi-vermilion);
+  --accent-hover: var(--washi-vermilion-hover);
+}
+
+[data-torii-theme="washi"] .container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 16px 64px;
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  [data-torii-theme="washi"] .container {
+    padding: 36px 28px 72px;
+  }
+}
+
+@media (min-width: 1280px) {
+  [data-torii-theme="washi"] .container {
+    padding: 40px 56px 80px;
+  }
+}
+
+[data-torii-theme="washi"] h1,
+[data-torii-theme="washi"] h2,
+[data-torii-theme="washi"] h3,
+[data-torii-theme="washi"] h4 {
+  color: var(--washi-ink);
+  font-family: var(--font-washi-sans);
+  letter-spacing: -0.015em;
+}
+
+[data-torii-theme="washi"] h3,
+[data-torii-theme="washi"] h4 {
+  letter-spacing: -0.01em;
+}
+
+/* Synchronize viewport root on Washi routes without touching dark / Landing Page */
+html:has([data-torii-theme="washi"]),
+body:has([data-torii-theme="washi"]) {
+  background-color: #FBF9F5;
+  color: #1B1C1A;
+  color-scheme: light;
+}
+
+/* Warm Washi Toast — top-right clearly below 3-tier sticky navbar on desktop, bottom-right on <=1024px */
+body:has([data-torii-theme="washi"]) .toast {
+  left: auto;
+  right: 20px;
+  top: 156px;
+  bottom: auto;
+  z-index: 900;
+  transform: none;
+  max-width: min(420px, calc(100vw - 32px));
+  background: #FFFFFF;
+  color: #1B1C1A;
+  border: 1px solid #E2DAD3;
+  border-left: 4px solid #941D17;
+  border-radius: 8px;
+  padding: 12px 16px;
+  box-shadow: 0 12px 32px rgba(27, 28, 26, 0.14);
+  font-size: 13.5px;
+  line-height: 1.45;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+body:has([data-torii-theme="washi"]) .toast button {
+  color: #59413E;
+  font-size: 20px;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+body:has([data-torii-theme="washi"]) .toast button:hover {
+  background: #F5F3EF;
+  color: #1B1C1A;
+}
+
+@media (max-width: 1024px) {
+  body:has([data-torii-theme="washi"]) .toast {
+    top: auto;
+    bottom: 20px;
+    left: auto;
+    right: 16px;
+    max-width: min(400px, calc(100vw - 32px));
+  }
+}
+
+@media (max-width: 639px) {
+  body:has([data-torii-theme="washi"]) .toast {
+    left: 12px;
+    right: 12px;
+    top: auto;
+    bottom: 16px;
+    max-width: none;
+    width: auto;
+  }
+}
+
+.washi-loading-screen,
+.washi-fatal-screen {
+  min-height: 100dvh;
+  background: #FBF9F5;
+  color: #1B1C1A;
+  font-family: "Be Vietnam Pro", "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  gap: 14px;
+  text-align: center;
+}
+
+.washi-loading-screen {
+  color: #59413E;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.washi-loading-screen .washi-loading-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #941D17;
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
+
+[data-torii-theme="washi"] p,
+[data-torii-theme="washi"] li {
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] strong,
+[data-torii-theme="washi"] b {
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .panel,
+[data-torii-theme="washi"] .ak-section-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  color: var(--washi-ink);
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .ak-section-card-header {
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .ak-section-card-title {
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .ak-section-card-desc,
+[data-torii-theme="washi"] .muted,
+[data-torii-theme="washi"] .small-note {
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .notice {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-warm);
+  border-left: 3px solid var(--washi-vermilion);
+  border-radius: var(--washi-radius-sm);
+  color: var(--washi-ink);
+  padding: 14px 16px;
+}
+
+[data-torii-theme="washi"] .empty,
+[data-torii-theme="washi"] .ak-empty {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .page-head {
+  border-bottom: 1px solid var(--washi-border-subtle);
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+
+[data-torii-theme="washi"] .page-head h1 {
+  color: var(--washi-ink);
+  font-size: clamp(1.5rem, 2.5vw, 2.15rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+[data-torii-theme="washi"] .page-head p {
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .eyebrow {
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--washi-vermilion);
+  font-weight: 700;
+}
+
+[data-torii-theme="washi"] .chip {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  color: var(--washi-ink-secondary);
+  border-radius: var(--washi-radius-sm);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 7px 12px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .chip:hover {
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .chip[aria-current="page"],
+[data-torii-theme="washi"] .chip.active {
+  background: var(--washi-vermilion);
+  border-color: var(--washi-vermilion);
+  color: #ffffff;
+}
+
+/* Buttons inside Washi */
+[data-torii-theme="washi"] .button,
+[data-torii-theme="washi"] .btn,
+[data-torii-theme="washi"] .ak-btn-primary {
+  background: var(--washi-vermilion);
+  border: 1px solid var(--washi-vermilion);
+  color: #ffffff;
+  border-radius: var(--washi-radius-sm);
+  font-family: var(--font-washi-sans);
+  font-weight: 600;
+  font-size: 13.5px;
+  padding: 8px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+[data-torii-theme="washi"] .button:hover:not(:disabled),
+[data-torii-theme="washi"] .btn:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-btn-primary:hover:not(:disabled) {
+  background: var(--washi-vermilion-hover);
+  border-color: var(--washi-vermilion-hover);
+  color: #ffffff;
+}
+
+[data-torii-theme="washi"] .button.secondary,
+[data-torii-theme="washi"] .ak-btn-secondary,
+[data-torii-theme="washi"] .button.ghost,
+[data-torii-theme="washi"] .ak-btn-outline {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  color: var(--washi-ink);
+  border-radius: var(--washi-radius-sm);
+}
+
+[data-torii-theme="washi"] .button.secondary:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-btn-secondary:hover:not(:disabled),
+[data-torii-theme="washi"] .button.ghost:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-btn-outline:hover:not(:disabled) {
+  background: var(--washi-warm);
+  border-color: var(--washi-border-strong);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .ak-btn-ghost {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .ak-btn-ghost:hover:not(:disabled) {
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .button.danger,
+[data-torii-theme="washi"] .ak-btn-danger {
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .button.danger:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-btn-danger:hover:not(:disabled) {
+  background: var(--washi-vermilion);
+  color: #ffffff;
+}
+
+[data-torii-theme="washi"] .text-button {
+  color: var(--washi-vermilion);
+  background: transparent;
+  border: 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+[data-torii-theme="washi"] .text-button:hover {
+  color: var(--washi-vermilion-hover);
+  text-decoration: underline;
+}
+
+/* Inputs, Selects, Textareas, Autofill & Modals inside Washi */
+[data-torii-theme="washi"] input:not([type="checkbox"]):not([type="radio"]):not(.washi-search-input),
+[data-torii-theme="washi"] select,
+[data-torii-theme="washi"] textarea,
+[data-torii-theme="washi"] .ak-input,
+[data-torii-theme="washi"] .ak-select,
+[data-torii-theme="washi"] .ak-textarea {
+  background-color: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  color: var(--washi-ink);
+  font-family: var(--font-washi-sans);
+  caret-color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] input:not([type="checkbox"]):not([type="radio"]):not(.washi-search-input):hover:not(:disabled),
+[data-torii-theme="washi"] select:hover:not(:disabled),
+[data-torii-theme="washi"] textarea:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-input:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-select:hover:not(:disabled),
+[data-torii-theme="washi"] .ak-textarea:hover:not(:disabled) {
+  border-color: var(--washi-border-strong);
+}
+
+[data-torii-theme="washi"] input:disabled,
+[data-torii-theme="washi"] select:disabled,
+[data-torii-theme="washi"] textarea:disabled,
+[data-torii-theme="washi"] .ak-input:disabled,
+[data-torii-theme="washi"] .ak-select:disabled,
+[data-torii-theme="washi"] .ak-textarea:disabled {
+  background-color: var(--washi-warm);
+  color: var(--washi-ink-secondary);
+  border-color: var(--washi-border-subtle);
+  opacity: 0.9;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] input:-webkit-autofill,
+[data-torii-theme="washi"] input:-webkit-autofill:hover,
+[data-torii-theme="washi"] input:-webkit-autofill:focus,
+[data-torii-theme="washi"] textarea:-webkit-autofill,
+[data-torii-theme="washi"] select:-webkit-autofill {
+  -webkit-text-fill-color: var(--washi-ink);
+  -webkit-box-shadow: 0 0 0 1000px var(--washi-card) inset;
+  box-shadow: 0 0 0 1000px var(--washi-card) inset;
+  caret-color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] input::placeholder,
+[data-torii-theme="washi"] textarea::placeholder {
+  color: var(--washi-ink-secondary);
+  opacity: 1;
+}
+
+[data-torii-theme="washi"] input:focus,
+[data-torii-theme="washi"] select:focus,
+[data-torii-theme="washi"] textarea:focus,
+[data-torii-theme="washi"] .ak-input:focus,
+[data-torii-theme="washi"] .ak-select:focus,
+[data-torii-theme="washi"] .ak-textarea:focus {
+  border-color: var(--washi-vermilion);
+  box-shadow: 0 0 0 3px rgba(148, 29, 23, 0.14);
+  outline: none;
+}
+
+[data-torii-theme="washi"] input[aria-invalid="true"],
+[data-torii-theme="washi"] select[aria-invalid="true"],
+[data-torii-theme="washi"] textarea[aria-invalid="true"] {
+  border-color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] input[type="checkbox"],
+[data-torii-theme="washi"] input[type="radio"] {
+  accent-color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] label,
+[data-torii-theme="washi"] label:not(.ak-btn):not(.catalog-search):not(.upload-tile-label),
+[data-torii-theme="washi"] .ak-field-label {
+  color: var(--washi-ink);
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .ak-field-label {
+  margin: 0;
+  font-size: 13px;
+}
+
+[data-torii-theme="washi"] .ak-field-required {
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .ak-field-hint {
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .ak-field-error {
+  color: var(--washi-vermilion);
+  font-weight: 600;
+}
+
+/* Shared Breadcrumb, Tabs, KPI Stat Tiles, Empty/Error States & Skeletons */
+[data-torii-theme="washi"] .ak-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .ak-breadcrumb a {
+  color: var(--washi-ink-secondary);
+  text-decoration: none;
+}
+
+[data-torii-theme="washi"] .ak-breadcrumb a:hover {
+  color: var(--washi-vermilion);
+  text-decoration: underline;
+}
+
+[data-torii-theme="washi"] .ak-breadcrumb-current {
+  color: var(--washi-ink);
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .ak-tabs-list {
+  display: flex;
+  gap: 6px;
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 5px;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+[data-torii-theme="washi"] .ak-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  border-radius: var(--washi-radius-sm);
+  background: transparent;
+  color: var(--washi-ink-secondary);
+  border: 1px solid transparent;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+[data-torii-theme="washi"] .ak-tab-btn:hover {
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .ak-tab-btn[aria-selected="true"] {
+  background: var(--washi-card);
+  color: var(--washi-vermilion);
+  border-color: var(--washi-vermilion-border);
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .ak-tab-badge {
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 9999px;
+  background: var(--washi-tray);
+  color: var(--washi-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .ak-tab-badge.is-active {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .ak-stat-tile {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .ak-stat-label {
+  font-size: 12px;
+  color: var(--washi-ink-secondary);
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .ak-stat-value {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--washi-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .ak-section-card-subtitle {
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .ak-empty-state {
+  padding: 36px 20px;
+  text-align: center;
+  border: 1px dashed var(--washi-border-strong);
+  border-radius: var(--washi-radius-md);
+  background: var(--washi-warm);
+}
+
+[data-torii-theme="washi"] .ak-empty-state-icon {
+  display: inline-flex;
+  color: var(--washi-vermilion);
+  margin-bottom: 10px;
+}
+
+[data-torii-theme="washi"] .ak-empty-state-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .ak-empty-state-desc {
+  margin: 6px auto 0;
+  max-width: 440px;
+  font-size: 13.5px;
+  color: var(--washi-ink-secondary);
+  line-height: 1.55;
+}
+
+[data-torii-theme="washi"] .ak-error-state {
+  padding: 18px 20px;
+  border-radius: var(--washi-radius-md);
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .ak-skeleton {
+  background: linear-gradient(90deg, #EFEEEA 25%, #F5F3EF 50%, #EFEEEA 75%);
+  background-size: 200% 100%;
+  border-radius: var(--washi-radius-sm);
+}
+
+[data-torii-theme="washi"] .ak-status-badge {
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .ak-tone-neutral {
+  background: var(--washi-tray);
+  color: var(--washi-ink-secondary);
+  border-color: var(--washi-border);
+}
+
+[data-torii-theme="washi"] .ak-tone-info {
+  background: var(--washi-info-soft);
+  color: var(--washi-info);
+  border-color: var(--washi-info-border);
+}
+
+[data-torii-theme="washi"] .ak-tone-success {
+  background: var(--washi-emerald-soft);
+  color: var(--washi-emerald);
+  border-color: var(--washi-emerald-border);
+}
+
+[data-torii-theme="washi"] .ak-tone-warning {
+  background: var(--washi-gold-soft);
+  color: var(--washi-gold);
+  border-color: var(--washi-gold-border);
+}
+
+[data-torii-theme="washi"] .ak-tone-danger {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+  border-color: var(--washi-vermilion-border);
+}
+
+/* Shared Dialog & Native <dialog> Modals — 320px+ Viewport Safe */
+[data-torii-theme="washi"] .ak-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(27, 28, 26, 0.56);
+  backdrop-filter: blur(4px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+[data-torii-theme="washi"] .ak-dialog-panel {
+  width: 100%;
+  max-width: 560px;
+  max-height: calc(100dvh - 24px);
+  background: var(--washi-card);
+  color: var(--washi-ink);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  box-shadow: 0 24px 64px rgba(27, 28, 26, 0.24);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+}
+
+[data-torii-theme="washi"] .ak-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+  flex-shrink: 0;
+  background: var(--washi-card);
+}
+
+[data-torii-theme="washi"] .ak-dialog-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--washi-ink);
+  line-height: 1.3;
+}
+
+[data-torii-theme="washi"] .ak-dialog-desc {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+  line-height: 1.45;
+}
+
+[data-torii-theme="washi"] .ak-dialog-close {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+[data-torii-theme="washi"] .ak-dialog-close:hover {
+  background: var(--washi-tray);
+  border-color: var(--washi-border-strong);
+}
+
+[data-torii-theme="washi"] .ak-dialog-body {
+  padding: 18px 20px;
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+[data-torii-theme="washi"] .ak-dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px 20px 18px;
+  border-top: 1px solid var(--washi-border-subtle);
+  background: var(--washi-warm);
+  flex-shrink: 0;
+}
+
+@media (max-width: 480px) {
+  [data-torii-theme="washi"] .ak-dialog-header {
+    padding: 14px 16px 12px;
+  }
+  [data-torii-theme="washi"] .ak-dialog-body {
+    padding: 14px 16px;
+  }
+  [data-torii-theme="washi"] .ak-dialog-footer {
+    padding: 12px 16px 14px;
+  }
+  [data-torii-theme="washi"] .ak-form-grid-2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+[data-torii-theme="washi"] dialog[open] {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 24px);
+  overflow: hidden;
+  padding: 0;
+  background: var(--washi-card);
+  color: var(--washi-ink);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  box-shadow: 0 24px 64px rgba(27, 28, 26, 0.24);
+}
+
+[data-torii-theme="washi"] dialog[open] > .dialog-head {
+  padding: 16px 20px 14px;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--washi-border-subtle);
+  flex-shrink: 0;
+  background: var(--washi-card);
+}
+
+[data-torii-theme="washi"] dialog[open] > .dialog-body {
+  padding: 18px 20px 20px;
+  overflow-y: auto;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+@media (max-width: 480px) {
+  [data-torii-theme="washi"] dialog[open] {
+    width: calc(100% - 16px);
+  }
+  [data-torii-theme="washi"] dialog[open] > .dialog-head {
+    padding: 14px 16px 12px;
+  }
+  [data-torii-theme="washi"] dialog[open] > .dialog-body {
+    padding: 14px 16px 16px;
+  }
+}
+
+[data-torii-theme="washi"] .ak-badge-neutral {
+  background: var(--washi-tray);
+  color: var(--washi-ink-secondary);
+  border-color: var(--washi-border);
+}
+
+[data-torii-theme="washi"] .ak-badge-info {
+  background: var(--washi-info-soft);
+  color: var(--washi-info);
+  border-color: var(--washi-info-border);
+}
+
+[data-torii-theme="washi"] .ak-badge-success {
+  background: var(--washi-emerald-soft);
+  color: var(--washi-emerald);
+  border-color: var(--washi-emerald-border);
+}
+
+[data-torii-theme="washi"] .ak-badge-warning {
+  background: var(--washi-gold-soft);
+  color: var(--washi-gold);
+  border-color: var(--washi-gold-border);
+}
+
+[data-torii-theme="washi"] .ak-badge-danger {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+  border-color: var(--washi-vermilion-border);
+}
+
+[data-torii-theme="washi"] table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] th {
+  background: var(--washi-warm);
+  color: var(--washi-ink-secondary);
+  border-bottom: 1px solid var(--washi-border);
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 11px 12px;
+}
+
+[data-torii-theme="washi"] td {
+  border-bottom: 1px solid var(--washi-border-subtle);
+  color: var(--washi-ink);
+  padding: 12px;
+  vertical-align: top;
+}
+
+[data-torii-theme="washi"] tbody tr:hover {
+  background: rgba(245, 243, 239, 0.55);
+}
+
+/* ==========================================================================
+   2. SHARED STATE VIEWS (F03 403 / F04 404 / F05 SESSION EXPIRED)
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-state-page {
+  padding: 48px 16px 72px;
+  display: flex;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-state-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 36px 28px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  box-shadow: var(--washi-shadow-sm);
+}
+
+[data-torii-theme="washi"] .washi-state-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--washi-radius-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-state-icon-danger {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+  border: 1px solid var(--washi-vermilion-border);
+}
+
+[data-torii-theme="washi"] .washi-state-icon-warm {
+  background: var(--washi-warm);
+  color: var(--washi-gold);
+  border: 1px solid var(--washi-gold-border);
+}
+
+[data-torii-theme="washi"] .washi-state-code {
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--washi-vermilion);
+  text-transform: uppercase;
+}
+
+[data-torii-theme="washi"] .washi-state-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-state-desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--washi-ink-secondary);
+  max-width: 44ch;
+}
+
+[data-torii-theme="washi"] .washi-state-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+[data-torii-theme="washi"] .washi-session-banner {
+  background: var(--washi-gold-soft);
+  border-bottom: 1px solid var(--washi-gold-border);
+  padding: 12px 16px;
+}
+
+[data-torii-theme="washi"] .washi-session-inline {
+  background: var(--washi-gold-soft);
+  border: 1px solid var(--washi-gold-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 12px 14px;
+  margin-bottom: 16px;
+}
+
+[data-torii-theme="washi"] .washi-session-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-session-copy {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--washi-ink);
+  min-width: 0;
+  flex: 1 1 240px;
+}
+
+[data-torii-theme="washi"] .washi-session-icon {
+  color: var(--washi-gold);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+[data-torii-theme="washi"] .washi-session-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+[data-torii-theme="washi"] .washi-inline-state {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-inline-state-danger {
+  background: var(--washi-vermilion-soft);
+  border-color: var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-inline-state-copy {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-inline-state-copy p {
+  margin: 4px 0 0;
+  font-size: 13.5px;
+}
+
+[data-torii-theme="washi"] .washi-empty-box,
+[data-torii-theme="washi"] .washi-loading-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 36px 20px;
+  background: var(--washi-card);
+  border: 1px dashed var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-loading-box {
+  flex-direction: row;
+  padding: 28px 20px;
+}
+
+/* ==========================================================================
+   3. G1 — AUTH PORTALS, REGISTRATION & OTP VERIFICATION
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-auth-page {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 36px 16px 72px;
+}
+
+[data-torii-theme="washi"] .washi-auth-page-wide {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 36px 16px 72px;
+}
+
+[data-torii-theme="washi"] .washi-auth-head {
+  margin-bottom: 24px;
+}
+
+[data-torii-theme="washi"] .washi-auth-head h1 {
+  margin: 6px 0 8px;
+  font-size: clamp(1.5rem, 2.6vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-auth-head p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-auth-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 24px;
+  box-shadow: var(--washi-shadow-sm);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-torii-theme="washi"] .washi-auth-card-accent::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--washi-vermilion), var(--washi-gold));
+}
+
+[data-torii-theme="washi"] .washi-portal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 16px;
+}
+
+[data-torii-theme="washi"] .washi-portal-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 22px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--washi-shadow-xs);
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-portal-card:hover {
+  border-color: var(--washi-vermilion);
+  box-shadow: var(--washi-shadow-sm);
+  transform: translateY(-1px);
+}
+
+[data-torii-theme="washi"] .washi-portal-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--washi-radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-portal-icon-buyer {
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+  border: 1px solid var(--washi-border-strong);
+}
+
+[data-torii-theme="washi"] .washi-portal-icon-seller {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+  border: 1px solid var(--washi-vermilion-border);
+}
+
+[data-torii-theme="washi"] .washi-portal-icon-internal {
+  background: var(--washi-gold-soft);
+  color: var(--washi-gold);
+  border: 1px solid var(--washi-gold-border);
+}
+
+[data-torii-theme="washi"] .washi-portal-card h2,
+[data-torii-theme="washi"] .washi-portal-card h3 {
+  margin: 0;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-portal-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-portal-cta {
+  margin-top: auto;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--washi-vermilion);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .washi-auth-notice {
+  padding: 12px 14px;
+  border-radius: var(--washi-radius-sm);
+  font-size: 13px;
+  line-height: 1.55;
+  margin-bottom: 16px;
+}
+
+[data-torii-theme="washi"] .washi-auth-notice-info {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-left: 3px solid var(--washi-vermilion);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-auth-notice-warm {
+  background: var(--washi-gold-soft);
+  border: 1px solid var(--washi-gold-border);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-auth-notice-success {
+  background: var(--washi-emerald-soft);
+  border: 1px solid var(--washi-emerald-border);
+  color: var(--washi-emerald);
+}
+
+[data-torii-theme="washi"] .washi-auth-notice-danger {
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+[data-torii-theme="washi"] .washi-auth-footer {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--washi-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-auth-footer a {
+  color: var(--washi-vermilion);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+[data-torii-theme="washi"] .washi-auth-footer a:hover {
+  text-decoration: underline;
+}
+
+[data-torii-theme="washi"] .washi-otp-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+[data-torii-theme="washi"] .washi-otp-box {
+  width: 100%;
+  height: 52px;
+  text-align: center;
+  font-family: var(--font-washi-mono);
+  font-size: 22px;
+  font-weight: 700;
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  color: var(--washi-ink);
+}
+
+/* ==========================================================================
+   4. G2/G3 — WALLET, NOTIFICATIONS, PROFILE & SELLER ONBOARDING
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+[data-torii-theme="washi"] .washi-kpi-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-kpi-label {
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--washi-ink-secondary);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .washi-kpi-value {
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 700;
+  color: var(--washi-ink);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+[data-torii-theme="washi"] .washi-kpi-sub {
+  font-size: 12.5px;
+  color: var(--washi-ink-muted);
+}
+
+[data-torii-theme="washi"] .washi-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--washi-border);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+[data-torii-theme="washi"] .washi-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--washi-ink-secondary);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+[data-torii-theme="washi"] .washi-tab:hover:not(:disabled) {
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-tab.active {
+  background: var(--washi-card);
+  border-color: var(--washi-vermilion);
+  color: var(--washi-vermilion);
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-tab:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] .washi-ledger-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+[data-torii-theme="washi"] .washi-ledger-item {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-kyc-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: 12px;
+}
+
+[data-torii-theme="washi"] .washi-kyc-step {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+[data-torii-theme="washi"] .washi-kyc-step.done {
+  border-color: var(--washi-emerald-border);
+  background: var(--washi-emerald-soft);
+}
+
+[data-torii-theme="washi"] .washi-kyc-step.active {
+  border-color: var(--washi-vermilion-border);
+  background: var(--washi-warm);
+}
+
+/* ==========================================================================
+   5. G4/G5 — STAFF & ADMIN OPERATIONAL WORKSPACES (SIDEBAR + DENSE WORKBENCH)
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-ops-shell {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 20px 16px 64px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-ops-shell {
+    padding: 28px 28px 72px;
+    grid-template-columns: 248px minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+[data-torii-theme="washi"] .washi-ops-sidebar {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--washi-shadow-xs);
+  min-width: 0;
+  overflow: hidden;
+}
+
+[data-torii-theme="washi"] .washi-ops-sidebar .washi-badge {
+  white-space: normal;
+  max-width: 100%;
+  line-height: 1.35;
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-ops-sidebar {
+    position: sticky;
+    top: 88px;
+  }
+}
+
+[data-torii-theme="washi"] .washi-ops-sidebar-title {
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--washi-vermilion);
+  margin: 0;
+}
+
+[data-torii-theme="washi"] .washi-ops-nav {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-ops-nav {
+    flex-direction: column;
+  }
+}
+
+[data-torii-theme="washi"] .washi-ops-nav-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--washi-ink-secondary);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: left;
+  width: auto;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-ops-nav-item {
+    width: 100%;
+  }
+}
+
+[data-torii-theme="washi"] .washi-ops-nav-item:hover:not(:disabled) {
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-ops-nav-item.active {
+  background: var(--washi-vermilion-soft);
+  border-color: var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-ops-nav-item:disabled,
+[data-torii-theme="washi"] .washi-ops-nav-item.locked {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] .washi-ops-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+[data-torii-theme="washi"] .washi-ops-main > .container {
+  max-width: none;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+[data-torii-theme="washi"] .washi-ops-banner {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-left: 4px solid var(--washi-vermilion);
+  border-radius: var(--washi-radius-md);
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-ops-banner h1 {
+  margin: 4px 0 6px;
+  font-size: clamp(1.3rem, 2vw, 1.65rem);
+  font-weight: 700;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-ops-banner p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-ops-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 18px 20px;
+  box-shadow: var(--washi-shadow-xs);
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-ops-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 12px 14px;
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+}
+
+[data-torii-theme="washi"] .washi-ops-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-card);
+}
+
+/* ==========================================================================
+   6. G6 — PUBLIC EDITORIAL PAGES (ABOUT, HELP, POLICIES, AUCTION RULES)
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-editorial-page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 36px 16px 72px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+[data-torii-theme="washi"] .washi-editorial-hero {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-top: 4px solid var(--washi-vermilion);
+  border-radius: var(--washi-radius-md);
+  padding: 28px 24px;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-editorial-hero h2 {
+  margin: 12px 0 10px;
+  font-size: clamp(1.35rem, 2.5vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-pillar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 16px;
+}
+
+[data-torii-theme="washi"] .washi-pillar-grid-2x2 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  [data-torii-theme="washi"] .washi-pillar-grid-2x2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Warm Washi Pagination Bar for Dense Staff / Admin Queues */
+[data-torii-theme="washi"] .washi-ops-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 14px;
+  margin-top: 14px;
+  border-top: 1px solid var(--washi-border-subtle);
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-ops-pagination-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Mobile Responsive Table Wrapper with Subtle Scroll Affordance */
+.washi-table-region { min-width: 0; width: 100%; }
+[data-torii-theme="washi"] .washi-table-scroll-hint {
+  margin: 0 0 8px; font-size: 12px; color: var(--washi-ink-secondary);
+}
+[data-torii-theme="washi"] .table-wrap:focus-visible {
+  outline: 2px solid var(--washi-vermilion); outline-offset: 3px;
+}
+[data-torii-theme="washi"] .washi-operational-kpis {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;
+}
+[data-torii-theme="washi"] .washi-operations-footer {
+  border-top: 1px solid var(--washi-border); padding: 18px 24px;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  color: var(--washi-ink-secondary); font-size: 12px;
+}
+[data-torii-theme="washi"] .washi-operations-footer nav {
+  display: flex; flex-wrap: wrap; gap: 12px 20px;
+}
+[data-torii-theme="washi"] .washi-wallet-movement {
+  display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 0 6px; align-items: baseline;
+}
+[data-torii-theme="washi"] .washi-wallet-movement small { margin: 0; }
+[data-torii-theme="washi"] .washi-wallet-history td { vertical-align: middle; }
+@media (max-width: 767px) {
+  [data-torii-theme="washi"] .washi-operational-kpis,
+  [data-torii-theme="washi"] .washi-ops-main .washi-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+  }
+  [data-torii-theme="washi"] .washi-operational-kpis > button { min-width: 0; }
+  [data-torii-theme="washi"] .washi-operational-kpis strong { overflow-wrap: anywhere; }
+  [data-torii-theme="washi"] .has-row-actions th:last-child,
+  [data-torii-theme="washi"] .has-row-actions td:last-child {
+    position: sticky; right: 0; min-width: 104px; max-width: 132px;
+    background: var(--washi-card); box-shadow: -6px 0 10px rgba(27, 28, 26, 0.06);
+  }
+  [data-torii-theme="washi"] .has-row-actions th:last-child { background: var(--washi-warm); }
+}
+[data-torii-theme="washi"] .table-wrap,
+[data-torii-theme="washi"] .washi-ops-table-wrap,
+[data-torii-theme="washi"] .washi-seller-table-card {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Collapsible Staff/Admin Sidebar on <1024px */
+[data-torii-theme="washi"] .washi-ops-sidebar-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-ops-sidebar-toggle {
+    display: none;
+  }
+}
+
+@media (max-width: 1023px) {
+  [data-torii-theme="washi"] .washi-ops-sidebar.is-collapsed .washi-ops-sidebar-collapsible {
+    display: none;
+  }
+}
+
+[data-torii-theme="washi"] .washi-pillar-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-pillar-card h3,
+[data-torii-theme="washi"] .washi-pillar-card h4 {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-pillar-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-policy-article {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 24px;
+  max-width: 78ch;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-policy-h1 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--washi-ink);
+  margin: 0 0 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--washi-border);
+}
+
+[data-torii-theme="washi"] .washi-policy-h2 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--washi-vermilion);
+  margin: 22px 0 8px;
+}
+
+[data-torii-theme="washi"] .washi-policy-h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--washi-ink);
+  margin: 14px 0 6px;
+}
+
+[data-torii-theme="washi"] .washi-policy-p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--washi-ink-secondary);
+  margin: 0 0 12px;
+}
+
+[data-torii-theme="washi"] .washi-policy-li {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--washi-ink-secondary);
+  margin: 0 0 6px 20px;
+}

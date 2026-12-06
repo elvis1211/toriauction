@@ -1,0 +1,656 @@
+/**
+ * TORII WASHI DESIGN SYSTEM — PHASE C1 (CHECKOUT & VNPAY PAYMENT RESULT)
+ *
+ * Strictly scoped under [data-torii-theme="washi"].
+ * Visual source: Figma ZMAMK19tQTVTkEkBo3uNt6
+ *   - 1:7329 Checkout (/checkout)
+ *   - 1:6868 VNPay Payment Result (/checkout/vnpay-return, /buyer/payment/vnpay-return)
+ */
+
+/* ==========================================================================
+   1. CHECKOUT STEPPER BAR (/checkout) — FIGMA 1:7329
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-stepper-bar {
+  background: var(--washi-warm);
+  border-bottom: 1px solid var(--washi-border-subtle);
+  width: 100%;
+}
+
+[data-torii-theme="washi"] .washi-stepper-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-stepper-list {
+  display: flex;
+  align-items: center;
+  gap: 8px 14px;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+[data-torii-theme="washi"] .washi-step-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+  text-decoration: none;
+}
+
+[data-torii-theme="washi"] .washi-step-item.is-done {
+  opacity: 0.78;
+}
+
+[data-torii-theme="washi"] .washi-step-item.is-done:hover {
+  opacity: 1;
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-step-item.is-active {
+  color: var(--washi-ink);
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .washi-step-item.is-upcoming {
+  opacity: 0.5;
+}
+
+[data-torii-theme="washi"] .washi-step-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: var(--washi-radius-xs);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--washi-tray);
+  color: var(--washi-ink-secondary);
+  flex-shrink: 0;
+}
+
+[data-torii-theme="washi"] .washi-step-item.is-done .washi-step-badge {
+  background: var(--washi-muted-bg);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-step-item.is-active .washi-step-badge {
+  background: var(--washi-vermilion);
+  color: #ffffff;
+}
+
+[data-torii-theme="washi"] .washi-step-divider {
+  width: 20px;
+  height: 1px;
+  background: var(--washi-border);
+  display: none;
+}
+
+/* ==========================================================================
+   2. CHECKOUT MAIN GRID & NUMBERED SECTIONS (/checkout)
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-checkout-header {
+  margin-bottom: 20px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+[data-torii-theme="washi"] .washi-checkout-forms {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-checkout-block {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 20px;
+  box-shadow: var(--washi-shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-block-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-checkout-block-title-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-checkout-step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--washi-radius-xs);
+  background: var(--washi-tray);
+  color: var(--washi-vermilion-hover);
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+[data-torii-theme="washi"] .washi-checkout-block-title {
+  margin: 0;
+  font-family: var(--font-washi-sans);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-checkout-block-sub {
+  margin: 3px 0 0;
+  font-family: var(--font-washi-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-checkout-manage-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-washi-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--washi-vermilion-hover);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+[data-torii-theme="washi"] .washi-checkout-manage-link:hover {
+  text-decoration: underline;
+}
+
+[data-torii-theme="washi"] .washi-saved-addr-preview {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .washi-saved-addr-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-checkout-form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-checkout-field label {
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--washi-ink-secondary) !important;
+  margin: 0;
+}
+
+[data-torii-theme="washi"] .washi-checkout-field :is(input, select, textarea) {
+  width: 100%;
+  padding: 10px 12px !important;
+  background: var(--washi-warm) !important;
+  border: 1px solid var(--washi-border) !important;
+  border-radius: var(--washi-radius-sm) !important;
+  color: var(--washi-ink) !important;
+  font-family: var(--font-washi-sans) !important;
+  font-size: 14px !important;
+  line-height: 1.45;
+  margin: 0 !important;
+}
+
+[data-torii-theme="washi"] .washi-checkout-field :is(input, select, textarea):focus {
+  outline: none;
+  background: var(--washi-card) !important;
+  border-color: var(--washi-vermilion) !important;
+  box-shadow: 0 0 0 3px rgba(148, 29, 23, 0.12) !important;
+}
+
+[data-torii-theme="washi"] .washi-checkout-field :is(input, textarea)[readonly] {
+  background: var(--washi-tray) !important;
+  color: var(--washi-ink-secondary) !important;
+  cursor: default;
+}
+
+/* GHN Shipping Method Card */
+[data-torii-theme="washi"] .washi-ghn-box {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-torii-theme="washi"] .washi-ghn-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-ghn-fee {
+  font-family: var(--font-washi-mono);
+  font-size: 14px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+[data-torii-theme="washi"] .washi-ghn-fee.is-ready {
+  color: var(--washi-emerald);
+}
+
+[data-torii-theme="washi"] .washi-ghn-fee.is-pending {
+  color: var(--washi-gold);
+}
+
+/* Payment Method Cards */
+[data-torii-theme="washi"] .washi-payment-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+[data-torii-theme="washi"] .washi-payment-option {
+  width: 100%;
+  text-align: left;
+  padding: 16px;
+  border-radius: var(--washi-radius-sm);
+  border: 1.5px solid var(--washi-border);
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-payment-option:hover {
+  border-color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-payment-option[aria-pressed="true"] {
+  border-color: var(--washi-vermilion);
+  background: var(--washi-vermilion-soft);
+  box-shadow: 0 0 0 1px var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-payment-option-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-payment-option-desc {
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--washi-ink-secondary);
+}
+
+/* Checkout Summary Panel */
+[data-torii-theme="washi"] .washi-checkout-summary {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-sm);
+}
+
+[data-torii-theme="washi"] .washi-checkout-summary-head {
+  background: var(--washi-bar);
+  padding: 16px 20px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-summary-head h2 {
+  margin: 0;
+  font-family: var(--font-washi-sans);
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-checkout-summary-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 240px;
+  overflow-y: auto;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-checkout-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 13.5px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-item-name {
+  color: var(--washi-ink-secondary);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-checkout-item-price {
+  font-family: var(--font-washi-mono);
+  font-weight: 600;
+  color: var(--washi-ink);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-checkout-notice {
+  padding: 12px 14px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-gold-soft);
+  border: 1px solid var(--washi-gold-border);
+  color: #261900;
+  font-size: 13px;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .washi-checkout-error {
+  padding: 12px 14px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+[data-torii-theme="washi"] .washi-seller-split-card {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+/* ==========================================================================
+   3. VNPAY PAYMENT RESULT (/checkout/vnpay-return) — FIGMA 1:6868
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-vnpay-page {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+  width: 100%;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-card {
+  position: relative;
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 32px 20px 28px;
+  box-shadow: var(--washi-shadow-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-accent-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ffdea5 0%, #941d17 50%, #ffdea5 100%);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-accent-bar.tone-success {
+  background: linear-gradient(90deg, #bbf7d0 0%, #166534 50%, #bbf7d0 100%);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-accent-bar.tone-warning {
+  background: linear-gradient(90deg, #ffdea5 0%, #775a19 50%, #ffdea5 100%);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-accent-bar.tone-danger {
+  background: linear-gradient(90deg, #fecaca 0%, #941d17 50%, #fecaca 100%);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-emblem {
+  width: 72px;
+  height: 72px;
+  border-radius: var(--washi-radius-lg);
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-emblem-inner {
+  width: 50px;
+  height: 50px;
+  border-radius: var(--washi-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-emblem-inner.tone-success {
+  background: var(--washi-emerald-soft);
+  color: var(--washi-emerald);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-emblem-inner.tone-warning {
+  background: var(--washi-gold-soft);
+  color: var(--washi-gold);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-emblem-inner.tone-danger {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-emblem-inner.tone-neutral {
+  background: var(--washi-tray);
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-heading {
+  margin: 0;
+  font-family: var(--font-washi-sans);
+  font-size: clamp(1.375rem, 3.2vw, 1.875rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-summary {
+  margin: 0;
+  max-width: 560px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-details {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-subtle);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-detail-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-detail-label {
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-detail-value {
+  font-family: var(--font-washi-mono);
+  font-weight: 700;
+  color: var(--washi-ink);
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+[data-torii-theme="washi"] .washi-vnpay-security-note {
+  background: var(--washi-tray);
+  border-radius: var(--washi-radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-vnpay-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 4px;
+}
+
+/* ==========================================================================
+   4. RESPONSIVE BREAKPOINTS (320px, 375px, 768px, 1024px, 1280px, 1920px)
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  [data-torii-theme="washi"] .washi-step-divider {
+    display: block;
+  }
+  [data-torii-theme="washi"] .washi-checkout-form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-torii-theme="washi"] .washi-checkout-field-full {
+    grid-column: 1 / -1;
+  }
+  [data-torii-theme="washi"] .washi-payment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-torii-theme="washi"] .washi-vnpay-card {
+    padding: 40px 36px 36px;
+  }
+}
+
+@media (min-width: 768px) {
+  [data-torii-theme="washi"] .washi-stepper-inner {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+  [data-torii-theme="washi"] .washi-checkout-block {
+    padding: 28px;
+  }
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-checkout-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 28px;
+  }
+  [data-torii-theme="washi"] .washi-checkout-forms {
+    grid-column: 1 / span 8;
+  }
+  [data-torii-theme="washi"] .washi-checkout-summary {
+    grid-column: 9 / span 4;
+    position: sticky;
+    top: 100px;
+  }
+}
+
+@media (min-width: 1280px) {
+  [data-torii-theme="washi"] .washi-stepper-inner {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+}

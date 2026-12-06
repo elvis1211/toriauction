@@ -1,0 +1,57 @@
+-- V13: Akatsuki v0.7 Full-Stack User Profile, Buyer Addresses, Preferences & Security Audit Events
+
+ALTER TABLE users ADD COLUMN IF NOT EXISTS full_name VARCHAR(150);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS phone VARCHAR(20);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS phone_verified BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS avatar_url TEXT;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS bio TEXT;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS contact_address TEXT;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS shop_name VARCHAR(150);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS shop_description TEXT;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS return_policy_summary TEXT;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS bank_name VARCHAR(100);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS bank_account_number VARCHAR(50);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS bank_account_holder VARCHAR(150);
+ALTER TABLE users ADD COLUMN IF NOT EXISTS notif_order_updates BOOLEAN NOT NULL DEFAULT TRUE;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS notif_auction_bids BOOLEAN NOT NULL DEFAULT TRUE;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS notif_security_alerts BOOLEAN NOT NULL DEFAULT TRUE;
+ALTER TABLE users ADD COLUMN IF NOT EXISTS notif_promotions BOOLEAN NOT NULL DEFAULT FALSE;
+
+CREATE TABLE IF NOT EXISTS buyer_addresses (
+    id VARCHAR(36) PRIMARY KEY,
+    user_id VARCHAR(36) NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    recipient_name VARCHAR(150) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    province VARCHAR(100) NOT NULL,
+    district VARCHAR(100) NOT NULL,
+    ward VARCHAR(100) NOT NULL,
+    street_address TEXT NOT NULL,
+    address_type VARCHAR(20) NOT NULL DEFAULT 'HOME' CHECK (address_type IN ('HOME', 'OFFICE', 'OTHER')),
+    is_default BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_buyer_addresses_user_id ON buyer_addresses(user_id, is_default, created_at);
+
+ALTER TABLE auth_audit_events DROP CONSTRAINT IF EXISTS auth_audit_events_event_type_check;
+ALTER TABLE auth_audit_events ADD CONSTRAINT auth_audit_events_event_type_check CHECK (event_type IN (
+    'REGISTER_SUCCESS',
+    'REGISTER_FAILED',
+    'OTP_SENT',
+    'OTP_VERIFIED',
+    'OTP_FAILED',
+    'OTP_EXPIRED',
+    'LOGIN_SUCCESS',
+    'LOGIN_FAILED',
+    'ACCOUNT_LOCKED',
+    'TOKEN_REFRESH_SUCCESS',
+    'TOKEN_REUSE_DETECTED',
+    'LOGOUT',
+    'PORTAL_ACCESS_DENIED',
+    'INTERNAL_PORTAL_DENIED',
+    'PASSWORD_CHANGED',
+    'SESSION_REVOKED',
+    'PROFILE_UPDATED',
+    'BANK_INFO_UPDATED'
+));

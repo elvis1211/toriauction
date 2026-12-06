@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5544/torii_demo_db
+    username: torii_app
+    password: ${TORII_DB_PASSWORD}
+server:
+  port: 8284
+  address: 127.0.0.1
+nexus:
+  cors:
+    allowed-origins: http://127.0.0.1:5284
+  jwt:
+    cookie-name: torii_demo_refresh
+  wallet:
+    allow-direct-topup: false

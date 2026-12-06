@@ -1,0 +1,65 @@
+/**
+ * AKATSUKI DESIGN SYSTEM TOKENS (IMPECCABLE CRAFT FLOOR ALIGNED)
+ * Version: 1.0 (v0.7)
+ */
+
+:root {
+  /* Surface Colors */
+  --color-surface-root: #07090e;
+  --color-surface-subtle: #0d111a;
+  --color-surface-panel: #111827;
+  --color-surface-elevated: #162032;
+  --color-surface-overlay: rgba(7, 9, 14, 0.85);
+
+  /* Border Colors */
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-border-default: rgba(255, 255, 255, 0.14);
+  --color-border-highlight: rgba(255, 255, 255, 0.22);
+  --color-border-accent: rgba(225, 29, 72, 0.4);
+
+  /* Brand Accents */
+  --color-accent-vermilion: #e11d48;
+  --color-accent-vermilion-hover: #f43f5e;
+  --color-accent-crimson: #991b1b;
+  --color-accent-amber: #d97706;
+  --color-accent-amber-light: #fbbf24;
+  --color-accent-emerald: #059669;
+  --color-accent-emerald-light: #34d399;
+  --color-accent-indigo: #6366f1;
+
+  /* Typography Colors */
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #0f172a;
+
+  /* Spacing Scale (Thang 4px/8px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Corner Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-full: 9999px;
+
+  /* Elevations & Soft Shadows (Craft floor: no hard offset shadows) */
+  --shadow-sm: 0 2px 8px -1px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 20px -2px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 10px 30px -4px rgba(0, 0, 0, 0.75);
+  --shadow-xl: 0 20px 45px -8px rgba(0, 0, 0, 0.9);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+}

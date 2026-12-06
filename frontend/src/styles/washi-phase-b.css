@@ -1,0 +1,1189 @@
+/**
+ * TORII WASHI DESIGN SYSTEM — PHASE B (MARKETPLACE, PRODUCT DETAIL, CART)
+ *
+ * Strictly scoped under [data-torii-theme="washi"].
+ * Visual source: Figma ZMAMK19tQTVTkEkBo3uNt6
+ *   - 1:7615 Marketplace (/products)
+ *   - 1:9201 Product Detail (/products/:id)
+ *   - 1:8188 Shopping Cart (/cart)
+ */
+
+/* ==========================================================================
+   1. SHARED WASHI PAGE CONTAINER & BREADCRUMB STRIP
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+  width: 100%;
+}
+
+[data-torii-theme="washi"] .washi-breadcrumb-strip {
+  background: rgba(245, 243, 239, 0.78);
+  border-bottom: 1px solid var(--washi-border-subtle);
+  width: 100%;
+}
+
+[data-torii-theme="washi"] .washi-breadcrumb-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-breadcrumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-breadcrumbs a {
+  color: var(--washi-ink-secondary);
+  text-decoration: none;
+}
+
+[data-torii-theme="washi"] .washi-breadcrumbs a:hover {
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-breadcrumbs-current {
+  color: var(--washi-ink);
+  font-weight: 700;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-breadcrumbs-sep {
+  color: var(--washi-border);
+}
+
+[data-torii-theme="washi"] .washi-ref-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-ref-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--washi-radius-full);
+  background: var(--washi-vermilion);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   2. MARKETPLACE (/products) — FIGMA 1:7615
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-market-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-market-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+[data-torii-theme="washi"] .washi-market-count-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--washi-radius-xs);
+  background: var(--washi-tray);
+  color: var(--washi-gold);
+  font-family: var(--font-washi-mono);
+  font-size: 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-market-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+[data-torii-theme="washi"] .washi-market-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Washi styling for catalog search, pills, filter bar & mobile drawer */
+[data-torii-theme="washi"] .catalog-controls {
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+[data-torii-theme="washi"] .catalog-search {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  color: var(--washi-ink);
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .catalog-search:focus-within {
+  border-color: var(--washi-vermilion);
+  box-shadow: 0 0 0 3px rgba(148, 29, 23, 0.12);
+}
+
+[data-torii-theme="washi"] .catalog-search-clear {
+  background: var(--washi-tray);
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .catalog-search-clear:hover {
+  background: var(--washi-muted-bg);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .catalog-filter-fields {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .catalog-filter-fields label {
+  color: var(--washi-ink-secondary) !important;
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+[data-torii-theme="washi"] .catalog-filter-fields :is(input, select) {
+  background: var(--washi-card) !important;
+  border: 1px solid var(--washi-border) !important;
+  border-radius: var(--washi-radius-sm) !important;
+  color: var(--washi-ink) !important;
+  font-family: var(--font-washi-sans) !important;
+  font-size: 13.5px !important;
+  font-weight: 500 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  padding: 8px 10px !important;
+}
+
+[data-torii-theme="washi"] .catalog-filter-fields :is(input, select):focus {
+  outline: none;
+  border-color: var(--washi-vermilion) !important;
+  box-shadow: 0 0 0 3px rgba(148, 29, 23, 0.12) !important;
+}
+
+[data-torii-theme="washi"] .catalog-filter-sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .catalog-filter-sidebar-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .catalog-price-error {
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+  border-radius: var(--washi-radius-sm);
+}
+
+[data-torii-theme="washi"] .catalog-result-bar {
+  margin: 4px 0 8px;
+}
+
+[data-torii-theme="washi"] .catalog-result-count {
+  color: var(--washi-ink-secondary);
+  font-family: var(--font-washi-mono);
+  font-size: 12px;
+  margin: 0;
+}
+
+[data-torii-theme="washi"] .washi-state-panel {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--washi-shadow-xs);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-state-panel-error {
+  border-color: var(--washi-vermilion-border);
+  background: var(--washi-card);
+}
+
+[data-torii-theme="washi"] .washi-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px 12px;
+  margin-top: 24px;
+  flex-wrap: nowrap;
+}
+
+@media (max-width: 390px) {
+  [data-torii-theme="washi"] .washi-pagination .washi-btn-sm {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  [data-torii-theme="washi"] .washi-pagination-info {
+    font-size: 11.5px;
+    white-space: nowrap;
+  }
+  [data-torii-theme="washi"] .washi-auction-divider {
+    display: none;
+  }
+}
+
+[data-torii-theme="washi"] .washi-pagination-info {
+  font-family: var(--font-washi-mono);
+  font-size: 12.5px;
+  color: var(--washi-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Washi Product Cards inside .product-grid */
+[data-torii-theme="washi"] .product-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+[data-torii-theme="washi"] .product-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--washi-ink);
+  box-shadow: var(--washi-shadow-xs);
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+[data-torii-theme="washi"] .product-card:hover {
+  border-color: var(--washi-vermilion);
+  box-shadow: var(--washi-shadow-md);
+  transform: translateY(-2px);
+}
+
+[data-torii-theme="washi"] .product-card .product-art {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: var(--washi-tray);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .product-card .product-art .product-image {
+  object-fit: contain;
+  padding: 8px;
+}
+
+[data-torii-theme="washi"] .product-card .art-tag {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--washi-ink);
+  border: 1px solid var(--washi-border-subtle);
+  font-family: var(--font-washi-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-radius: var(--washi-radius-xs);
+}
+
+[data-torii-theme="washi"] .product-card .round-arrow {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--washi-ink);
+  border: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .product-card:hover .round-arrow {
+  background: var(--washi-vermilion);
+  color: #ffffff;
+  border-color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .product-card .card-copy {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+[data-torii-theme="washi"] .product-card .eyebrow {
+  margin: 0;
+  font-family: var(--font-washi-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--washi-gold);
+}
+
+[data-torii-theme="washi"] .product-card .eyebrow span {
+  color: var(--washi-ink-muted);
+}
+
+[data-torii-theme="washi"] .product-card h3 {
+  margin: 0;
+  font-family: var(--font-washi-sans);
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.38;
+  color: var(--washi-ink);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+[data-torii-theme="washi"] .product-card .price-row {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--washi-border-subtle);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .product-card .price-row small {
+  display: block;
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .product-card .price-row strong {
+  display: block;
+  font-family: var(--font-washi-mono);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--washi-vermilion-hover);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 768px) {
+  [data-torii-theme="washi"] .catalog-filter-backdrop {
+    background: rgba(27, 28, 26, 0.45);
+  }
+  [data-torii-theme="washi"] .catalog-filter-drawer {
+    background: var(--washi-bg);
+    border-top: 1px solid var(--washi-border);
+    box-shadow: 0 -12px 32px rgba(27, 28, 26, 0.16);
+    color: var(--washi-ink);
+  }
+  [data-torii-theme="washi"] .catalog-filter-drawer-header {
+    border-bottom-color: var(--washi-border);
+  }
+  [data-torii-theme="washi"] .catalog-filter-drawer-actions {
+    border-top-color: var(--washi-border);
+  }
+  [data-torii-theme="washi"] .catalog-filter-drawer .catalog-filter-fields {
+    box-shadow: none;
+  }
+}
+
+/* ==========================================================================
+   3. PRODUCT DETAIL (/products/:id) — FIGMA 1:9201
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+[data-torii-theme="washi"] .washi-detail-gallery-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-detail-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  max-height: 520px;
+  background: var(--washi-tray);
+  border: 1px solid var(--washi-border-subtle);
+  border-radius: var(--washi-radius-md);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-detail-stage-badge {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 10px;
+  border-radius: var(--washi-radius-xs);
+  background: rgba(48, 49, 46, 0.82);
+  color: var(--washi-ink-inverse);
+  font-family: var(--font-washi-mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+[data-torii-theme="washi"] .washi-detail-thumbs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 10px;
+  max-width: 100%;
+}
+
+[data-torii-theme="washi"] .washi-detail-thumb-btn {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  max-width: 112px;
+  padding: 0;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.84;
+  transition: opacity 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-detail-thumb-btn:hover {
+  opacity: 1;
+}
+
+[data-torii-theme="washi"] .washi-detail-thumb-btn[aria-pressed="true"] {
+  opacity: 1;
+  border-color: var(--washi-vermilion);
+  box-shadow: 0 0 0 2px var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-detail-thumb-index {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  padding: 1px 5px;
+  border-radius: var(--washi-radius-xs);
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--washi-ink);
+  font-family: var(--font-washi-mono);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .washi-detail-description-card {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-subtle);
+  border-radius: var(--washi-radius-md);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+[data-torii-theme="washi"] .washi-detail-description-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--washi-ink);
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-detail-info-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-detail-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-detail-kind-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: var(--washi-radius-xs);
+  background: var(--washi-tray);
+  color: var(--washi-gold);
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+[data-torii-theme="washi"] .washi-detail-stock-text {
+  font-family: var(--font-washi-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-detail-title {
+  margin: 4px 0 0;
+  font-family: var(--font-washi-sans);
+  font-size: clamp(1.5rem, 3.2vw, 2.15rem);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: var(--washi-ink);
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-detail-price-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 16px 18px;
+  box-shadow: var(--washi-shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+[data-torii-theme="washi"] .washi-detail-price-value {
+  margin: 0;
+  font-family: var(--font-washi-mono);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--washi-vermilion-hover);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-spec-box {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-spec-header {
+  background: var(--washi-bar);
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+[data-torii-theme="washi"] .washi-spec-header strong {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-spec-rows {
+  margin: 0;
+  padding: 0;
+}
+
+[data-torii-theme="washi"] .washi-spec-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 16px;
+  font-size: 13.5px;
+  background: var(--washi-card);
+}
+
+[data-torii-theme="washi"] .washi-spec-row:nth-child(even) {
+  background: var(--washi-warm);
+}
+
+[data-torii-theme="washi"] .washi-spec-row dt {
+  color: var(--washi-ink-secondary);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+[data-torii-theme="washi"] .washi-spec-row dd {
+  margin: 0;
+  color: var(--washi-ink);
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-detail-purchase-box {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-qty-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-card);
+  overflow: hidden;
+}
+
+[data-torii-theme="washi"] .washi-qty-btn {
+  width: 38px;
+  height: 38px;
+  border: 0;
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+  font-family: var(--font-washi-mono);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-qty-btn:hover:not(:disabled) {
+  background: var(--washi-tray);
+}
+
+[data-torii-theme="washi"] .washi-qty-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] .washi-qty-stepper input[type="number"] {
+  width: 58px !important;
+  height: 38px !important;
+  min-height: 38px !important;
+  margin: 0 !important;
+  padding: 4px 6px !important;
+  border: 0 !important;
+  border-left: 1px solid var(--washi-border-subtle) !important;
+  border-right: 1px solid var(--washi-border-subtle) !important;
+  border-radius: 0 !important;
+  background: var(--washi-card) !important;
+  color: var(--washi-ink) !important;
+  text-align: center;
+  font-family: var(--font-washi-mono) !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-detail-cta-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+[data-torii-theme="washi"] .washi-detail-policy-card {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-subtle);
+  border-radius: var(--washi-radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-detail-policy-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  line-height: 1.5;
+}
+
+[data-torii-theme="washi"] .washi-detail-policy-item svg {
+  color: var(--washi-vermilion);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+[data-torii-theme="washi"] .washi-notice-card {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-warm);
+  border-radius: var(--washi-radius-md);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-notice-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-related-section {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-related-section h2 {
+  margin: 0 0 20px;
+  font-family: var(--font-washi-sans);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+/* ==========================================================================
+   4. SHOPPING CART (/cart) — FIGMA 1:8188
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-cart-header {
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-cart-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+[data-torii-theme="washi"] .washi-cart-count-label {
+  font-family: var(--font-washi-mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--washi-ink-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-cart-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+[data-torii-theme="washi"] .washi-cart-items-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-cart-table-head {
+  display: none;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 16px;
+  padding: 10px 20px;
+  background: var(--washi-bar);
+  border-radius: var(--washi-radius-sm);
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-cart-alert {
+  padding: 14px 16px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+  font-size: 13.5px;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px;
+  box-shadow: var(--washi-shadow-xs);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-card.is-invalid {
+  border-color: var(--washi-vermilion-border);
+}
+
+[data-torii-theme="washi"] .washi-cart-item-main {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-cart-thumb {
+  width: 84px;
+  height: 84px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-tray);
+  border: 1px solid var(--washi-border-subtle);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+[data-torii-theme="washi"] .washi-cart-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-meta {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-cat {
+  font-family: var(--font-washi-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--washi-gold);
+}
+
+[data-torii-theme="washi"] .washi-cart-item-name {
+  margin: 0;
+  font-family: var(--font-washi-sans);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.38;
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-name a {
+  color: var(--washi-ink);
+  text-decoration: none;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-name a:hover {
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-cart-item-warn {
+  margin: 4px 0 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-cart-item-price,
+[data-torii-theme="washi"] .washi-cart-item-subtotal {
+  font-family: var(--font-washi-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--washi-ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+[data-torii-theme="washi"] .washi-cart-item-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+  border-top: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-cart-remove-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: var(--washi-radius-sm);
+  background: transparent;
+  color: var(--washi-ink-secondary);
+  font-family: var(--font-washi-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+[data-torii-theme="washi"] .washi-cart-remove-btn:hover:not(:disabled) {
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-cart-remove-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] .washi-cart-note-card {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-subtle);
+  border-radius: var(--washi-radius-sm);
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-cart-note-card strong {
+  display: block;
+  color: var(--washi-ink);
+  margin-bottom: 2px;
+}
+
+/* Order Summary Card */
+[data-torii-theme="washi"] .washi-cart-summary {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-sm);
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-head {
+  background: var(--washi-bar);
+  padding: 16px 20px;
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-head h2 {
+  margin: 0;
+  font-family: var(--font-washi-sans);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13.5px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-total {
+  padding-top: 14px;
+  border-top: 1px solid var(--washi-border);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-total-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-cart-summary-total-value {
+  font-family: var(--font-washi-mono);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--washi-vermilion-hover);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE BREAKPOINTS (320px, 375px, 768px, 1024px, 1280px, 1920px)
+   ========================================================================== */
+
+@media (min-width: 560px) {
+  [data-torii-theme="washi"] .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-torii-theme="washi"] .washi-detail-cta-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  [data-torii-theme="washi"] .washi-page,
+  [data-torii-theme="washi"] .washi-breadcrumb-inner {
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+  [data-torii-theme="washi"] .washi-cart-table-head {
+    display: grid;
+  }
+  [data-torii-theme="washi"] .washi-cart-item-card {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: center;
+    padding: 20px;
+    gap: 16px;
+  }
+  [data-torii-theme="washi"] .washi-cart-item-main {
+    grid-column: 1 / span 5;
+    align-items: center;
+  }
+  [data-torii-theme="washi"] .washi-cart-thumb {
+    width: 92px;
+    height: 92px;
+  }
+  [data-torii-theme="washi"] .washi-cart-col-price {
+    grid-column: 6 / span 2;
+    text-align: right;
+  }
+  [data-torii-theme="washi"] .washi-cart-col-qty {
+    grid-column: 8 / span 3;
+    display: flex;
+    justify-content: center;
+  }
+  [data-torii-theme="washi"] .washi-cart-col-qty .washi-qty-btn {
+    width: 32px;
+    height: 34px;
+  }
+  [data-torii-theme="washi"] .washi-cart-col-qty .washi-qty-stepper input[type="number"] {
+    width: 44px !important;
+    height: 34px !important;
+    min-height: 34px !important;
+  }
+  [data-torii-theme="washi"] .washi-cart-col-sub {
+    grid-column: 11 / span 2;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+  }
+  [data-torii-theme="washi"] .washi-cart-mobile-label {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  [data-torii-theme="washi"] .washi-detail-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 32px;
+  }
+  [data-torii-theme="washi"] .washi-detail-gallery-col {
+    grid-column: 1 / span 7;
+  }
+  [data-torii-theme="washi"] .washi-detail-info-col {
+    grid-column: 8 / span 5;
+  }
+  [data-torii-theme="washi"] .washi-cart-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 32px;
+  }
+  [data-torii-theme="washi"] .washi-cart-items-col {
+    grid-column: 1 / span 8;
+  }
+  [data-torii-theme="washi"] .washi-cart-summary {
+    grid-column: 9 / span 4;
+    position: sticky;
+    top: 100px;
+  }
+}
+
+@media (min-width: 1280px) {
+  [data-torii-theme="washi"] .washi-page,
+  [data-torii-theme="washi"] .washi-breadcrumb-inner {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+  [data-torii-theme="washi"] .washi-market-workspace {
+    grid-template-columns: 272px minmax(0, 1fr);
+    gap: 28px;
+  }
+  [data-torii-theme="washi"] .washi-market-workspace .catalog-filter-fields {
+    grid-template-columns: 1fr;
+  }
+}

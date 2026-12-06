@@ -1,0 +1,1429 @@
+[
+  {
+    "seq": 1,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-01",
+    "category": "Đồng hồ",
+    "name": "Rolex Submariner 124060",
+    "description": "Đồng hồ lặn Rolex Submariner vỏ thép Oystersteel, vành Cerachrom đen xoay đơn hướng, kim cọc dạ quang Chromalight và dây Oyster khóa an toàn. Dữ liệu trình diễn phi thương mại.",
+    "condition": "LIKE_NEW",
+    "brand": "Rolex",
+    "price": 285000000,
+    "stock": 1,
+    "image_url": "/images/catalog/watches/rolex-submariner-124060-cover.webp",
+    "images": [
+      "/images/catalog/watches/rolex-submariner-124060-cover.webp",
+      "/images/catalog/watches/rolex-submariner-124060-2.webp",
+      "/images/catalog/watches/rolex-submariner-124060-3.webp"
+    ],
+    "slug": "rolex-submariner-124060",
+    "model_or_variant": "Submariner 41mm không lịch (ảnh tham chiếu dòng Submariner)"
+  },
+  {
+    "seq": 2,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-01",
+    "category": "Đồng hồ",
+    "name": "Rolex Datejust 41",
+    "description": "Đồng hồ Rolex Datejust kinh điển với vành khía đặc trưng, kính Cyclops phóng đại lịch ngày ở góc 3 giờ và bộ máy cơ tự động chuẩn Chronometer. Dữ liệu trình diễn phi thương mại.",
+    "condition": "LIKE_NEW",
+    "brand": "Rolex",
+    "price": 265000000,
+    "stock": 1,
+    "image_url": "/images/catalog/watches/rolex-datejust-41-cover.webp",
+    "images": [
+      "/images/catalog/watches/rolex-datejust-41-cover.webp",
+      "/images/catalog/watches/rolex-datejust-41-2.webp",
+      "/images/catalog/watches/rolex-datejust-41-3.webp"
+    ],
+    "slug": "rolex-datejust-41",
+    "model_or_variant": "Datejust vành khía vàng trắng, mặt tia sáng"
+  },
+  {
+    "seq": 3,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-01",
+    "category": "Đồng hồ",
+    "name": "Rolex GMT-Master II",
+    "description": "Đồng hồ Rolex GMT-Master II hỗ trợ theo dõi đồng thời hai múi giờ với kim GMT 24 giờ độc lập và vành xoay hai chiều đặc trưng của dòng du hành. Dữ liệu trình diễn phi thương mại.",
+    "condition": "VERY_GOOD",
+    "brand": "Rolex",
+    "price": 395000000,
+    "stock": 1,
+    "image_url": "/images/catalog/watches/rolex-gmt-master-ii-cover.webp",
+    "images": [
+      "/images/catalog/watches/rolex-gmt-master-ii-cover.webp",
+      "/images/catalog/watches/rolex-gmt-master-ii-2.webp",
+      "/images/catalog/watches/rolex-gmt-master-ii-3.webp"
+    ],
+    "slug": "rolex-gmt-master-ii",
+    "model_or_variant": "GMT-Master II vành 24 giờ hai tông màu"
+  },
+  {
+    "seq": 4,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-01",
+    "category": "Đồng hồ",
+    "name": "Rolex Cosmograph Daytona",
+    "description": "Đồng hồ bấm giờ thể thao Rolex Cosmograph Daytona với thang đo tốc độ tachymeter trên vành bezel, ba mặt số phụ cân đối và bộ máy cơ chronograph chuẩn xác. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Rolex",
+    "price": 620000000,
+    "stock": 1,
+    "image_url": "/images/catalog/watches/rolex-cosmograph-daytona-cover.webp",
+    "images": [
+      "/images/catalog/watches/rolex-cosmograph-daytona-cover.webp",
+      "/images/catalog/watches/rolex-cosmograph-daytona-2.webp",
+      "/images/catalog/watches/rolex-cosmograph-daytona-3.webp"
+    ],
+    "slug": "rolex-cosmograph-daytona",
+    "model_or_variant": "Cosmograph Daytona chronograph"
+  },
+  {
+    "seq": 5,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-01",
+    "category": "Đồng hồ",
+    "name": "Rolex Explorer 40",
+    "description": "Đồng hồ thám hiểm Rolex Explorer thiết kế tối giản với mặt số đen dễ đọc, cọc số 3-6-9 đặc trưng, vỏ thép bền bỉ và khả năng chống nước 100m. Dữ liệu trình diễn phi thương mại.",
+    "condition": "VERY_GOOD",
+    "brand": "Rolex",
+    "price": 215000000,
+    "stock": 1,
+    "image_url": "/images/catalog/watches/rolex-explorer-40-cover.webp",
+    "images": [
+      "/images/catalog/watches/rolex-explorer-40-cover.webp"
+    ],
+    "slug": "rolex-explorer-40",
+    "model_or_variant": "Explorer mặt số đen 3-6-9 (ảnh tham chiếu dòng Explorer)"
+  },
+  {
+    "seq": 6,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-02",
+    "category": "Túi xách hàng hiệu",
+    "name": "Louis Vuitton Noé Monogram Canvas",
+    "description": "Túi xách dáng bucket Louis Vuitton Noé chế tác từ chất liệu Monogram Canvas trứ danh kết hợp quai da Vachetta tự nhiên và miệng túi dây rút biểu tượng. Dữ liệu trình diễn.",
+    "condition": "VERY_GOOD",
+    "brand": "Louis Vuitton",
+    "price": 46500000,
+    "stock": 1,
+    "image_url": "/images/catalog/designer-bags/louis-vuitton-noe-monogram-cover.webp",
+    "images": [
+      "/images/catalog/designer-bags/louis-vuitton-noe-monogram-cover.webp"
+    ],
+    "slug": "louis-vuitton-noe-monogram",
+    "model_or_variant": "Noé Monogram Canvas dây rút cổ điển"
+  },
+  {
+    "seq": 7,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-02",
+    "category": "Túi xách hàng hiệu",
+    "name": "Louis Vuitton Bucket GM Monogram",
+    "description": "Túi đeo vai Louis Vuitton Bucket GM họa tiết Monogram Canvas với hai quai da chỉnh độ dài, đáy gia cố chắc chắn và không gian chứa đồ rộng rãi. Dữ liệu trình diễn phi thương mại.",
+    "condition": "GOOD",
+    "brand": "Louis Vuitton",
+    "price": 38500000,
+    "stock": 1,
+    "image_url": "/images/catalog/designer-bags/louis-vuitton-bucket-gm-monogram-cover.webp",
+    "images": [
+      "/images/catalog/designer-bags/louis-vuitton-bucket-gm-monogram-cover.webp"
+    ],
+    "slug": "louis-vuitton-bucket-gm-monogram",
+    "model_or_variant": "Bucket GM Monogram Shoulder Bag"
+  },
+  {
+    "seq": 8,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-02",
+    "category": "Túi xách hàng hiệu",
+    "name": "Hermès Birkin Da Tự Nhiên",
+    "description": "Túi xách biểu tượng Hermès Birkin hoàn thiện thủ công từ da cao cấp, khóa xoay kim loại đặc trưng và phom đứng sang trọng được giới sưu tầm săn đón. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Hermès",
+    "price": 385000000,
+    "stock": 1,
+    "image_url": "/images/catalog/designer-bags/hermes-birkin-classic-leather-cover.webp",
+    "images": [
+      "/images/catalog/designer-bags/hermes-birkin-classic-leather-cover.webp",
+      "/images/catalog/designer-bags/hermes-birkin-classic-leather-2.webp"
+    ],
+    "slug": "hermes-birkin-classic-leather",
+    "model_or_variant": "Hermès Birkin chế tác thủ công"
+  },
+  {
+    "seq": 9,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-02",
+    "category": "Túi xách hàng hiệu",
+    "name": "Hermès Kelly Cổ Điển",
+    "description": "Túi xách Hermès Kelly dáng hình thang thanh lịch với quai xách đơn, nắp gập cài khóa đặc trưng và đường chỉ khâu tay tinh xảo theo chuẩn thủ công Pháp. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Hermès",
+    "price": 345000000,
+    "stock": 1,
+    "image_url": "/images/catalog/designer-bags/hermes-kelly-structured-bag-cover.webp",
+    "images": [
+      "/images/catalog/designer-bags/hermes-kelly-structured-bag-cover.webp",
+      "/images/catalog/designer-bags/hermes-kelly-structured-bag-2.webp"
+    ],
+    "slug": "hermes-kelly-structured-bag",
+    "model_or_variant": "Hermès Kelly quai đơn phom hình thang"
+  },
+  {
+    "seq": 10,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-02",
+    "category": "Túi xách hàng hiệu",
+    "name": "Chanel 2.55 Classic Flap",
+    "description": "Túi đeo vai Chanel 2.55 biểu tượng với họa tiết da chần trám kinh điển, khóa gập kim loại tinh tế và dây đeo xích thanh lịch phù hợp nhiều dịp trang trọng. Dữ liệu trình diễn.",
+    "condition": "VERY_GOOD",
+    "brand": "Chanel",
+    "price": 245000000,
+    "stock": 1,
+    "image_url": "/images/catalog/designer-bags/chanel-255-classic-flap-cover.webp",
+    "images": [
+      "/images/catalog/designer-bags/chanel-255-classic-flap-cover.webp"
+    ],
+    "slug": "chanel-255-classic-flap",
+    "model_or_variant": "Chanel 2.55 da chần bông dây xích"
+  },
+  {
+    "seq": 11,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-03",
+    "category": "Trang sức & đá quý",
+    "name": "Tiffany & Co. Dây Chuyền Vàng Chế Tác Cổ Điển",
+    "description": "Ảnh tham chiếu dây chuyền vàng chế tác tinh xảo của Tiffany & Co. thuộc bộ sưu tập bảo tàng Walters (Public Domain). Nội dung phục vụ trình diễn học tập, không bán hiện vật gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Tiffany & Co.",
+    "price": 98000000,
+    "stock": 1,
+    "image_url": "/images/catalog/jewelry-gemstones/tiffany-gold-art-necklace-572121-cover.webp",
+    "images": [
+      "/images/catalog/jewelry-gemstones/tiffany-gold-art-necklace-572121-cover.webp"
+    ],
+    "slug": "tiffany-gold-art-necklace-572121",
+    "model_or_variant": "Hồ sơ tham chiếu Walters 57.2121 (Tiffany & Co.)"
+  },
+  {
+    "seq": 12,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-03",
+    "category": "Trang sức & đá quý",
+    "name": "Tiffany & Co. Dây Chuyền Mặt Đá Quý Thủ Công",
+    "description": "Ảnh tham chiếu dây chuyền mặt đá quý thủ công Tiffany & Co. (hồ sơ Walters 57.2168, Public Domain) với chi tiết chạm khắc cân đối. Phục vụ trình diễn, không bán hiện vật bảo tàng.",
+    "condition": "VERY_GOOD",
+    "brand": "Tiffany & Co.",
+    "price": 115000000,
+    "stock": 1,
+    "image_url": "/images/catalog/jewelry-gemstones/tiffany-pendant-necklace-572168-cover.webp",
+    "images": [
+      "/images/catalog/jewelry-gemstones/tiffany-pendant-necklace-572168-cover.webp",
+      "/images/catalog/jewelry-gemstones/tiffany-pendant-necklace-572168-2.webp"
+    ],
+    "slug": "tiffany-pendant-necklace-572168",
+    "model_or_variant": "Hồ sơ tham chiếu Walters 57.2168 (Tiffany & Co.)"
+  },
+  {
+    "seq": 13,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-03",
+    "category": "Trang sức & đá quý",
+    "name": "Tiffany & Co. Trâm Cài Đá Quý Phong Cách Ai Cập",
+    "description": "Ảnh tham chiếu trâm cài đá quý Tiffany & Co. mang cảm hứng nghệ thuật Ai Cập cổ đại (Walters 57.1482, Public Domain). Trưng bày phục vụ thuyết trình, không bán hiện vật gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Tiffany & Co.",
+    "price": 86000000,
+    "stock": 1,
+    "image_url": "/images/catalog/jewelry-gemstones/tiffany-egyptianizing-brooch-571482-cover.webp",
+    "images": [
+      "/images/catalog/jewelry-gemstones/tiffany-egyptianizing-brooch-571482-cover.webp",
+      "/images/catalog/jewelry-gemstones/tiffany-egyptianizing-brooch-571482-2.webp"
+    ],
+    "slug": "tiffany-egyptianizing-brooch-571482",
+    "model_or_variant": "Hồ sơ tham chiếu Walters 57.1482 (Tiffany & Co.)"
+  },
+  {
+    "seq": 14,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-03",
+    "category": "Trang sức & đá quý",
+    "name": "Tiffany & Co. Nhẫn Vàng Chạm Khắc Hàng Hải",
+    "description": "Ảnh tham chiếu nhẫn vàng chạm khắc họa tiết hàng hải do Tiffany & Co. chế tác (Walters 57.1123, Public Domain) gồm góc chính diện và góc nghiêng. Chỉ dùng trình diễn phi thương mại.",
+    "condition": "LIKE_NEW",
+    "brand": "Tiffany & Co.",
+    "price": 68000000,
+    "stock": 1,
+    "image_url": "/images/catalog/jewelry-gemstones/tiffany-nautical-gold-ring-571123-cover.webp",
+    "images": [
+      "/images/catalog/jewelry-gemstones/tiffany-nautical-gold-ring-571123-cover.webp",
+      "/images/catalog/jewelry-gemstones/tiffany-nautical-gold-ring-571123-2.webp"
+    ],
+    "slug": "tiffany-nautical-gold-ring-571123",
+    "model_or_variant": "Hồ sơ tham chiếu Walters 57.1123 (Tiffany & Co.)"
+  },
+  {
+    "seq": 15,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-03",
+    "category": "Trang sức & đá quý",
+    "name": "Cartier Nhẫn Vàng Ba Sắc Trinity Cổ Điển",
+    "description": "Nhẫn vàng ba sắc Cartier với ba vòng vàng đan xen hài hòa biểu trưng cho sự gắn kết, bề mặt đánh bóng gương chuẩn kim hoàn Pháp. Dữ liệu trình diễn học tập phi thương mại.",
+    "condition": "LIKE_NEW",
+    "brand": "Cartier",
+    "price": 74000000,
+    "stock": 1,
+    "image_url": "/images/catalog/jewelry-gemstones/cartier-tricolor-gold-rings-cover.webp",
+    "images": [
+      "/images/catalog/jewelry-gemstones/cartier-tricolor-gold-rings-cover.webp"
+    ],
+    "slug": "cartier-tricolor-gold-rings",
+    "model_or_variant": "Cartier Tricolor Rings (ảnh tham chiếu CC BY-SA 3.0)"
+  },
+  {
+    "seq": 16,
+    "seller_id": "qa26-seller06",
+    "category_id": "cat-04",
+    "category": "Sneakers",
+    "name": "Nike Air Force 1 '07",
+    "description": "Giày thể thao biểu tượng Nike Air Force 1 '07 phối trắng toàn bộ, thân da khâu nổi chắc chắn, mũi đục lỗ thoáng khí và đế cao su tích hợp đệm Nike Air êm ái. Dữ liệu trình diễn.",
+    "condition": "NEW",
+    "brand": "Nike",
+    "price": 2950000,
+    "stock": 3,
+    "image_url": "/images/catalog/sneakers/nike-air-force-1-07-cover.webp",
+    "images": [
+      "/images/catalog/sneakers/nike-air-force-1-07-cover.webp"
+    ],
+    "slug": "nike-air-force-1-07",
+    "model_or_variant": "CW2288-111 White on White"
+  },
+  {
+    "seq": 17,
+    "seller_id": "qa26-seller06",
+    "category_id": "cat-04",
+    "category": "Sneakers",
+    "name": "Air Jordan 1 Low",
+    "description": "Giày sneaker cổ thấp Air Jordan 1 Low lấy cảm hứng từ thiết kế bóng rổ năm 1985, thân da phối mảng màu tương phản, logo Wings gót giày và đệm Air-Sole đàn hồi. Dữ liệu trình diễn.",
+    "condition": "NEW",
+    "brand": "Jordan",
+    "price": 3450000,
+    "stock": 2,
+    "image_url": "/images/catalog/sneakers/air-jordan-1-low-cover.webp",
+    "images": [
+      "/images/catalog/sneakers/air-jordan-1-low-cover.webp",
+      "/images/catalog/sneakers/air-jordan-1-low-2.webp"
+    ],
+    "slug": "air-jordan-1-low",
+    "model_or_variant": "Air Jordan 1 Low cổ thấp"
+  },
+  {
+    "seq": 18,
+    "seller_id": "qa26-seller06",
+    "category_id": "cat-04",
+    "category": "Sneakers",
+    "name": "Nike SB Dunk Low Pro",
+    "description": "Giày trượt ván Nike SB Dunk Low Pro với lưỡi gà đệm dày, cổ giày ôm chân chắc chắn, đệm Zoom Air ở gót và đế cao su bám sàn ổn định. Dữ liệu trình diễn phi thương mại.",
+    "condition": "NEW",
+    "brand": "Nike",
+    "price": 3650000,
+    "stock": 2,
+    "image_url": "/images/catalog/sneakers/nike-sb-dunk-low-pro-cover.webp",
+    "images": [
+      "/images/catalog/sneakers/nike-sb-dunk-low-pro-cover.webp",
+      "/images/catalog/sneakers/nike-sb-dunk-low-pro-2.webp",
+      "/images/catalog/sneakers/nike-sb-dunk-low-pro-3.webp"
+    ],
+    "slug": "nike-sb-dunk-low-pro",
+    "model_or_variant": "SB Dunk Low Pro (3 góc chụp thật)"
+  },
+  {
+    "seq": 19,
+    "seller_id": "qa26-seller06",
+    "category_id": "cat-04",
+    "category": "Sneakers",
+    "name": "Nike Air Max 95 Big Bubble",
+    "description": "Giày chạy bộ cổ điển Nike Air Max 95 nổi bật với thân nhiều lớp lượn sóng lấy cảm hứng giải phẫu học và cửa sổ đệm khí Max Air lộ thiên cả mũi lẫn gót. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Nike",
+    "price": 4850000,
+    "stock": 2,
+    "image_url": "/images/catalog/sneakers/nike-air-max-95-cover.webp",
+    "images": [
+      "/images/catalog/sneakers/nike-air-max-95-cover.webp",
+      "/images/catalog/sneakers/nike-air-max-95-2.webp"
+    ],
+    "slug": "nike-air-max-95",
+    "model_or_variant": "Air Max 95 lớp sóng đa tầng"
+  },
+  {
+    "seq": 20,
+    "seller_id": "qa26-seller06",
+    "category_id": "cat-04",
+    "category": "Sneakers",
+    "name": "Nike Air Max 90",
+    "description": "Giày thể thao Nike Air Max 90 với cửa sổ đệm khí Max Air đặc trưng ở gót, mảng ốp TPU sắc nét và đế cao su rãnh Waffle bám đường linh hoạt cho di chuyển hằng ngày. Dữ liệu trình diễn.",
+    "condition": "NEW",
+    "brand": "Nike",
+    "price": 3550000,
+    "stock": 3,
+    "image_url": "/images/catalog/sneakers/nike-air-max-90-cover.webp",
+    "images": [
+      "/images/catalog/sneakers/nike-air-max-90-cover.webp",
+      "/images/catalog/sneakers/nike-air-max-90-2.webp",
+      "/images/catalog/sneakers/nike-air-max-90-3.webp"
+    ],
+    "slug": "nike-air-max-90",
+    "model_or_variant": "Nike Air Max 90 phối màu cổ điển"
+  },
+  {
+    "seq": 21,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-05",
+    "category": "Trading Card",
+    "name": "Thẻ Sưu Tầm T206 Honus Wagner (1909–1911)",
+    "description": "Ảnh tham chiếu thẻ bài sưu tầm huyền thoại T206 Honus Wagner phát hành 1909–1911 thuộc bộ sưu tập Burdick (Public Domain). Trưng bày phục vụ thuyết trình, không bán hiện vật gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "American Tobacco Co.",
+    "price": 450000000,
+    "stock": 1,
+    "image_url": "/images/catalog/trading-cards/t206-honus-wagner-1909-cover.webp",
+    "images": [
+      "/images/catalog/trading-cards/t206-honus-wagner-1909-cover.webp"
+    ],
+    "slug": "t206-honus-wagner-1909",
+    "model_or_variant": "American Tobacco Co. T206 — Burdick Collection (Public Domain)"
+  },
+  {
+    "seq": 22,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-05",
+    "category": "Trading Card",
+    "name": "Thẻ Sưu Tầm T206 Ty Cobb (1909–1911)",
+    "description": "Ảnh tham chiếu thẻ bài sưu tầm T206 Ty Cobb (1909–1911) đầy đủ mặt trước chân dung màu nền đỏ và mặt sau in nhãn cổ điển (Public Domain). Phục vụ trình diễn phi thương mại.",
+    "condition": "VERY_GOOD",
+    "brand": "American Tobacco Co.",
+    "price": 185000000,
+    "stock": 1,
+    "image_url": "/images/catalog/trading-cards/t206-ty-cobb-1909-cover.webp",
+    "images": [
+      "/images/catalog/trading-cards/t206-ty-cobb-1909-cover.webp",
+      "/images/catalog/trading-cards/t206-ty-cobb-1909-2.webp"
+    ],
+    "slug": "t206-ty-cobb-1909",
+    "model_or_variant": "American Tobacco Co. T206 — Mặt trước & Mặt sau (Public Domain)"
+  },
+  {
+    "seq": 23,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-05",
+    "category": "Trading Card",
+    "name": "Thẻ Sưu Tầm T205 Cy Young Gold Border (1911)",
+    "description": "Ảnh tham chiếu thẻ bài sưu tầm T205 Cy Young viền vàng năm 1911 in thạch bản màu đặc trưng của thời kỳ đầu lịch sử thẻ bài thể thao (Public Domain). Chỉ phục vụ thuyết trình.",
+    "condition": "GOOD",
+    "brand": "American Tobacco Co.",
+    "price": 125000000,
+    "stock": 1,
+    "image_url": "/images/catalog/trading-cards/t205-cy-young-1911-cover.webp",
+    "images": [
+      "/images/catalog/trading-cards/t205-cy-young-1911-cover.webp"
+    ],
+    "slug": "t205-cy-young-1911",
+    "model_or_variant": "T205 Gold Border Series 1911 (Public Domain)"
+  },
+  {
+    "seq": 24,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-05",
+    "category": "Trading Card",
+    "name": "Thẻ Sưu Tầm T206 Christy Mathewson (1909–1911)",
+    "description": "Ảnh tham chiếu thẻ bài sưu tầm T206 Christy Mathewson đội New York Giants phát hành giai đoạn 1909–1911 (Public Domain). Dùng làm dữ liệu minh họa phi thương mại trên TORII.",
+    "condition": "VERY_GOOD",
+    "brand": "American Tobacco Co.",
+    "price": 145000000,
+    "stock": 1,
+    "image_url": "/images/catalog/trading-cards/t206-christy-mathewson-1909-cover.webp",
+    "images": [
+      "/images/catalog/trading-cards/t206-christy-mathewson-1909-cover.webp"
+    ],
+    "slug": "t206-christy-mathewson-1909",
+    "model_or_variant": "T206 New York Giants Portrait (Public Domain)"
+  },
+  {
+    "seq": 25,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-05",
+    "category": "Trading Card",
+    "name": "Thẻ Sưu Tầm T206 Walter Johnson (1909–1911)",
+    "description": "Ảnh tham chiếu thẻ bài sưu tầm cổ điển T206 Walter Johnson (1909–1911) với kỹ thuật in thạch bản màu thủ công (Public Domain). Trưng bày phục vụ thuyết trình phi thương mại.",
+    "condition": "GOOD",
+    "brand": "American Tobacco Co.",
+    "price": 135000000,
+    "stock": 1,
+    "image_url": "/images/catalog/trading-cards/t206-walter-johnson-1909-cover.webp",
+    "images": [
+      "/images/catalog/trading-cards/t206-walter-johnson-1909-cover.webp"
+    ],
+    "slug": "t206-walter-johnson-1909",
+    "model_or_variant": "T206 Washington Portrait (Public Domain)"
+  },
+  {
+    "seq": 26,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-06",
+    "category": "Figure & mô hình",
+    "name": "Nendoroid Hatsune Miku",
+    "description": "Mô hình Nendoroid Hatsune Miku chính hãng Good Smile Company tỷ lệ chibi với khớp cử động linh hoạt, phụ kiện thay thế và đế trưng bày trong suốt. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Good Smile Company",
+    "price": 1650000,
+    "stock": 2,
+    "image_url": "/images/catalog/figures-models/nendoroid-hatsune-miku-cover.webp",
+    "images": [
+      "/images/catalog/figures-models/nendoroid-hatsune-miku-cover.webp",
+      "/images/catalog/figures-models/nendoroid-hatsune-miku-2.webp"
+    ],
+    "slug": "nendoroid-hatsune-miku",
+    "model_or_variant": "Good Smile Company Nendoroid Hatsune Miku (CC BY 2.0)"
+  },
+  {
+    "seq": 27,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-06",
+    "category": "Figure & mô hình",
+    "name": "Nendoroid Link: Breath of the Wild Ver.",
+    "description": "Mô hình nhân vật Nendoroid Link của Good Smile Company tạo hình sắc nét, sơn mờ tinh tế cùng khớp xoay đa chiều và phụ kiện chiến đấu đi kèm. Dữ liệu trình diễn phi thương mại.",
+    "condition": "LIKE_NEW",
+    "brand": "Good Smile Company",
+    "price": 1850000,
+    "stock": 2,
+    "image_url": "/images/catalog/figures-models/nendoroid-link-cover.webp",
+    "images": [
+      "/images/catalog/figures-models/nendoroid-link-cover.webp",
+      "/images/catalog/figures-models/nendoroid-link-2.webp"
+    ],
+    "slug": "nendoroid-link",
+    "model_or_variant": "Good Smile Company Nendoroid Link (CC BY 2.0)"
+  },
+  {
+    "seq": 28,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-06",
+    "category": "Figure & mô hình",
+    "name": "Nendoroid L (Death Note)",
+    "description": "Mô hình Nendoroid nhân vật thám tử L trong bộ Death Note do Good Smile Company sản xuất, hoàn thiện chi tiết dáng ngồi đặc trưng và biểu cảm chuẩn nguyên tác. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Good Smile Company",
+    "price": 1950000,
+    "stock": 1,
+    "image_url": "/images/catalog/figures-models/nendoroid-l-death-note-cover.webp",
+    "images": [
+      "/images/catalog/figures-models/nendoroid-l-death-note-cover.webp"
+    ],
+    "slug": "nendoroid-l-death-note",
+    "model_or_variant": "Good Smile Company Nendoroid L (CC BY 2.0)"
+  },
+  {
+    "seq": 29,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-06",
+    "category": "Figure & mô hình",
+    "name": "Nendoroid Light Yagami (Death Note)",
+    "description": "Mô hình Nendoroid Light Yagami dòng sưu tầm Good Smile Company với tạo hình đồng phục học sinh, phụ kiện sổ tay biểu tượng và đế trưng bày đi kèm. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Good Smile Company",
+    "price": 1950000,
+    "stock": 1,
+    "image_url": "/images/catalog/figures-models/nendoroid-light-yagami-cover.webp",
+    "images": [
+      "/images/catalog/figures-models/nendoroid-light-yagami-cover.webp"
+    ],
+    "slug": "nendoroid-light-yagami",
+    "model_or_variant": "Good Smile Company Nendoroid Light Yagami (CC BY 2.0)"
+  },
+  {
+    "seq": 30,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-06",
+    "category": "Figure & mô hình",
+    "name": "Nendoroid Kirishima (Kantai Collection)",
+    "description": "Mô hình Nendoroid Kirishima thuộc dòng Kantai Collection của Good Smile Company với bộ trang bị giáp hạm tách rời, chi tiết sơn sắc nét và khớp xoay linh hoạt. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "Good Smile Company",
+    "price": 1750000,
+    "stock": 1,
+    "image_url": "/images/catalog/figures-models/nendoroid-kirishima-kancolle-cover.webp",
+    "images": [
+      "/images/catalog/figures-models/nendoroid-kirishima-kancolle-cover.webp"
+    ],
+    "slug": "nendoroid-kirishima-kancolle",
+    "model_or_variant": "Good Smile Company Nendoroid Kirishima (CC BY 2.0)"
+  },
+  {
+    "seq": 31,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-07",
+    "category": "LEGO sưu tầm",
+    "name": "LEGO Titanic 10294",
+    "description": "Bộ mô hình trưng bày LEGO Titanic 10294 tỷ lệ 1:200 tái hiện khoang tàu, bốn ống khói biểu tượng và buồng máy có thể tách rời theo từng phân đoạn. Dữ liệu trình diễn phi thương mại.",
+    "condition": "LIKE_NEW",
+    "brand": "LEGO",
+    "price": 18500000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-lego/lego-titanic-10294-cover.webp",
+    "images": [
+      "/images/catalog/collectible-lego/lego-titanic-10294-cover.webp",
+      "/images/catalog/collectible-lego/lego-titanic-10294-2.webp",
+      "/images/catalog/collectible-lego/lego-titanic-10294-3.webp"
+    ],
+    "slug": "lego-titanic-10294",
+    "model_or_variant": "LEGO Icons 10294 — tỷ lệ 1:200 (ảnh CC BY-NC-SA / CC BY-SA)"
+  },
+  {
+    "seq": 32,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-07",
+    "category": "LEGO sưu tầm",
+    "name": "LEGO Eiffel Tower 10307",
+    "description": "Bộ lắp ráp kiến trúc LEGO Eiffel Tower 10307 nổi bật với kết cấu giàn thép đối xứng nhiều tầng, vòm chân đế công viên và chiều cao trưng bày ấn tượng. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "LEGO",
+    "price": 16800000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-lego/lego-eiffel-tower-10307-cover.webp",
+    "images": [
+      "/images/catalog/collectible-lego/lego-eiffel-tower-10307-cover.webp",
+      "/images/catalog/collectible-lego/lego-eiffel-tower-10307-2.webp",
+      "/images/catalog/collectible-lego/lego-eiffel-tower-10307-3.webp"
+    ],
+    "slug": "lego-eiffel-tower-10307",
+    "model_or_variant": "LEGO Icons 10307 — mô hình tháp Eiffel trưng bày (CC BY 2.0)"
+  },
+  {
+    "seq": 33,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-07",
+    "category": "LEGO sưu tầm",
+    "name": "LEGO Star Wars Millennium Falcon 75192",
+    "description": "Siêu phẩm LEGO Star Wars Ultimate Collector Series Millennium Falcon 75192 với 7.541 mảnh ghép, khoang lái chi tiết, đĩa cảm biến thay thế và khung thân đồ sộ. Dữ liệu trình diễn.",
+    "condition": "NEW",
+    "brand": "LEGO",
+    "price": 22500000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-lego/lego-star-wars-millennium-falcon-75192-cover.webp",
+    "images": [
+      "/images/catalog/collectible-lego/lego-star-wars-millennium-falcon-75192-cover.webp",
+      "/images/catalog/collectible-lego/lego-star-wars-millennium-falcon-75192-2.webp"
+    ],
+    "slug": "lego-star-wars-millennium-falcon-75192",
+    "model_or_variant": "UCS 75192 — 7.541 chi tiết (CC BY 2.0 / CC BY-SA 2.0)"
+  },
+  {
+    "seq": 34,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-07",
+    "category": "LEGO sưu tầm",
+    "name": "LEGO The Lord of the Rings: Rivendell 10316",
+    "description": "Bộ sưu tầm LEGO The Lord of the Rings: Rivendell 10316 tái hiện thung lũng tiên cảnh với mái ngói màu tinh xảo, cây lá thu, cầu đá và quảng trường Hội đồng Elrond. Dữ liệu trình diễn.",
+    "condition": "NEW",
+    "brand": "LEGO",
+    "price": 13900000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-lego/lego-lord-of-the-rings-rivendell-10316-cover.webp",
+    "images": [
+      "/images/catalog/collectible-lego/lego-lord-of-the-rings-rivendell-10316-cover.webp",
+      "/images/catalog/collectible-lego/lego-lord-of-the-rings-rivendell-10316-2.webp",
+      "/images/catalog/collectible-lego/lego-lord-of-the-rings-rivendell-10316-3.webp"
+    ],
+    "slug": "lego-lord-of-the-rings-rivendell-10316",
+    "model_or_variant": "LEGO Icons 10316 (CC BY-NC 2.0)"
+  },
+  {
+    "seq": 35,
+    "seller_id": "qa26-seller01",
+    "category_id": "cat-07",
+    "category": "LEGO sưu tầm",
+    "name": "LEGO Harry Potter Hogwarts Castle 71043",
+    "description": "Bộ mô hình lâu đài LEGO Harry Potter Hogwarts Castle 71043 với hơn 6.000 chi tiết mô phỏng Đại Sảnh Đường, tháp đồng hồ, cầu đá và các phòng học biểu tượng. Dữ liệu trình diễn.",
+    "condition": "LIKE_NEW",
+    "brand": "LEGO",
+    "price": 12400000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-lego/lego-harry-potter-hogwarts-castle-71043-cover.webp",
+    "images": [
+      "/images/catalog/collectible-lego/lego-harry-potter-hogwarts-castle-71043-cover.webp",
+      "/images/catalog/collectible-lego/lego-harry-potter-hogwarts-castle-71043-2.webp",
+      "/images/catalog/collectible-lego/lego-harry-potter-hogwarts-castle-71043-3.webp"
+    ],
+    "slug": "lego-harry-potter-hogwarts-castle-71043",
+    "model_or_variant": "Hogwarts Castle Microscale Collector Set (CC BY-SA / CC BY-NC)"
+  },
+  {
+    "seq": 36,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-08",
+    "category": "Đồ cổ",
+    "name": "Bình gốm men ngọc Longquan thời Minh",
+    "description": "Ảnh tham chiếu bình gốm men ngọc Longquan thời Minh thế kỷ 15 (hồ sơ The Met 47443, Open Access CC0). Chỉ giới thiệu tư liệu thuyết trình, không chào bán hiện vật bảo tàng.",
+    "condition": "VERY_GOOD",
+    "brand": "Gốm Longquan (Tham chiếu Met)",
+    "price": 185000000,
+    "stock": 1,
+    "image_url": "/images/catalog/antiques/binh-gom-men-ngoc-longquan-thoi-minh-cover.webp",
+    "images": [
+      "/images/catalog/antiques/binh-gom-men-ngoc-longquan-thoi-minh-cover.webp",
+      "/images/catalog/antiques/binh-gom-men-ngoc-longquan-thoi-minh-2.webp",
+      "/images/catalog/antiques/binh-gom-men-ngoc-longquan-thoi-minh-3.webp"
+    ],
+    "slug": "binh-gom-men-ngoc-longquan-thoi-minh",
+    "model_or_variant": "Hồ sơ tham chiếu The Met 47443 (thế kỷ 15, CC0)"
+  },
+  {
+    "seq": 37,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-08",
+    "category": "Đồ cổ",
+    "name": "Gương đồng Trung Quốc thời Hán",
+    "description": "Ảnh tham chiếu gương đồng cổ đúc hoa văn nổi hình học đối xứng thời Hán (hồ sơ The Met 61420, Open Access CC0). Tư liệu phục vụ thuyết trình, không chào bán hiện vật gốc.",
+    "condition": "GOOD",
+    "brand": "Cổ vật đồng (Tham chiếu Met)",
+    "price": 95000000,
+    "stock": 1,
+    "image_url": "/images/catalog/antiques/guong-dong-trung-quoc-thoi-han-cover.webp",
+    "images": [
+      "/images/catalog/antiques/guong-dong-trung-quoc-thoi-han-cover.webp"
+    ],
+    "slug": "guong-dong-trung-quoc-thoi-han",
+    "model_or_variant": "Hồ sơ tham chiếu The Met 61420 (CC0)"
+  },
+  {
+    "seq": 38,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-08",
+    "category": "Đồ cổ",
+    "name": "Hộp trà Nhật Bản đầu thời Edo",
+    "description": "Ảnh tham chiếu hộp trà gốm chaire Nhật Bản đầu thời Edo thế kỷ 17 phủ men nâu trầm tự nhiên (hồ sơ The Met 52206, CC0). Chỉ dùng trình diễn, không bán hiện vật bảo tàng.",
+    "condition": "VERY_GOOD",
+    "brand": "Trà cụ Edo (Tham chiếu Met)",
+    "price": 120000000,
+    "stock": 1,
+    "image_url": "/images/catalog/antiques/hop-tra-nhat-ban-dau-thoi-edo-cover.webp",
+    "images": [
+      "/images/catalog/antiques/hop-tra-nhat-ban-dau-thoi-edo-cover.webp",
+      "/images/catalog/antiques/hop-tra-nhat-ban-dau-thoi-edo-2.webp",
+      "/images/catalog/antiques/hop-tra-nhat-ban-dau-thoi-edo-3.webp"
+    ],
+    "slug": "hop-tra-nhat-ban-dau-thoi-edo",
+    "model_or_variant": "Hồ sơ tham chiếu The Met 52206 (thế kỷ 17, CC0)"
+  },
+  {
+    "seq": 39,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-08",
+    "category": "Đồ cổ",
+    "name": "Đồng hồ cổ Pháp thế kỷ 18 — Rue de Bondy",
+    "description": "Ảnh tham chiếu đồng hồ để bàn Pháp thế kỷ 18 chế tác đồng mạ vàng tinh xảo (hồ sơ The Met 191994, Open Access CC0). Tư liệu minh họa thuyết trình, không bán hiện vật bảo tàng.",
+    "condition": "VERY_GOOD",
+    "brand": "Chế tác Pháp TK18 (Tham chiếu Met)",
+    "price": 240000000,
+    "stock": 1,
+    "image_url": "/images/catalog/antiques/dong-ho-co-phap-the-ky-18-rue-de-bondy-cover.webp",
+    "images": [
+      "/images/catalog/antiques/dong-ho-co-phap-the-ky-18-rue-de-bondy-cover.webp"
+    ],
+    "slug": "dong-ho-co-phap-the-ky-18-rue-de-bondy",
+    "model_or_variant": "Hồ sơ tham chiếu The Met 191994 (thế kỷ 18, CC0)"
+  },
+  {
+    "seq": 40,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-08",
+    "category": "Đồ cổ",
+    "name": "Đồng hồ bỏ túi Breguet et Fils",
+    "description": "Ảnh tham chiếu đồng hồ bỏ túi Breguet et Fils khoảng năm 1900 gồm mặt số và chi tiết bộ máy cơ tinh xảo (hồ sơ The Met 206812, CC0). Tư liệu thuyết trình, không bán hiện vật gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Breguet et Fils (Tham chiếu Met)",
+    "price": 310000000,
+    "stock": 1,
+    "image_url": "/images/catalog/antiques/dong-ho-bo-tui-breguet-et-fils-cover.webp",
+    "images": [
+      "/images/catalog/antiques/dong-ho-bo-tui-breguet-et-fils-cover.webp",
+      "/images/catalog/antiques/dong-ho-bo-tui-breguet-et-fils-2.webp",
+      "/images/catalog/antiques/dong-ho-bo-tui-breguet-et-fils-3.webp"
+    ],
+    "slug": "dong-ho-bo-tui-breguet-et-fils",
+    "model_or_variant": "Hồ sơ tham chiếu The Met 206812 (ca. 1900, CC0)"
+  },
+  {
+    "seq": 41,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-09",
+    "category": "Tranh nghệ thuật",
+    "name": "Vincent van Gogh — The Bedroom",
+    "description": "Ảnh tham chiếu kiệt tác sơn dầu The Bedroom (1889) của Vincent van Gogh thuộc Art Institute of Chicago (Public Domain). Nội dung phục vụ thuyết trình, không bán tác phẩm gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Vincent van Gogh",
+    "price": 520000000,
+    "stock": 1,
+    "image_url": "/images/catalog/fine-art/vincent-van-gogh-the-bedroom-cover.webp",
+    "images": [
+      "/images/catalog/fine-art/vincent-van-gogh-the-bedroom-cover.webp"
+    ],
+    "slug": "vincent-van-gogh-the-bedroom",
+    "model_or_variant": "Tác phẩm năm 1889 — Hồ sơ tham chiếu AIC 28560 (Public Domain)"
+  },
+  {
+    "seq": 42,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-09",
+    "category": "Tranh nghệ thuật",
+    "name": "Claude Monet — Water Lilies (1906)",
+    "description": "Ảnh tham chiếu tác phẩm ấn tượng Water Lilies (1906) của danh họa Claude Monet thuộc bộ sưu tập Art Institute of Chicago (Public Domain). Phục vụ thuyết trình, không bán bản gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Claude Monet",
+    "price": 490000000,
+    "stock": 1,
+    "image_url": "/images/catalog/fine-art/claude-monet-water-lilies-1906-cover.webp",
+    "images": [
+      "/images/catalog/fine-art/claude-monet-water-lilies-1906-cover.webp"
+    ],
+    "slug": "claude-monet-water-lilies-1906",
+    "model_or_variant": "Tác phẩm năm 1906 — Hồ sơ tham chiếu AIC 16568 (Public Domain)"
+  },
+  {
+    "seq": 43,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-09",
+    "category": "Tranh nghệ thuật",
+    "name": "Georges Seurat — A Sunday on La Grande Jatte",
+    "description": "Ảnh tham chiếu danh họa điểm chấm A Sunday on La Grande Jatte (1884) của Georges Seurat tại Art Institute of Chicago (Public Domain). Trưng bày học tập, không bán hiện vật gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Georges Seurat",
+    "price": 550000000,
+    "stock": 1,
+    "image_url": "/images/catalog/fine-art/georges-seurat-a-sunday-on-la-grande-jatte-cover.webp",
+    "images": [
+      "/images/catalog/fine-art/georges-seurat-a-sunday-on-la-grande-jatte-cover.webp"
+    ],
+    "slug": "georges-seurat-a-sunday-on-la-grande-jatte",
+    "model_or_variant": "Tác phẩm 1884–1886 — Hồ sơ tham chiếu AIC 27992 (Public Domain)"
+  },
+  {
+    "seq": 44,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-09",
+    "category": "Tranh nghệ thuật",
+    "name": "Gustave Caillebotte — Paris Street; Rainy Day",
+    "description": "Ảnh tham chiếu tác phẩm hiện thực ấn tượng Paris Street; Rainy Day (1877) của Gustave Caillebotte tại Art Institute of Chicago (Public Domain). Tư liệu thuyết trình phi thương mại.",
+    "condition": "VERY_GOOD",
+    "brand": "Gustave Caillebotte",
+    "price": 480000000,
+    "stock": 1,
+    "image_url": "/images/catalog/fine-art/gustave-caillebotte-paris-street-rainy-day-cover.webp",
+    "images": [
+      "/images/catalog/fine-art/gustave-caillebotte-paris-street-rainy-day-cover.webp"
+    ],
+    "slug": "gustave-caillebotte-paris-street-rainy-day",
+    "model_or_variant": "Tác phẩm năm 1877 — Hồ sơ tham chiếu AIC 20684 (Public Domain)"
+  },
+  {
+    "seq": 45,
+    "seller_id": "usr-seller-01",
+    "category_id": "cat-09",
+    "category": "Tranh nghệ thuật",
+    "name": "Vincent van Gogh — Wheat Field with Cypresses",
+    "description": "Ảnh tham chiếu kiệt tác Wheat Field with Cypresses (1889) của Vincent van Gogh tại The Metropolitan Museum of Art (Open Access CC0). Chỉ phục vụ trình diễn, không bán tác phẩm gốc.",
+    "condition": "VERY_GOOD",
+    "brand": "Vincent van Gogh",
+    "price": 560000000,
+    "stock": 1,
+    "image_url": "/images/catalog/fine-art/vincent-van-gogh-wheat-field-with-cypresses-cover.webp",
+    "images": [
+      "/images/catalog/fine-art/vincent-van-gogh-wheat-field-with-cypresses-cover.webp"
+    ],
+    "slug": "vincent-van-gogh-wheat-field-with-cypresses",
+    "model_or_variant": "Tác phẩm năm 1889 — Hồ sơ tham chiếu The Met 436535 (CC0)"
+  },
+  {
+    "seq": 46,
+    "seller_id": "qa26-seller02",
+    "category_id": "cat-10",
+    "category": "Máy ảnh & ống kính",
+    "name": "Nikon Z 8",
+    "description": "Thân máy ảnh mirrorless full-frame chuyên nghiệp Nikon Z 8 cảm biến xếp chồng 45.7MP, quay video 8K RAW nội bộ, lấy nét nhận diện chủ thể nhanh nhạy và thân hợp kim bền bỉ.",
+    "condition": "LIKE_NEW",
+    "brand": "Nikon",
+    "price": 86500000,
+    "stock": 2,
+    "image_url": "/images/catalog/cameras-lenses/nikon-z-8-cover.webp",
+    "images": [
+      "/images/catalog/cameras-lenses/nikon-z-8-cover.webp",
+      "/images/catalog/cameras-lenses/nikon-z-8-2.webp",
+      "/images/catalog/cameras-lenses/nikon-z-8-3.webp"
+    ],
+    "slug": "nikon-z-8",
+    "model_or_variant": "Thân máy Mirrorless Full-Frame 45.7MP (Body 1695)"
+  },
+  {
+    "seq": 47,
+    "seller_id": "qa26-seller02",
+    "category_id": "cat-10",
+    "category": "Máy ảnh & ống kính",
+    "name": "Nikon Z6III",
+    "description": "Máy ảnh Nikon Z6III cảm biến full-frame bán xếp chồng 24.5MP, bộ xử lý EXPEED 7, kính ngắm EVF siêu sáng và khả năng quay 6K RAW mượt mà cho cả nhiếp ảnh lẫn quay phim.",
+    "condition": "NEW",
+    "brand": "Nikon",
+    "price": 59900000,
+    "stock": 2,
+    "image_url": "/images/catalog/cameras-lenses/nikon-z6iii-cover.webp",
+    "images": [
+      "/images/catalog/cameras-lenses/nikon-z6iii-cover.webp",
+      "/images/catalog/cameras-lenses/nikon-z6iii-2.webp",
+      "/images/catalog/cameras-lenses/nikon-z6iii-3.webp"
+    ],
+    "slug": "nikon-z6iii",
+    "model_or_variant": "Thân máy Full-Frame 24.5MP Partially-Stacked (1892)"
+  },
+  {
+    "seq": 48,
+    "seller_id": "qa26-seller02",
+    "category_id": "cat-10",
+    "category": "Máy ảnh & ống kính",
+    "name": "Nikon Z f",
+    "description": "Máy ảnh mirrorless full-frame Nikon Z f kết hợp ngoại hình cơ học lấy cảm hứng từ FM2 với vòng xoay đồng thau, cảm biến 24.5MP và chống rung thân máy 8 stop ấn tượng.",
+    "condition": "NEW",
+    "brand": "Nikon",
+    "price": 47500000,
+    "stock": 2,
+    "image_url": "/images/catalog/cameras-lenses/nikon-z-f-cover.webp",
+    "images": [
+      "/images/catalog/cameras-lenses/nikon-z-f-cover.webp",
+      "/images/catalog/cameras-lenses/nikon-z-f-2.webp",
+      "/images/catalog/cameras-lenses/nikon-z-f-3.webp"
+    ],
+    "slug": "nikon-z-f",
+    "model_or_variant": "Thân máy Full-Frame thiết kế hoài cổ (1761)"
+  },
+  {
+    "seq": 49,
+    "seller_id": "qa26-seller02",
+    "category_id": "cat-10",
+    "category": "Máy ảnh & ống kính",
+    "name": "NIKKOR Z 50mm f/1.8 S",
+    "description": "Ống kính tiêu cự chuẩn NIKKOR Z 50mm f/1.8 S thuộc dòng S-Line cao cấp cho độ sắc nét biên ấn tượng ngay tại f/1.8, lớp phủ Nano Crystal chống lóa và lấy nét êm ái.",
+    "condition": "LIKE_NEW",
+    "brand": "Nikon",
+    "price": 13200000,
+    "stock": 3,
+    "image_url": "/images/catalog/cameras-lenses/nikkor-z-50mm-f18-s-cover.webp",
+    "images": [
+      "/images/catalog/cameras-lenses/nikkor-z-50mm-f18-s-cover.webp",
+      "/images/catalog/cameras-lenses/nikkor-z-50mm-f18-s-2.webp",
+      "/images/catalog/cameras-lenses/nikkor-z-50mm-f18-s-3.webp"
+    ],
+    "slug": "nikkor-z-50mm-f18-s",
+    "model_or_variant": "Ống kính prime S-Line ngàm Z (20083)"
+  },
+  {
+    "seq": 50,
+    "seller_id": "qa26-seller02",
+    "category_id": "cat-10",
+    "category": "Máy ảnh & ống kính",
+    "name": "NIKKOR Z 24-70mm f/2.8 S",
+    "description": "Ống kính zoom đa dụng chuyên nghiệp NIKKOR Z 24-70mm f/2.8 S khẩu độ lớn toàn dải, hệ lấy nét đa nhóm sắc nét, phủ ARNEO chống bóng ma và màn hình OLED hiển thị thông số.",
+    "condition": "LIKE_NEW",
+    "brand": "Nikon",
+    "price": 46800000,
+    "stock": 2,
+    "image_url": "/images/catalog/cameras-lenses/nikkor-z-24-70mm-f28-s-cover.webp",
+    "images": [
+      "/images/catalog/cameras-lenses/nikkor-z-24-70mm-f28-s-cover.webp",
+      "/images/catalog/cameras-lenses/nikkor-z-24-70mm-f28-s-2.webp"
+    ],
+    "slug": "nikkor-z-24-70mm-f28-s",
+    "model_or_variant": "Ống kính zoom chuyên nghiệp khẩu f/2.8 S-Line (20089)"
+  },
+  {
+    "seq": 51,
+    "seller_id": "qa26-seller05",
+    "category_id": "cat-11",
+    "category": "Nhạc cụ",
+    "name": "Yamaha C3X Grand Piano",
+    "description": "Đại dương cầm Yamaha dòng C3 dài 186cm hoàn thiện sơn đen bóng gương, bảng cộng hưởng gỗ vân sam chọn lọc cho âm sắc cân bằng, giàu nội lực cho phòng hòa nhạc và thu âm.",
+    "condition": "LIKE_NEW",
+    "brand": "Yamaha",
+    "price": 685000000,
+    "stock": 1,
+    "image_url": "/images/catalog/musical-instruments/yamaha-c3x-grand-piano-cover.webp",
+    "images": [
+      "/images/catalog/musical-instruments/yamaha-c3x-grand-piano-cover.webp",
+      "/images/catalog/musical-instruments/yamaha-c3x-grand-piano-2.webp"
+    ],
+    "slug": "yamaha-c3x-grand-piano",
+    "model_or_variant": "Đại dương cầm dòng Yamaha C3 / CX Series"
+  },
+  {
+    "seq": 52,
+    "seller_id": "qa26-seller05",
+    "category_id": "cat-11",
+    "category": "Nhạc cụ",
+    "name": "Yamaha YAS-62 Alto Saxophone",
+    "description": "Kèn Alto Saxophone chuyên nghiệp Yamaha YAS-62 chế tác đồng thau mạ vàng bóng, cần cổ 62 cải tiến giúp phản hồi hơi nhạy, âm sắc ấm áp và chuẩn xác ở mọi quãng âm.",
+    "condition": "LIKE_NEW",
+    "brand": "Yamaha",
+    "price": 78500000,
+    "stock": 1,
+    "image_url": "/images/catalog/musical-instruments/yamaha-yas-62-alto-saxophone-cover.webp",
+    "images": [
+      "/images/catalog/musical-instruments/yamaha-yas-62-alto-saxophone-cover.webp",
+      "/images/catalog/musical-instruments/yamaha-yas-62-alto-saxophone-2.webp"
+    ],
+    "slug": "yamaha-yas-62-alto-saxophone",
+    "model_or_variant": "YAS-62 Professional Alto Saxophone"
+  },
+  {
+    "seq": 53,
+    "seller_id": "qa26-seller05",
+    "category_id": "cat-11",
+    "category": "Nhạc cụ",
+    "name": "Yamaha FG-365SII Acoustic Guitar",
+    "description": "Đàn guitar acoustic dòng Yamaha FG-365SII dáng thùng lớn dreadnought cổ điển, mặt gỗ nguyên tấm cho độ ngân ấm áp, cân bằng rõ ràng giữa dải trầm và dải cao. Dữ liệu trình diễn.",
+    "condition": "VERY_GOOD",
+    "brand": "Yamaha",
+    "price": 9800000,
+    "stock": 2,
+    "image_url": "/images/catalog/musical-instruments/yamaha-fg-365sii-acoustic-guitar-cover.webp",
+    "images": [
+      "/images/catalog/musical-instruments/yamaha-fg-365sii-acoustic-guitar-cover.webp",
+      "/images/catalog/musical-instruments/yamaha-fg-365sii-acoustic-guitar-2.webp"
+    ],
+    "slug": "yamaha-fg-365sii-acoustic-guitar",
+    "model_or_variant": "Yamaha FG Series Solid Top Acoustic Guitar"
+  },
+  {
+    "seq": 54,
+    "seller_id": "qa26-seller05",
+    "category_id": "cat-11",
+    "category": "Nhạc cụ",
+    "name": "Yamaha Silent Violin SV-250",
+    "description": "Đàn vĩ cầm điện Yamaha Silent Violin SV-250 thiết kế thân rỗng siêu nhẹ tương đương violin cổ điển, hệ thống hai pickup tái tạo âm sắc tự nhiên cho biểu diễn sân khấu và phòng thu.",
+    "condition": "LIKE_NEW",
+    "brand": "Yamaha",
+    "price": 29500000,
+    "stock": 1,
+    "image_url": "/images/catalog/musical-instruments/yamaha-silent-violin-sv250-cover.webp",
+    "images": [
+      "/images/catalog/musical-instruments/yamaha-silent-violin-sv250-cover.webp"
+    ],
+    "slug": "yamaha-silent-violin-sv250",
+    "model_or_variant": "Yamaha SV-250 Pro Electric/Silent Violin (CC BY-SA 3.0)"
+  },
+  {
+    "seq": 55,
+    "seller_id": "qa26-seller05",
+    "category_id": "cat-11",
+    "category": "Nhạc cụ",
+    "name": "Yamaha Pacifica 012 Electric Guitar",
+    "description": "Đàn guitar điện Yamaha Pacifica 012 cấu hình pickup H-S-S linh hoạt, cần đàn gỗ thích thon gọn dễ bấm và cầu nhún vintage đáp ứng tốt từ pop, blues tới rock hiện đại.",
+    "condition": "NEW",
+    "brand": "Yamaha",
+    "price": 6900000,
+    "stock": 2,
+    "image_url": "/images/catalog/musical-instruments/yamaha-pacifica-012-electric-guitar-cover.webp",
+    "images": [
+      "/images/catalog/musical-instruments/yamaha-pacifica-012-electric-guitar-cover.webp",
+      "/images/catalog/musical-instruments/yamaha-pacifica-012-electric-guitar-2.webp",
+      "/images/catalog/musical-instruments/yamaha-pacifica-012-electric-guitar-3.webp"
+    ],
+    "slug": "yamaha-pacifica-012-electric-guitar",
+    "model_or_variant": "Yamaha Pacifica 012 HSS (CC BY 4.0, 3 góc chụp)"
+  },
+  {
+    "seq": 56,
+    "seller_id": "qa26-seller07",
+    "category_id": "cat-12",
+    "category": "Điện thoại",
+    "name": "Apple iPhone 18 Pro",
+    "description": "Điện thoại Apple iPhone 18 Pro thế hệ mới nhất với khung hoàn thiện cao cấp, hệ thống camera Pro đa tiêu cự, màn hình OLED tần số quét thích ứng và kết nối USB-C tốc độ cao.",
+    "condition": "NEW",
+    "brand": "Apple",
+    "price": 34990000,
+    "stock": 3,
+    "image_url": "/images/catalog/phones/apple-iphone-18-pro-cover.webp",
+    "images": [
+      "/images/catalog/phones/apple-iphone-18-pro-cover.webp",
+      "/images/catalog/phones/apple-iphone-18-pro-2.webp",
+      "/images/catalog/phones/apple-iphone-18-pro-3.webp"
+    ],
+    "slug": "apple-iphone-18-pro",
+    "model_or_variant": "iPhone 18 Pro phiên bản tiêu chuẩn (CC BY-SA 4.0)"
+  },
+  {
+    "seq": 57,
+    "seller_id": "qa26-seller07",
+    "category_id": "cat-12",
+    "category": "Điện thoại",
+    "name": "Apple iPhone Air",
+    "description": "Điện thoại Apple iPhone Air nổi bật với thân máy siêu mỏng nhẹ, mặt lưng hoàn thiện mịn sang trọng, cụm camera tối giản tinh tế và thời lượng pin tối ưu cho di động hằng ngày.",
+    "condition": "NEW",
+    "brand": "Apple",
+    "price": 29990000,
+    "stock": 3,
+    "image_url": "/images/catalog/phones/apple-iphone-air-cover.webp",
+    "images": [
+      "/images/catalog/phones/apple-iphone-air-cover.webp",
+      "/images/catalog/phones/apple-iphone-air-2.webp",
+      "/images/catalog/phones/apple-iphone-air-3.webp"
+    ],
+    "slug": "apple-iphone-air",
+    "model_or_variant": "iPhone Air thiết kế siêu mỏng (CC0, 3 phiên bản màu)"
+  },
+  {
+    "seq": 58,
+    "seller_id": "qa26-seller07",
+    "category_id": "cat-12",
+    "category": "Điện thoại",
+    "name": "Apple iPhone 17",
+    "description": "Apple iPhone 17 bản tiêu chuẩn với cụm camera kép đặt dọc tinh gọn, màn hình Super Retina XDR sắc nét, hiệu năng mạnh mẽ và khung nhôm vát cạnh thoải mái khi cầm nắm.",
+    "condition": "NEW",
+    "brand": "Apple",
+    "price": 24990000,
+    "stock": 4,
+    "image_url": "/images/catalog/phones/apple-iphone-17-cover.webp",
+    "images": [
+      "/images/catalog/phones/apple-iphone-17-cover.webp",
+      "/images/catalog/phones/apple-iphone-17-2.webp",
+      "/images/catalog/phones/apple-iphone-17-3.webp"
+    ],
+    "slug": "apple-iphone-17",
+    "model_or_variant": "iPhone 17 bản tiêu chuẩn (CC0, 3 phiên bản màu)"
+  },
+  {
+    "seq": 59,
+    "seller_id": "qa26-seller07",
+    "category_id": "cat-12",
+    "category": "Điện thoại",
+    "name": "Apple iPhone 17e",
+    "description": "Apple iPhone 17e hướng tới sự gọn gàng và bền bỉ với thiết kế mặt lưng kính tối giản một camera chính độ phân giải cao, cổng USB-C tiện dụng và hiệu năng ổn định dài lâu.",
+    "condition": "NEW",
+    "brand": "Apple",
+    "price": 17990000,
+    "stock": 4,
+    "image_url": "/images/catalog/phones/apple-iphone-17e-cover.webp",
+    "images": [
+      "/images/catalog/phones/apple-iphone-17e-cover.webp",
+      "/images/catalog/phones/apple-iphone-17e-2.webp"
+    ],
+    "slug": "apple-iphone-17e",
+    "model_or_variant": "iPhone 17e màu trắng — mặt trước & mặt sau (CC BY-SA 4.0)"
+  },
+  {
+    "seq": 60,
+    "seller_id": "qa26-seller07",
+    "category_id": "cat-12",
+    "category": "Điện thoại",
+    "name": "Apple iPhone 16",
+    "description": "Apple iPhone 16 màn hình 6.1 inch gọn tay với chip A18, cụm hai camera đặt dọc hỗ trợ chụp không gian, nút Camera Control cảm ứng lực bên cạnh phải và cổng sạc USB-C.",
+    "condition": "LIKE_NEW",
+    "brand": "Apple",
+    "price": 19990000,
+    "stock": 3,
+    "image_url": "/images/catalog/phones/apple-iphone-16-cover.webp",
+    "images": [
+      "/images/catalog/phones/apple-iphone-16-cover.webp",
+      "/images/catalog/phones/apple-iphone-16-2.webp",
+      "/images/catalog/phones/apple-iphone-16-3.webp"
+    ],
+    "slug": "apple-iphone-16",
+    "model_or_variant": "iPhone 16 (không phải Plus, CC BY-SA 4.0)"
+  },
+  {
+    "seq": 61,
+    "seller_id": "qa26-seller04",
+    "category_id": "cat-13",
+    "category": "Laptop",
+    "name": "Apple MacBook Air 13 inch",
+    "description": "Laptop Apple MacBook Air 13 inch chip Apple Silicon M4 hoàn thiện nhôm nguyên khối màu bạc, thiết kế không quạt yên tĩnh, màn hình Liquid Retina sắc nét và sạc từ tính MagSafe 3.",
+    "condition": "NEW",
+    "brand": "Apple",
+    "price": 26990000,
+    "stock": 3,
+    "image_url": "/images/catalog/laptops/apple-macbook-air-13-inch-cover.webp",
+    "images": [
+      "/images/catalog/laptops/apple-macbook-air-13-inch-cover.webp"
+    ],
+    "slug": "apple-macbook-air-13-inch",
+    "model_or_variant": "MacBook Air 13-inch M4 Silver (CC0)"
+  },
+  {
+    "seq": 62,
+    "seller_id": "qa26-seller04",
+    "category_id": "cat-13",
+    "category": "Laptop",
+    "name": "Apple MacBook Pro 14 inch",
+    "description": "Laptop Apple MacBook Pro 14 inch màu Space Black màn hình Liquid Retina XDR tần số quét 120Hz, hệ thống cổng kết nối HDMI, khe thẻ SD và Thunderbolt đầy đủ cho công việc sáng tạo.",
+    "condition": "NEW",
+    "brand": "Apple",
+    "price": 42990000,
+    "stock": 2,
+    "image_url": "/images/catalog/laptops/apple-macbook-pro-14-inch-cover.webp",
+    "images": [
+      "/images/catalog/laptops/apple-macbook-pro-14-inch-cover.webp",
+      "/images/catalog/laptops/apple-macbook-pro-14-inch-2.webp",
+      "/images/catalog/laptops/apple-macbook-pro-14-inch-3.webp"
+    ],
+    "slug": "apple-macbook-pro-14-inch",
+    "model_or_variant": "MacBook Pro 14-inch Space Black (CC0 / CC BY 3.0)"
+  },
+  {
+    "seq": 63,
+    "seller_id": "qa26-seller04",
+    "category_id": "cat-13",
+    "category": "Laptop",
+    "name": "ASUS Zenbook UX32V Ultrabook",
+    "description": "Laptop mỏng nhẹ ASUS Zenbook UX32V nổi bật với nắp máy hợp kim nhôm phay xước đồng tâm đặc trưng dòng Zenbook, kiểu dáng cơ động và bàn phím gõ êm cho công việc văn phòng.",
+    "condition": "VERY_GOOD",
+    "brand": "ASUS",
+    "price": 19500000,
+    "stock": 2,
+    "image_url": "/images/catalog/laptops/asus-zenbook-ux32v-cover.webp",
+    "images": [
+      "/images/catalog/laptops/asus-zenbook-ux32v-cover.webp"
+    ],
+    "slug": "asus-zenbook-ux32v",
+    "model_or_variant": "ASUS Zenbook UX32V vỏ nhôm phay xước (CC BY-SA 4.0)"
+  },
+  {
+    "seq": 64,
+    "seller_id": "qa26-seller04",
+    "category_id": "cat-13",
+    "category": "Laptop",
+    "name": "ASUS Zenbook UX31E Ultrabook",
+    "description": "Ultrabook ASUS Zenbook UX31E thân nhôm nguyên khối vát mỏng tinh tế, bàn phím chiclet tối ưu không gian và túi chống sốc đồng bộ thuận tiện di chuyển hằng ngày. Dữ liệu trình diễn.",
+    "condition": "VERY_GOOD",
+    "brand": "ASUS",
+    "price": 17900000,
+    "stock": 2,
+    "image_url": "/images/catalog/laptops/asus-zenbook-ux31e-cover.webp",
+    "images": [
+      "/images/catalog/laptops/asus-zenbook-ux31e-cover.webp",
+      "/images/catalog/laptops/asus-zenbook-ux31e-2.webp",
+      "/images/catalog/laptops/asus-zenbook-ux31e-3.webp"
+    ],
+    "slug": "asus-zenbook-ux31e",
+    "model_or_variant": "ASUS Zenbook UX31E Ultrabook (CC BY 2.0, 3 góc chụp)"
+  },
+  {
+    "seq": 65,
+    "seller_id": "qa26-seller04",
+    "category_id": "cat-13",
+    "category": "Laptop",
+    "name": "Dell XPS 13",
+    "description": "Laptop cao cấp Dell XPS 13 nổi tiếng với màn hình viền siêu mỏng InfinityEdge, khung nhôm cắt CNC kết hợp chiếu nghỉ sợi carbon bền nhẹ và tính di động hàng đầu phân khúc.",
+    "condition": "LIKE_NEW",
+    "brand": "Dell",
+    "price": 31500000,
+    "stock": 2,
+    "image_url": "/images/catalog/laptops/dell-xps-13-cover.webp",
+    "images": [
+      "/images/catalog/laptops/dell-xps-13-cover.webp",
+      "/images/catalog/laptops/dell-xps-13-2.webp",
+      "/images/catalog/laptops/dell-xps-13-3.webp"
+    ],
+    "slug": "dell-xps-13",
+    "model_or_variant": "Dell XPS 13 viền mỏng InfinityEdge (CC BY-SA 4.0)"
+  },
+  {
+    "seq": 66,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-14",
+    "category": "Nước hoa cao cấp",
+    "name": "Bleu de Chanel Eau de Parfum",
+    "description": "Nước hoa nam Bleu de Chanel Eau de Parfum mang phong cách gỗ thơm lịch lãm với hương cam chanh mở đầu tươi mát hòa quyện gỗ tuyết tùng, đàn hương và hổ phách ấm áp.",
+    "condition": "NEW",
+    "brand": "Chanel",
+    "price": 4150000,
+    "stock": 3,
+    "image_url": "/images/catalog/luxury-fragrances/bleu-de-chanel-eau-de-parfum-cover.webp",
+    "images": [
+      "/images/catalog/luxury-fragrances/bleu-de-chanel-eau-de-parfum-cover.webp"
+    ],
+    "slug": "bleu-de-chanel-eau-de-parfum",
+    "model_or_variant": "Chai thủy tinh xanh thẫm (CC BY-NC 2.0)"
+  },
+  {
+    "seq": 67,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-14",
+    "category": "Nước hoa cao cấp",
+    "name": "Chanel Chance Eau Tendre Eau de Parfum",
+    "description": "Nước hoa nữ Chanel Chance Eau Tendre thiết kế chai tròn thanh lịch, kết hợp hương trái cây dịu ngọt, hoa nhài tinh khôi và xạ hương trắng mềm mại tạo cảm giác thanh thoát.",
+    "condition": "NEW",
+    "brand": "Chanel",
+    "price": 4250000,
+    "stock": 3,
+    "image_url": "/images/catalog/luxury-fragrances/chanel-chance-eau-de-parfum-cover.webp",
+    "images": [
+      "/images/catalog/luxury-fragrances/chanel-chance-eau-de-parfum-cover.webp",
+      "/images/catalog/luxury-fragrances/chanel-chance-eau-de-parfum-2.webp"
+    ],
+    "slug": "chanel-chance-eau-de-parfum",
+    "model_or_variant": "Chai tròn biểu tượng dòng Chanel Chance (CC BY-NC 2.0)"
+  },
+  {
+    "seq": 68,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-14",
+    "category": "Nước hoa cao cấp",
+    "name": "Chanel Coco Mademoiselle Eau de Parfum",
+    "description": "Nước hoa Chanel Coco Mademoiselle Eau de Parfum hiện đại với tầng hương cam bergamot tươi sáng, hoa hồng và hoa nhài quyến rũ trên nền hoắc hương cùng cỏ hương bài lưu hương lâu.",
+    "condition": "NEW",
+    "brand": "Chanel",
+    "price": 4390000,
+    "stock": 3,
+    "image_url": "/images/catalog/luxury-fragrances/chanel-coco-mademoiselle-eau-de-parfum-cover.webp",
+    "images": [
+      "/images/catalog/luxury-fragrances/chanel-coco-mademoiselle-eau-de-parfum-cover.webp"
+    ],
+    "slug": "chanel-coco-mademoiselle-eau-de-parfum",
+    "model_or_variant": "Eau de Parfum chai thủy tinh vát cạnh (CC BY 3.0)"
+  },
+  {
+    "seq": 69,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-14",
+    "category": "Nước hoa cao cấp",
+    "name": "Chanel N°5 Eau de Parfum",
+    "description": "Biểu tượng nước hoa cổ điển Chanel N°5 Eau de Parfum hòa quyện aldehyde, hoa hồng tháng Năm, hoa nhài xứ Grasse và vani ấm áp trong thiết kế chai thủy tinh vuông tối giản vượt thời gian.",
+    "condition": "NEW",
+    "brand": "Chanel",
+    "price": 4650000,
+    "stock": 3,
+    "image_url": "/images/catalog/luxury-fragrances/chanel-no5-eau-de-parfum-cover.webp",
+    "images": [
+      "/images/catalog/luxury-fragrances/chanel-no5-eau-de-parfum-cover.webp"
+    ],
+    "slug": "chanel-no5-eau-de-parfum",
+    "model_or_variant": "Chai thủy tinh kinh điển Chanel N°5 (CC BY 3.0 / CC BY 2.0)"
+  },
+  {
+    "seq": 70,
+    "seller_id": "qa26-seller08",
+    "category_id": "cat-14",
+    "category": "Nước hoa cao cấp",
+    "name": "Chanel Coco Eau de Parfum",
+    "description": "Nước hoa Chanel Coco Eau de Parfum mang âm hưởng phương Đông cổ điển đầy chiều sâu với hương quýt Sicily, hoa hồng, đinh hương và nền nhựa thơm hổ phách nồng nàn sang trọng.",
+    "condition": "NEW",
+    "brand": "Chanel",
+    "price": 4450000,
+    "stock": 2,
+    "image_url": "/images/catalog/luxury-fragrances/chanel-coco-eau-de-parfum-cover.webp",
+    "images": [
+      "/images/catalog/luxury-fragrances/chanel-coco-eau-de-parfum-cover.webp"
+    ],
+    "slug": "chanel-coco-eau-de-parfum",
+    "model_or_variant": "Chanel Coco Eau de Parfum (CC BY-SA 2.0)"
+  },
+  {
+    "seq": 71,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-15",
+    "category": "Xe sưu tập",
+    "name": "Ferrari F40",
+    "description": "Hồ sơ tham chiếu siêu xe sưu tầm Ferrari F40 động cơ V8 tăng áp kép 2.9L thân sợi carbon-Kevlar, biểu tượng kỷ niệm 40 năm Ferrari. Giá và tình trạng mang tính trình diễn học tập.",
+    "condition": "VERY_GOOD",
+    "brand": "Ferrari",
+    "price": 980000000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-vehicles/ferrari-f40-cover.webp",
+    "images": [
+      "/images/catalog/collectible-vehicles/ferrari-f40-cover.webp",
+      "/images/catalog/collectible-vehicles/ferrari-f40-2.webp",
+      "/images/catalog/collectible-vehicles/ferrari-f40-3.webp"
+    ],
+    "slug": "ferrari-f40",
+    "model_or_variant": "Siêu xe sưu tầm 1987–1992 (ảnh xe thật CC BY-SA / CC BY)"
+  },
+  {
+    "seq": 72,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-15",
+    "category": "Xe sưu tập",
+    "name": "Ferrari F50",
+    "description": "Hồ sơ tham chiếu siêu xe Ferrari F50 sản xuất giới hạn 349 chiếc với động cơ V12 hút khí tự nhiên 4.7L thừa hưởng công nghệ F1 và mui targa tháo rời. Dữ liệu trình diễn học tập.",
+    "condition": "VERY_GOOD",
+    "brand": "Ferrari",
+    "price": 990000000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-vehicles/ferrari-f50-cover.webp",
+    "images": [
+      "/images/catalog/collectible-vehicles/ferrari-f50-cover.webp",
+      "/images/catalog/collectible-vehicles/ferrari-f50-2.webp",
+      "/images/catalog/collectible-vehicles/ferrari-f50-3.webp"
+    ],
+    "slug": "ferrari-f50",
+    "model_or_variant": "Siêu xe sưu tầm V12 1995–1997 (ảnh xe thật CC0 / CC BY-SA)"
+  },
+  {
+    "seq": 73,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-15",
+    "category": "Xe sưu tập",
+    "name": "Ferrari Enzo",
+    "description": "Hồ sơ tham chiếu siêu xe Ferrari Enzo mang tên nhà sáng lập, khung liền khối sợi carbon, cửa cánh bướm và động cơ V12 6.0L đặt giữa. Dữ liệu trình diễn phi thương mại trên TORII.",
+    "condition": "LIKE_NEW",
+    "brand": "Ferrari",
+    "price": 970000000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-vehicles/ferrari-enzo-cover.webp",
+    "images": [
+      "/images/catalog/collectible-vehicles/ferrari-enzo-cover.webp",
+      "/images/catalog/collectible-vehicles/ferrari-enzo-2.webp",
+      "/images/catalog/collectible-vehicles/ferrari-enzo-3.webp"
+    ],
+    "slug": "ferrari-enzo",
+    "model_or_variant": "Enzo Ferrari V12 2002–2004 (ảnh xe thật CC BY-SA / CC0)"
+  },
+  {
+    "seq": 74,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-15",
+    "category": "Xe sưu tập",
+    "name": "Ferrari 288 GTO",
+    "description": "Hồ sơ tham chiếu siêu xe kinh điển Ferrari 288 GTO sản xuất giới hạn 272 chiếc, trang bị động cơ V8 twin-turbo 2.85L và thiết kế thân rộng Pininfarina. Dữ liệu trình diễn học tập.",
+    "condition": "VERY_GOOD",
+    "brand": "Ferrari",
+    "price": 950000000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-vehicles/ferrari-288-gto-cover.webp",
+    "images": [
+      "/images/catalog/collectible-vehicles/ferrari-288-gto-cover.webp",
+      "/images/catalog/collectible-vehicles/ferrari-288-gto-2.webp",
+      "/images/catalog/collectible-vehicles/ferrari-288-gto-3.webp"
+    ],
+    "slug": "ferrari-288-gto",
+    "model_or_variant": "1984–1985 Ferrari 288 GTO (ảnh xe thật CC0 / CC BY-SA)"
+  },
+  {
+    "seq": 75,
+    "seller_id": "qa26-seller03",
+    "category_id": "cat-15",
+    "category": "Xe sưu tập",
+    "name": "Ferrari 250 GTO",
+    "description": "Hồ sơ tham chiếu huyền thoại xe đua cổ điển Ferrari 250 GTO (1962–1964) chỉ 36 chiếc được chế tác với động cơ V12 Colombo 3.0L. Giá hiển thị phục vụ trình diễn phi thương mại.",
+    "condition": "VERY_GOOD",
+    "brand": "Ferrari",
+    "price": 995000000,
+    "stock": 1,
+    "image_url": "/images/catalog/collectible-vehicles/ferrari-250-gto-cover.webp",
+    "images": [
+      "/images/catalog/collectible-vehicles/ferrari-250-gto-cover.webp",
+      "/images/catalog/collectible-vehicles/ferrari-250-gto-2.webp",
+      "/images/catalog/collectible-vehicles/ferrari-250-gto-3.webp"
+    ],
+    "slug": "ferrari-250-gto",
+    "model_or_variant": "1962–1964 Ferrari 250 GTO (ảnh xe thật, không phải mô hình)"
+  }
+]

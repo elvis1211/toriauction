@@ -1,0 +1,61 @@
+@import "./tokens.css";
+@import "./typography.css";
+
+/* Reset & Base Elements */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background-color: var(--color-surface-root);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom Text Selection */
+::selection {
+  background: rgba(225, 29, 72, 0.35);
+  color: #ffffff;
+}
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-surface-root);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-elevated);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent-vermilion);
+}
+
+/* Focus Visible Indicator */
+:focus-visible {
+  outline: 2px solid var(--color-accent-vermilion);
+  outline-offset: 2px;
+}
+
+/* Layout Utilities */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--space-6);
+    padding-right: var(--space-6);
+  }
+}

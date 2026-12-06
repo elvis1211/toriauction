@@ -1,0 +1,2602 @@
+[
+  {
+    "source": "frontend/src/App.tsx",
+    "lines": 11,
+    "sha256": "2d7f965dcbf4c5d2a5d828fcfcb35e09a29840a12943b727bd0f842c0ae1569b",
+    "imports": [
+      "react-router-dom",
+      "./state/authStore",
+      "./router"
+    ],
+    "exports": [],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/auction/FeaturedAuction.tsx",
+    "lines": 189,
+    "sha256": "c6f5756809a736381dbafaa425c4f81c6bf8798b623e2d2fc419b781547181e1",
+    "imports": [
+      "react",
+      "../../utils/format",
+      "../../utils/styles",
+      "../../hooks/useCountdown",
+      "../common/Icon",
+      "../common/ProductImage",
+      "../../types/auction",
+      "../../types/liveAuction"
+    ],
+    "exports": [
+      "FeaturedItem",
+      "FeaturedAuction"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/auction/Remaining.tsx",
+    "lines": 9,
+    "sha256": "2622e1c594fff57a7e9faf585abd2c2b8920dc24dfed0928aa946104c233c1fb",
+    "imports": [
+      "../../utils/format",
+      "../../hooks/useCountdown"
+    ],
+    "exports": [
+      "Remaining"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/auction/TrendingLotCard.tsx",
+    "lines": 45,
+    "sha256": "affbc5574be74d06ca75cd601811678f3d58127e1542fd65f357505117e59977",
+    "imports": [
+      "../../utils/format",
+      "../../utils/styles",
+      "../common/Icon",
+      "../common/ProductImage",
+      "./Remaining",
+      "../../types/liveAuction"
+    ],
+    "exports": [
+      "TrendingLotCard"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/bid/BidRow.tsx",
+    "lines": 322,
+    "sha256": "05e67e8378b11fd5fe713637d7fc8598cd53e1d74ee32ee418e00a6d2e2a9643",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../common/Icon",
+      "../../hooks/useCountdown",
+      "../../services/autoBidService",
+      "../../services/apiError",
+      "../../utils/format",
+      "../../types/bid"
+    ],
+    "exports": [
+      "BidRow"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/cart/CartItemRow.tsx",
+    "lines": 40,
+    "sha256": "e34e0ac4b9712719e5927be34b7bb3f21cc1bc8a147c9d49796bf90e954044cd",
+    "imports": [
+      "../../utils/cartStyles",
+      "../common/Icon",
+      "../../hooks/useCountdown",
+      "../../types/cart"
+    ],
+    "exports": [
+      "CartItemRow"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Alert.tsx",
+    "lines": 13,
+    "sha256": "ceeac1604178b03545785fc205445d28d17d71fe09705907039f58fa9b02b161",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "Alert"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Eyebrow.tsx",
+    "lines": 10,
+    "sha256": "db7dd753d45401bf64c37293588e59e232948c36bdd63ffb7229698f054bc155",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "Eyebrow"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Field.tsx",
+    "lines": 35,
+    "sha256": "1281ea3c66af8effe45aa5607ee45bc2a359d78423c47b949488bb096abb493a",
+    "imports": [
+      "react",
+      "../../utils/styles",
+      "./Icon"
+    ],
+    "exports": [
+      "FieldProps",
+      "Field"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/FormHeader.tsx",
+    "lines": 12,
+    "sha256": "102d4404e42c4b208bb5a02f53a1411df678be8fa83ac5a2a288ff069b95f8c9",
+    "imports": [],
+    "exports": [
+      "FormHeader"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Icon.tsx",
+    "lines": 7,
+    "sha256": "ff44510f05d7437e8b4cd2e495d9009c19492b4a67f67af29d9c5aa08aabd352",
+    "imports": [],
+    "exports": [
+      "Icon"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Logo.tsx",
+    "lines": 15,
+    "sha256": "e18ef3aae5ea7bd354c8e19179b76f888d3d3e6fc4d22f1c7518cb64e500a759",
+    "imports": [
+      "react-router-dom",
+      "../../utils/constants"
+    ],
+    "exports": [
+      "Logo"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Pagination.tsx",
+    "lines": 73,
+    "sha256": "380c210643558cb4aa2c14f98566d300fe15443d68cf622bd0234c8d67d613c3",
+    "imports": [
+      "./Icon"
+    ],
+    "exports": [
+      "Pagination"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/PasswordField.tsx",
+    "lines": 25,
+    "sha256": "34ce6336839f0193f6fd214d3dbd6188e898d650f4dded24f91ce4f75c7a695e",
+    "imports": [
+      "react",
+      "./Icon",
+      "./Field",
+      "./Field"
+    ],
+    "exports": [
+      "PasswordField"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/ProductImage.tsx",
+    "lines": 18,
+    "sha256": "96895ad8a9cf95bc3f915f4909d0d596f1b5db6b3b32f16e51483267a1e20694",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "ProductImage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/Splash.tsx",
+    "lines": 9,
+    "sha256": "8bf535a6b40e7ffc410a841781b8d304ac50b0a1b27b0a2ff9e84422d158288d",
+    "imports": [
+      "../../utils/constants"
+    ],
+    "exports": [
+      "Splash"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/common/SubmitButton.tsx",
+    "lines": 12,
+    "sha256": "f7336379213b7f4e34d03050b320d2e8ad93e408f4d20c5a31467f83583bc945",
+    "imports": [
+      "react",
+      "../../utils/styles",
+      "./Icon"
+    ],
+    "exports": [
+      "SubmitButton"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/inventory/DeleteItemDialog.tsx",
+    "lines": 72,
+    "sha256": "f4982cbeb4796d5dc9988b83fee7cb24aebf0126c50ac585a747b84531505ac6",
+    "imports": [
+      "react",
+      "../common/Alert"
+    ],
+    "exports": [
+      "DeleteItemDialog"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/inventory/ItemPhotoGallery.tsx",
+    "lines": 185,
+    "sha256": "6a702de054121e6151acf063654088d2ae9da4bfa2dc004a9bba00d8a32b3a6d",
+    "imports": [
+      "react",
+      "../../utils/format",
+      "../common/Alert",
+      "../common/Icon",
+      "../common/ProductImage",
+      "../../types/product"
+    ],
+    "exports": [
+      "ItemPhotoGallery"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/inventory/PhotoUploader.tsx",
+    "lines": 155,
+    "sha256": "6d1eb3dbce4169f23853aa5a6d97da85943bbecbb2e8b09f387266f016775b43",
+    "imports": [
+      "react",
+      "../common/Icon",
+      "../../utils/photos",
+      "../../utils/photos"
+    ],
+    "exports": [
+      "PhotoUploader"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/layout/AuthLayout.tsx",
+    "lines": 50,
+    "sha256": "09e9dfb3204d410513f279ae65595a41480f1dce943f8d5770416a2366e74bae",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../../utils/constants",
+      "../common/Icon"
+    ],
+    "exports": [
+      "AuthLayout"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/layout/Footer.tsx",
+    "lines": 49,
+    "sha256": "33aea8364265d7c930d2055f7a5c40c741c80e083761011b52cd2e16ea0d348e",
+    "imports": [
+      "../../utils/constants"
+    ],
+    "exports": [
+      "Footer"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/layout/GuestNavbar.tsx",
+    "lines": 33,
+    "sha256": "5fcf2d9fa9319a64015601368715a47d8d5acd42c466f47e6a81e9f0a22aa063",
+    "imports": [
+      "react-router-dom"
+    ],
+    "exports": [
+      "GuestNavbar"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/layout/GuestOnly.tsx",
+    "lines": 19,
+    "sha256": "161084bb002a805575d4ca66487557ae7a7e60e190ce7196e96b9d8726f76bcb",
+    "imports": [
+      "react-router-dom",
+      "../../state/authStore",
+      "../common/Splash"
+    ],
+    "exports": [
+      "GuestOnly"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/layout/Navbar.tsx",
+    "lines": 390,
+    "sha256": "c97b5feb4f98918fc58066ea75d30415a272f8becdd234f6b617a2851f5f587a",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../../state/authStore",
+      "../common/Logo",
+      "../common/Icon",
+      "../../services/paymentService"
+    ],
+    "exports": [
+      "Navbar"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/layout/RoleHomeRoutes.tsx",
+    "lines": 33,
+    "sha256": "528bc1d437bebdc187cf53fc4352015980241e4aac2060a9efdcaf0e2ed9790a",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../../state/authStore",
+      "../common/Splash",
+      "../../pages/GuestHomePage"
+    ],
+    "exports": [
+      "RoleHomeRoute",
+      "RoleGuard"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/live-auction/EmptyState.tsx",
+    "lines": 24,
+    "sha256": "7b105a4725cf47e35ed1ade9e87b7cc0ad2c3226893573f49049ca05e553700f",
+    "imports": [
+      "../common/Icon"
+    ],
+    "exports": [
+      "EmptyState"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/live-auction/FilterSelect.tsx",
+    "lines": 34,
+    "sha256": "23b325f4ba5808f33995d7f153d4c1d0af88dda19f0662af1788ac27000dfaf6",
+    "imports": [
+      "../common/Icon"
+    ],
+    "exports": [
+      "FilterSelect"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/live-auction/LiveAuctionCard.tsx",
+    "lines": 212,
+    "sha256": "3f7c3620087ed0a629e06ee466c630a9c6afb2c75fc55bcb907bca35da3b339b",
+    "imports": [
+      "react-router-dom",
+      "../../utils/format",
+      "../../utils/liveAuction",
+      "../common/Icon",
+      "../common/ProductImage",
+      "../../types/liveAuction"
+    ],
+    "exports": [
+      "LiveAuctionCard",
+      "LiveAuctionCardSkeleton"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/live-auction/LotArchiveModal.tsx",
+    "lines": 84,
+    "sha256": "3721dea60238e0a68866974c20bc98fef17542655fabde745f9aea2b0927d57d",
+    "imports": [
+      "react",
+      "../../services/liveAuctionService",
+      "../../services/apiError",
+      "../../utils/format",
+      "../common/Alert",
+      "../common/Icon",
+      "../../types/liveAuction"
+    ],
+    "exports": [
+      "LotArchiveModal"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/lot/DepositModal.tsx",
+    "lines": 225,
+    "sha256": "e0b2c3a8ac45d37895cff7822b5b73ba5ec609bb6a626ed74530e1d357ce7793",
+    "imports": [
+      "react",
+      "../../services/apiError",
+      "../../services/depositService",
+      "../../utils/format",
+      "../common/Alert",
+      "../common/Icon",
+      "../../types/auction",
+      "../../types/deposit"
+    ],
+    "exports": [
+      "DepositLot",
+      "DepositModal"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/lot/LotBiddingPanel.tsx",
+    "lines": 383,
+    "sha256": "3ef9abdb8ed73cd668b2da09868444409684c98a971ba78b26aa4bdb91079991",
+    "imports": [
+      "react",
+      "../../hooks/useCountdown",
+      "../../services/apiError",
+      "../../services/autoBidService",
+      "../../services/bidService",
+      "../../utils/auctionTime",
+      "../../utils/format",
+      "../common/Alert",
+      "../common/Icon",
+      "../../types/auction",
+      "../../types/autoBid",
+      "../../types/bid",
+      "../../types/deposit"
+    ],
+    "exports": [
+      "LotLiveData",
+      "LotBiddingPanel"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/lot/LotGallery.tsx",
+    "lines": 87,
+    "sha256": "fbd00a33aa8012d391f4c21c1cc5aa2dca3d18644d015e2f2496957ad540930b",
+    "imports": [
+      "react",
+      "../common/Icon",
+      "../common/ProductImage"
+    ],
+    "exports": [
+      "LotImage",
+      "LotGallery"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/payment/GhnAddressFields.tsx",
+    "lines": 51,
+    "sha256": "e7775b31c180133906fe67f4cc6f6380a8ae505c6fece8d0f4cf1155a02271db",
+    "imports": [
+      "react",
+      "../../services/api/httpClient",
+      "../../services/apiError",
+      "../../types/payment"
+    ],
+    "exports": [
+      "GhnAddressFields"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/payments/ghn/locations/provinces"
+    ]
+  },
+  {
+    "source": "frontend/src/components/payment/PaymentLot.tsx",
+    "lines": 27,
+    "sha256": "e5c21f44d93e1b0e270e1fcbba082701d1e9d8b0f633c1d0dbd25991106100c1",
+    "imports": [
+      "../common/Icon",
+      "../../hooks/useCountdown",
+      "../../types/cart",
+      "../../utils/paymentFormat"
+    ],
+    "exports": [
+      "PaymentLot"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/payment/PaymentMethodOption.tsx",
+    "lines": 29,
+    "sha256": "50797b53efce18c747f26e1286a32caaf028198d2ae1bfc60721ffbc720922e3",
+    "imports": [
+      "../common/Icon"
+    ],
+    "exports": [
+      "PaymentMethodOption"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/EmailChangeModal.tsx",
+    "lines": 80,
+    "sha256": "c137679125be4cb52978b64d5771a877afc9c135179350a02e27c91d83061690",
+    "imports": [
+      "react",
+      "../common/Icon"
+    ],
+    "exports": [
+      "EmailChangeModal"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/index.ts",
+    "lines": 8,
+    "sha256": "0eb341dd570fd48b1db6310908e56fb9140231942cd66db4d4983c67da185c3d",
+    "imports": [
+      "./types",
+      "./ProfileToast",
+      "./ProfileBreadcrumb",
+      "./ProfileHeader",
+      "./ProfileSidebarNav",
+      "./ProfileAvatar",
+      "./ProfilePersonalForm",
+      "./EmailChangeModal"
+    ],
+    "exports": [],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/ProfileAvatar.tsx",
+    "lines": 75,
+    "sha256": "7dc659f3dd9ecd386af1da80a6bcf882c37afb94f034bcbc427e68009baeb6a7",
+    "imports": [
+      "react",
+      "../common/Icon"
+    ],
+    "exports": [
+      "ProfileAvatar"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/ProfileBreadcrumb.tsx",
+    "lines": 39,
+    "sha256": "6c95a18208736277bf7962f9ab9c5f5c66f50e51e8c3a1361b066e7a17e51e3f",
+    "imports": [
+      "react-router-dom",
+      "../common/Icon"
+    ],
+    "exports": [
+      "ProfileBreadcrumb"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/ProfileHeader.tsx",
+    "lines": 66,
+    "sha256": "5c3e9d6975d3f8b06ac270f0fc00c63ff9d72f620154554fb61eac3d4a51dd67",
+    "imports": [
+      "../common/Icon"
+    ],
+    "exports": [
+      "ProfileHeader"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/ProfilePersonalForm.tsx",
+    "lines": 321,
+    "sha256": "e1e464bee0d87b9016e09fd5089d2bf78e3b47ff8d67773de29325d9338051d1",
+    "imports": [
+      "react",
+      "../common/Icon",
+      "./types"
+    ],
+    "exports": [
+      "ProfilePersonalForm"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/ProfileSidebarNav.tsx",
+    "lines": 134,
+    "sha256": "e0c5109de647ad384e975f497817718ac3805ae4326a4e8f42ed04df260d4a31",
+    "imports": [
+      "../common/Icon",
+      "./types"
+    ],
+    "exports": [
+      "ProfileSidebarNav"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/ProfileToast.tsx",
+    "lines": 20,
+    "sha256": "81ecd6734c5a0aee2e93cf4d8c0d76efd3c3dacf21dc6ea2d3f35e24a975caac",
+    "imports": [
+      "../common/Icon",
+      "./types"
+    ],
+    "exports": [
+      "ProfileToast"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/profile/types.ts",
+    "lines": 20,
+    "sha256": "65113adc61eb84625d25ce372f629a76b568c64b72a220fad97470e5a7bdfffc",
+    "imports": [],
+    "exports": [
+      "ProfileTab",
+      "BuyerProfileState",
+      "ToastInfo"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/AuctionDetailsStep.tsx",
+    "lines": 133,
+    "sha256": "0862e83f41b02bb811d19cd09f5e8ab34c6ad394fbd4a79f94c9e5a8f9c703db",
+    "imports": [
+      "../common/Icon",
+      "./EditorFormElements",
+      "./editorTypes"
+    ],
+    "exports": [
+      "AuctionDetailsStep"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/EditorFormElements.tsx",
+    "lines": 60,
+    "sha256": "c6e9913235efa41b7475ed4e5b97fd4bdf12cde1aaef5f285c9226b4f0563c43",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "SectionHeading",
+      "Field",
+      "Toggle",
+      "PreviewValue"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/editorTypes.ts",
+    "lines": 96,
+    "sha256": "67ff761c4635580d4c4b8a7a103c81e1cf2310201eaf20db5de54dda63c821ef",
+    "imports": [
+      "../../types/sellerAuction"
+    ],
+    "exports": [
+      "InventoryItem",
+      "FormState",
+      "inputClass",
+      "sectionClass",
+      "dateTimeInputValue",
+      "defaultForm",
+      "auctionForm",
+      "amount"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/OptionalSettingsStep.tsx",
+    "lines": 56,
+    "sha256": "ddec942fdb2be9d3005b0e9a1da2b3eca192cc58c333c84198a1ae03d2939001",
+    "imports": [
+      "./EditorFormElements",
+      "./editorTypes"
+    ],
+    "exports": [
+      "OptionalSettingsStep"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/ProductSelectorStep.tsx",
+    "lines": 134,
+    "sha256": "68077b4186bc49dacd3f4b1e9c34db6b648cb523611d5897e5424976cef1ffe4",
+    "imports": [
+      "react",
+      "../common/Icon",
+      "../common/ProductImage",
+      "../../utils/format",
+      "./EditorFormElements",
+      "./editorTypes"
+    ],
+    "exports": [
+      "ProductSelectorStep"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/SaleroomPreviewAside.tsx",
+    "lines": 138,
+    "sha256": "f4406242283d51a2941c2694218f000646918daf1225a3b703f529109579d2dd",
+    "imports": [
+      "../common/Icon",
+      "../common/ProductImage",
+      "../../utils/format",
+      "./EditorFormElements",
+      "./editorTypes"
+    ],
+    "exports": [
+      "SaleroomPreviewAside"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/components/seller/SellerAuctionRow.tsx",
+    "lines": 294,
+    "sha256": "3d958fb3c44c99dcee7ce169e258fc073a793c8289254fc5442d7e7c88ddd954",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../common/ProductImage",
+      "../../hooks/useCountdown",
+      "../../utils/auctionTime",
+      "../../utils/format",
+      "../common/Icon",
+      "../../types/sellerAuction"
+    ],
+    "exports": [
+      "SellerAuctionRow"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/hooks/useCooldown.ts",
+    "lines": 12,
+    "sha256": "b201185567e3cdb29f7f39485a7342b903b3980b5fa8b6e70e3027c783490517",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "useCooldown"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/hooks/useCountdown.ts",
+    "lines": 14,
+    "sha256": "2f3066528ef3df0bde97a7494b5f96e95dbcd179a84d439f4c3df6ec3550dfb8",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "useCountdown"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/hooks/useNow.ts",
+    "lines": 11,
+    "sha256": "82317ea5107b3cdfcffddaf42bc7813400821ea47255ce6f90589b7b7c3547c1",
+    "imports": [
+      "react"
+    ],
+    "exports": [
+      "useNow"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/index.css",
+    "lines": 52,
+    "sha256": "fcd616e165d334a6a467dd6f49219e8c9dc43782bb7a4cb8dd8c96e7739f7874",
+    "imports": [],
+    "exports": [],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/main.tsx",
+    "lines": 10,
+    "sha256": "eaa1c2131830c5b9120cce7bda892edec8ba346a7d6a9ef7948a59f3ac1e6f9c",
+    "imports": [
+      "react",
+      "react-dom/client",
+      "./App"
+    ],
+    "exports": [],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/AddInventoryItemPage.tsx",
+    "lines": 603,
+    "sha256": "aa6e85c5e233236c5082a57fc8a7c1c5e485973a3152a17c6683a7b67321623d",
+    "imports": [
+      "react",
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Icon",
+      "../components/layout/Footer",
+      "../components/layout/Navbar",
+      "../components/inventory/PhotoUploader",
+      "../hooks/useNow",
+      "../services/categoryService",
+      "../services/productService",
+      "../services/apiError",
+      "../state/authStore",
+      "../utils/format",
+      "../utils/photos",
+      "../utils/photos",
+      "../types/category"
+    ],
+    "exports": [
+      "AddInventoryItemPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/AuctionLotPage.tsx",
+    "lines": 239,
+    "sha256": "b0acc7394cadd4e8a7a42edcd316e8db229d153a13bd01509c959a2809f3cdc6",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Icon",
+      "../components/layout/Footer",
+      "../components/layout/Navbar",
+      "../components/lot/DepositModal",
+      "../components/lot/LotBiddingPanel",
+      "../components/lot/LotGallery",
+      "../services/apiError",
+      "../services/auctionService",
+      "../services/autoBidService",
+      "../services/bidService",
+      "../services/depositService",
+      "../services/productService",
+      "../types/auction",
+      "../types/product"
+    ],
+    "exports": [
+      "AuctionLotPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/BidHistoryPage.tsx",
+    "lines": 332,
+    "sha256": "e010f7aba3815bd13b1cb1a64699995b7864edac73299305a855fb53fec2e8af",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../state/authStore",
+      "../components/common/Alert",
+      "../components/common/Eyebrow",
+      "../components/common/Pagination",
+      "../components/bid/BidRow",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../services/bidService",
+      "../services/apiError",
+      "../types/bid"
+    ],
+    "exports": [
+      "BidHistoryPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/BuyerProfilePage.tsx",
+    "lines": 237,
+    "sha256": "d62c5cc3196c8eb60ca4e8a3697508dfbe7af286a9be3a7074f4f1ed4c05ee41",
+    "imports": [
+      "react",
+      "react",
+      "../components/layout/Footer",
+      "../components/layout/Navbar",
+      "../services/apiError",
+      "../services/api/profileApi",
+      "../types/profile"
+    ],
+    "exports": [
+      "BuyerProfilePage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/BuyerWalletPage.tsx",
+    "lines": 111,
+    "sha256": "914edfef35fe12c1751cfd1c8a0ced34c76ac530e42eecb7bf3398a4f4936a14",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/common/Icon",
+      "../components/payment/PaymentMethodOption",
+      "../components/layout/Navbar",
+      "../state/authStore",
+      "../services/apiError",
+      "../services/walletService",
+      "../utils/paymentFormat"
+    ],
+    "exports": [
+      "BuyerWalletPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/CartPage.tsx",
+    "lines": 72,
+    "sha256": "aae4d7cd58dcc08094b3ab82b430127704f4eef01b466e67c0692f0f36114245",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/layout/Navbar",
+      "../components/cart/CartItemRow",
+      "../services/cartService",
+      "../services/paymentService",
+      "../services/apiError",
+      "../utils/paymentFormat",
+      "../utils/cartStyles",
+      "../types/cart"
+    ],
+    "exports": [
+      "CartPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/ComingSoonPage.tsx",
+    "lines": 14,
+    "sha256": "f74a3fa8a17db824babd9116fa6275d5f82e9cc730d26dc975ebae6d94eaf8db",
+    "imports": [
+      "react-router-dom"
+    ],
+    "exports": [
+      "ComingSoonPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/ForgotPasswordPage.tsx",
+    "lines": 94,
+    "sha256": "570bffafb5dd5b6a8572f636ac1cfeb400d3984ffbe7798e9a7ebfdfd4f91359",
+    "imports": [
+      "react",
+      "react",
+      "react-router-dom",
+      "../utils/constants",
+      "../hooks/useCooldown",
+      "../components/common/Alert",
+      "../components/common/Field",
+      "../components/common/PasswordField",
+      "../components/common/SubmitButton",
+      "../components/common/FormHeader",
+      "../components/layout/AuthLayout",
+      "../services/authService",
+      "../services/apiError"
+    ],
+    "exports": [
+      "ForgotPasswordPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/GuestHomePage.tsx",
+    "lines": 203,
+    "sha256": "c8488ef02c3daf6ca2344f60b512ddfd4b4a1dea2d4d4eeaa871ffd31ad53f1d",
+    "imports": [
+      "../components/layout/GuestNavbar",
+      "../assets/guest/atlantic-swiss-at-52780.jpg",
+      "../assets/guest/diamond-ring.jpg",
+      "../assets/guest/hermes-himalaya-birkin.jpg",
+      "../assets/guest/thor-mjolnir.jpg"
+    ],
+    "exports": [
+      "GuestHomePage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/HomePage.tsx",
+    "lines": 215,
+    "sha256": "16d1b5c2878f35fd317417613494ceaa0ccc08b7b87e5af56ea5a6fff33a5ac9",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../state/authStore",
+      "../components/common/Icon",
+      "../components/common/ProductImage",
+      "../components/common/Eyebrow",
+      "../components/common/Alert",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../components/auction/FeaturedAuction",
+      "../components/auction/TrendingLotCard",
+      "../services/auctionService",
+      "../services/liveAuctionService",
+      "../services/apiError",
+      "../utils/format",
+      "../types/auction",
+      "../types/liveAuction"
+    ],
+    "exports": [
+      "HomePage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/InventoryItemDetailPage.tsx",
+    "lines": 340,
+    "sha256": "0444c17a26f73897c9106c90135e0f278751d16e0c9f452aa6ade9731455466a",
+    "imports": [
+      "react",
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Icon",
+      "../components/inventory/DeleteItemDialog",
+      "../components/inventory/ItemPhotoGallery",
+      "../components/layout/Footer",
+      "../components/layout/Navbar",
+      "../services/apiError",
+      "../services/productService",
+      "../utils/format",
+      "../types/product"
+    ],
+    "exports": [
+      "InventoryItemDetailPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/LiveAuctionsPage.tsx",
+    "lines": 530,
+    "sha256": "79737143eaa270ddc93d95c20cf8ece504e07ce1d519da8dd4d04b10eb4076f1",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../state/authStore",
+      "../components/common/Icon",
+      "../components/common/Alert",
+      "../components/common/Pagination",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../components/live-auction/LiveAuctionCard",
+      "../components/live-auction/FilterSelect",
+      "../components/live-auction/EmptyState",
+      "../components/live-auction/LotArchiveModal",
+      "../components/lot/DepositModal",
+      "../services/liveAuctionService",
+      "../services/apiError",
+      "../hooks/useNow",
+      "../utils/liveAuction",
+      "../types/liveAuction"
+    ],
+    "exports": [
+      "LiveAuctionsPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/LoginPage.tsx",
+    "lines": 85,
+    "sha256": "5b8a6ef225f82c43c318f82b9213bf496411a2a4032765dc300f355f415874d0",
+    "imports": [
+      "react",
+      "react",
+      "react-router-dom",
+      "../utils/constants",
+      "../utils/styles",
+      "../state/authStore",
+      "../components/common/Icon",
+      "../components/common/Alert",
+      "../components/common/Field",
+      "../components/common/PasswordField",
+      "../components/common/SubmitButton",
+      "../components/common/FormHeader",
+      "../components/layout/AuthLayout",
+      "../services/apiError"
+    ],
+    "exports": [
+      "LoginPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/MyAuctionsPage.tsx",
+    "lines": 450,
+    "sha256": "4b6c9cf3790ef055dac7a3b7e0392e2a487b17133ba764c8fda369b20932978d",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Eyebrow",
+      "../components/common/Icon",
+      "../components/common/Pagination",
+      "../components/seller/SellerAuctionRow",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../services/sellerAuctionService",
+      "../services/apiError",
+      "../utils/auctionTime",
+      "../types/sellerAuction"
+    ],
+    "exports": [
+      "MyAuctionsPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/MyInventoryPage.tsx",
+    "lines": 399,
+    "sha256": "8f1f973f29fdb65f47c21a36baa0718c064d97563eb57457660defaab92094ef",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Eyebrow",
+      "../components/common/Icon",
+      "../components/common/Pagination",
+      "../components/common/ProductImage",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../services/productService",
+      "../services/apiError",
+      "../utils/format",
+      "../types/product"
+    ],
+    "exports": [
+      "MyInventoryPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/NotFoundPage.tsx",
+    "lines": 13,
+    "sha256": "e4bcbfff6c1ad7c4e5f20f40483bd0c0c1387eb80d890b44c2f26d2c7227b325",
+    "imports": [
+      "react-router-dom"
+    ],
+    "exports": [
+      "NotFoundPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/PaymentPage.tsx",
+    "lines": 188,
+    "sha256": "acfd4f36e9580508ddb6957a5f1018c609f01c3f5177c80acd34e99cb632c202",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/layout/Navbar",
+      "../components/common/Icon",
+      "../components/payment/PaymentMethodOption",
+      "../components/payment/GhnAddressFields",
+      "../components/payment/PaymentLot",
+      "../utils/paymentFormat",
+      "../hooks/useCountdown",
+      "../services/apiError",
+      "../services/savedAddressService",
+      "../services/paymentService",
+      "../types/payment"
+    ],
+    "exports": [
+      "PaymentPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/RegisterPage.tsx",
+    "lines": 299,
+    "sha256": "a3187c9eb6907f59ee99a2dcc3b7a699eb6cd46a8bc0d7c194712eb1d0905e63",
+    "imports": [
+      "react",
+      "react",
+      "react-router-dom",
+      "../utils/constants",
+      "../utils/styles",
+      "../components/common/Icon",
+      "../components/common/Alert",
+      "../components/common/Field",
+      "../components/common/PasswordField",
+      "../components/common/SubmitButton",
+      "../components/common/FormHeader",
+      "../components/layout/AuthLayout",
+      "../services/authService",
+      "../services/apiError",
+      "../types/auth"
+    ],
+    "exports": [
+      "RegisterPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/SellerAuctionDetailPage.tsx",
+    "lines": 353,
+    "sha256": "731aa382cf3bc0eadbb3077fe19d1310edc8118e0eba536560b38dd0441c0308",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Icon",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../components/common/ProductImage",
+      "../hooks/useCountdown",
+      "../hooks/useNow",
+      "../services/auctionService",
+      "../services/sellerAuctionService",
+      "../services/mock-api/mockAssets",
+      "../services/apiError",
+      "../utils/auctionTime",
+      "../utils/format",
+      "../types/sellerAuction"
+    ],
+    "exports": [
+      "SellerAuctionDetailPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/SellerAuctionEditorPage.tsx",
+    "lines": 405,
+    "sha256": "9557b9693d1cdfc166419bce02fec4e405c125a51c33875dbd50e83882300448",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../components/common/Alert",
+      "../components/common/Icon",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../components/seller/ProductSelectorStep",
+      "../components/seller/AuctionDetailsStep",
+      "../components/seller/OptionalSettingsStep",
+      "../components/seller/SaleroomPreviewAside",
+      "../components/seller/editorTypes",
+      "../services/productService",
+      "../services/sellerAuctionService",
+      "../services/apiError",
+      "../types/sellerAuction"
+    ],
+    "exports": [
+      "SellerAuctionEditorPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/SellerDashboardPage.tsx",
+    "lines": 715,
+    "sha256": "8d09dde801bee28e14519b77cdb0645606d61b2c5153481de377a9919da17d59",
+    "imports": [
+      "react",
+      "react-router-dom",
+      "../state/authStore",
+      "../components/layout/Navbar",
+      "../components/layout/Footer",
+      "../components/common/Icon",
+      "../services/sellerAuctionService",
+      "../services/productService",
+      "../types/sellerAuction"
+    ],
+    "exports": [
+      "SellerDashboardPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/pages/VerifyOtpPage.tsx",
+    "lines": 77,
+    "sha256": "c1a884a4cc6ec7190ae2035618f882000aefe6ea40ed3569bb3e6b8cecab450a",
+    "imports": [
+      "react",
+      "react",
+      "react-router-dom",
+      "../utils/constants",
+      "../hooks/useCooldown",
+      "../components/common/Alert",
+      "../components/common/Field",
+      "../components/common/SubmitButton",
+      "../components/common/FormHeader",
+      "../components/layout/AuthLayout",
+      "../services/authService",
+      "../services/apiError"
+    ],
+    "exports": [
+      "VerifyOtpPage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/router.tsx",
+    "lines": 96,
+    "sha256": "eb6061a16750d3752fa10f63a5eb69e954228495b7c027ace91b4126b8a7360f",
+    "imports": [
+      "./pages/PaymentPage",
+      "./pages/BuyerWalletPage",
+      "react-router-dom",
+      "./components/layout/GuestOnly",
+      "./pages/CartPage",
+      "./pages/ComingSoonPage",
+      "./pages/ForgotPasswordPage",
+      "./pages/HomePage",
+      "./pages/LoginPage",
+      "./pages/NotFoundPage",
+      "./pages/RegisterPage",
+      "./pages/VerifyOtpPage",
+      "./pages/SellerDashboardPage",
+      "./pages/MyInventoryPage",
+      "./pages/AddInventoryItemPage",
+      "./pages/InventoryItemDetailPage",
+      "./components/layout/RoleHomeRoutes",
+      "./pages/BidHistoryPage",
+      "./pages/MyAuctionsPage",
+      "./pages/SellerAuctionDetailPage",
+      "./pages/SellerAuctionEditorPage",
+      "./pages/BuyerProfilePage",
+      "./pages/LiveAuctionsPage",
+      "./pages/AuctionLotPage"
+    ],
+    "exports": [
+      "router"
+    ],
+    "routes": [
+      "/",
+      "/buyer/home",
+      "/buyer/auctions",
+      "/buyer/history",
+      "/buyer/profile",
+      "/buyer/profile/update",
+      "/login",
+      "/register",
+      "/verify-otp",
+      "/forgot-password",
+      "/cart",
+      "/buyer/products",
+      "/buyer/payment",
+      "/buyer/cart",
+      "/buyer/wallet",
+      "/auction/:auctionId",
+      "/seller/dashboard",
+      "/seller/inventory",
+      "/seller/inventory/new",
+      "/seller/inventory/:productId",
+      "/seller/auctions",
+      "/seller/auction/:auctionId",
+      "/seller/auction/create",
+      "/seller/auction/:auctionId/edit",
+      "*"
+    ],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/api/auctionApi.ts",
+    "lines": 20,
+    "sha256": "9981518059e0d6e10728ef74eb1fa5c09321907351e8030c4f7d179f11a6a776",
+    "imports": [
+      "../../types/auction",
+      "./httpClient"
+    ],
+    "exports": [
+      "list",
+      "detail",
+      "recentResults",
+      "recordView",
+      "homeStats"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/auction/home_stats"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/authApi.ts",
+    "lines": 28,
+    "sha256": "93586ab3e4e9c0514e0affd1e86d703ba6f796b52c849f5e8e21f86ff595e981",
+    "imports": [
+      "../../types/auth",
+      "../../types/common",
+      "./httpClient"
+    ],
+    "exports": [
+      "register",
+      "verifyOtp",
+      "resendOtp",
+      "login",
+      "me",
+      "refresh",
+      "logout",
+      "forgotPassword",
+      "resetPassword"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/auth/register",
+      "/auth/verify-otp",
+      "/auth/resend-otp",
+      "/auth/login",
+      "/auth/me",
+      "/auth/refresh",
+      "/auth/logout",
+      "/auth/forgot-password",
+      "/auth/reset-password"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/autoBidApi.ts",
+    "lines": 15,
+    "sha256": "36e427192fd5ac6711797c7fff645b0de49cf71e4ac72fce5b9a40dbbc1fe2eb",
+    "imports": [
+      "../../types/autoBid",
+      "./httpClient"
+    ],
+    "exports": [
+      "upsert",
+      "get",
+      "deactivate"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/api/bidApi.ts",
+    "lines": 31,
+    "sha256": "24aee72568b8030f1cf0b5511ffa4ff38d7d19e53c80af36900baf8e6cd9acb6",
+    "imports": [
+      "../../types/bid",
+      "./httpClient"
+    ],
+    "exports": [
+      "myBids",
+      "mySummary",
+      "nextMinimum",
+      "placeBid",
+      "history"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/bids/me/summary",
+      "/bids/place-bid"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/cartApi.ts",
+    "lines": 16,
+    "sha256": "61d8e1e592a2df3a88bac2f440b9169cc945952a22c674f66acff569b9ed6de2",
+    "imports": [
+      "../../types/cart",
+      "./httpClient"
+    ],
+    "exports": [
+      "list",
+      "count",
+      "add",
+      "update",
+      "remove",
+      "removeSelected",
+      "select",
+      "vouchers",
+      "applyVoucher",
+      "removeVoucher",
+      "notify",
+      "validate"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/api/categoryApi.ts",
+    "lines": 7,
+    "sha256": "1f79f8533b3906a5707e5a21c761853d0be35f68fc790bafc1fec941531dbf6f",
+    "imports": [
+      "../../types/category",
+      "./httpClient"
+    ],
+    "exports": [
+      "list"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/api/depositApi.ts",
+    "lines": 11,
+    "sha256": "45a4996fb32a987b33458fce771a027de6419af773a7cd0a4a61ae3df298afb3",
+    "imports": [
+      "../../types/deposit",
+      "./httpClient"
+    ],
+    "exports": [
+      "requirement",
+      "register"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/deposits/register"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/httpClient.ts",
+    "lines": 78,
+    "sha256": "7c904d8869c70ed692d879a5ca090a680ded308ab0e0bd649e732425d81b6595",
+    "imports": [
+      "../config",
+      "../apiError"
+    ],
+    "exports": [
+      "Method",
+      "toQuery",
+      "parseBody",
+      "messageFrom",
+      "refreshOnce",
+      "request"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/api/liveAuctionApi.ts",
+    "lines": 45,
+    "sha256": "44133a99dc27e603c20316a908e05f778b334fa34977ed70da2ba0c44dcc782c",
+    "imports": [
+      "../../types/liveAuction",
+      "./httpClient"
+    ],
+    "exports": [
+      "list",
+      "trendingLots",
+      "tabCounts",
+      "result",
+      "categories",
+      "watchlist",
+      "addToWatchlist",
+      "removeFromWatchlist"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/watchlist/"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/productApi.ts",
+    "lines": 46,
+    "sha256": "4442a3ec1d939e16744a08e03e19a51408c9b7099247cda652f7baa9a3db7c9e",
+    "imports": [
+      "../../types/product",
+      "./httpClient"
+    ],
+    "exports": [
+      "list",
+      "myProducts",
+      "deleteMyProduct",
+      "createProduct",
+      "uploadProductImages",
+      "detail",
+      "getProduct",
+      "getProductImages"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/product/create_product"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/profileApi.ts",
+    "lines": 7,
+    "sha256": "e14ba203c4214034b83da4d7722ed5753050a86b0236cb0a6472c08747580ed0",
+    "imports": [
+      "../../types/profile",
+      "./httpClient"
+    ],
+    "exports": [
+      "getMyProfile",
+      "updateMyProfile"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/profile/me",
+      "/profile/me"
+    ]
+  },
+  {
+    "source": "frontend/src/services/api/sellerAuctionApi.ts",
+    "lines": 27,
+    "sha256": "b56da8bfdc9d7e02f890cbb137367133c4a8529f5e41954eaedd0b42dd571f84",
+    "imports": [
+      "../../types/sellerAuction",
+      "./httpClient"
+    ],
+    "exports": [
+      "myAuctions",
+      "mySummary",
+      "createAuction",
+      "updateAuction",
+      "getAuctionDetail"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/auction/my_auction_summary",
+      "/auction/create_auction"
+    ]
+  },
+  {
+    "source": "frontend/src/services/apiError.ts",
+    "lines": 30,
+    "sha256": "a8b5235fa4a7c86989d88c4039d1067f8180d20e47b11084fb5ac144e15be70b",
+    "imports": [],
+    "exports": [
+      "ApiError",
+      "DEFAULT_MESSAGES",
+      "defaultMessage",
+      "getErrorMessage"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/auctionService.ts",
+    "lines": 8,
+    "sha256": "bbec1b5239e5bed37f491a0ad45fed1cbe48fd98f2e5d0302544d8acac015148",
+    "imports": [
+      "./api/auctionApi",
+      "./mock-api/auctionMock",
+      "./config"
+    ],
+    "exports": [
+      "auctionService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/authService.ts",
+    "lines": 8,
+    "sha256": "64faf0f5129f644bdc11a648fa4ceed5b013bae5258907adbf2d11cbfa632b10",
+    "imports": [
+      "./api/authApi",
+      "./mock-api/authMock",
+      "./config"
+    ],
+    "exports": [
+      "authService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/autoBidService.ts",
+    "lines": 7,
+    "sha256": "2ed18c38e49f59531a26c1944cd24e59884ede56f3afe9aaf36101ee0fa565f6",
+    "imports": [
+      "./api/autoBidApi",
+      "./mock-api/autoBidMock",
+      "./config"
+    ],
+    "exports": [
+      "autoBidService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/bidService.ts",
+    "lines": 8,
+    "sha256": "5dbcc818c7771a6756627df04d5cfe54b68d864dfa78c0f7b23ed1adfee8b0b1",
+    "imports": [
+      "./api/bidApi",
+      "./mock-api/bidMock",
+      "./config"
+    ],
+    "exports": [
+      "bidService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/cartService.ts",
+    "lines": 11,
+    "sha256": "3c7d5d7f91b96fb78362a514c27fae78901283bacba17ca05dfc460c849296ae",
+    "imports": [
+      "./api/cartApi",
+      "./mock-api/cartMock",
+      "./config"
+    ],
+    "exports": [
+      "cartService",
+      "initializeCartVisit"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/categoryService.ts",
+    "lines": 6,
+    "sha256": "b67aa045b145c9b853e0eec3685fecb81d74f5a7650be6355aa92c36402063d4",
+    "imports": [
+      "./api/categoryApi",
+      "./mock-api/categoryMock",
+      "./config"
+    ],
+    "exports": [
+      "categoryService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/config.ts",
+    "lines": 3,
+    "sha256": "3b0fd8dadef76710c3659e81c62b46477692d1b0d4a5d244a718d7e1de8c21e2",
+    "imports": [],
+    "exports": [
+      "API_BASE_URL",
+      "USE_MOCK"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/depositService.ts",
+    "lines": 8,
+    "sha256": "c9fc53b732e563caf2005aa9f0ba0a9953a7175a611aade8589ce94ba6eac6a5",
+    "imports": [
+      "./api/depositApi",
+      "./mock-api/depositMock",
+      "./config"
+    ],
+    "exports": [
+      "depositService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/liveAuctionService.ts",
+    "lines": 8,
+    "sha256": "b81f2f166b763dd946b39ad24d70f743e1c1c85462d6f51fdfee7efde42acaaf",
+    "imports": [
+      "./api/liveAuctionApi",
+      "./mock-api/liveAuctionMock",
+      "./config"
+    ],
+    "exports": [
+      "liveAuctionService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/auctionMock.ts",
+    "lines": 100,
+    "sha256": "bede6b6957e4daa3217f55b7474e6bbef313499350f600363e3f9cdb0801bc00",
+    "imports": [
+      "../../types/auction",
+      "../apiError",
+      "./liveAuctionMock",
+      "./mockAssets",
+      "./mockUtils"
+    ],
+    "exports": [
+      "list",
+      "detail",
+      "recentResults",
+      "recordView",
+      "homeStats"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/authMock.ts",
+    "lines": 159,
+    "sha256": "dfebf2527840a8c8796b28dc69cfac682e36d80ed4cbf088752c9910e7db6d64",
+    "imports": [
+      "../../types/auth",
+      "../../types/common",
+      "../apiError",
+      "./mockUtils"
+    ],
+    "exports": [
+      "register",
+      "verifyOtp",
+      "resendOtp",
+      "login",
+      "me",
+      "refresh",
+      "logout",
+      "forgotPassword",
+      "resetPassword"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/autoBidMock.ts",
+    "lines": 59,
+    "sha256": "8587fbab97c3a76dc95a16516717a438a012dc4a179d201957f1d6e8c28fc85c",
+    "imports": [
+      "../../types/autoBid",
+      "../apiError",
+      "./bidMock",
+      "./mockUtils"
+    ],
+    "exports": [
+      "upsert",
+      "get",
+      "deactivate"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/bidMock.ts",
+    "lines": 391,
+    "sha256": "a3351f5ee9dd6e1d04de748f7551c871424a5bf02f64151a05bc72e31877a8e5",
+    "imports": [
+      "../../types/autoBid",
+      "../../types/bid",
+      "../apiError",
+      "./depositMock",
+      "./liveAuctionMock",
+      "./mockAssets",
+      "./mockUtils"
+    ],
+    "exports": [
+      "getMockSeedAutoBid",
+      "deactivateMockSeedAutoBid",
+      "applyMockAutoBid",
+      "myBids",
+      "mySummary",
+      "MOCK_MY_PADDLE",
+      "history",
+      "nextMinimum",
+      "placeBid",
+      "getMockLotAutoBid",
+      "upsertMockLotAutoBid",
+      "deactivateMockLotAutoBid"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/cartMock.ts",
+    "lines": 160,
+    "sha256": "fd3e6c607bd7525371fc68334ffb61cde81b0de169a26276ff149be269e31abb",
+    "imports": [
+      "../../utils/cartImages",
+      "../../types/cart",
+      "../apiError",
+      "./mockUtils"
+    ],
+    "exports": [
+      "CART_STORAGE_KEY",
+      "list",
+      "count",
+      "reset",
+      "add",
+      "update",
+      "remove",
+      "removeSelected",
+      "select",
+      "vouchers",
+      "applyVoucher",
+      "removeVoucher",
+      "notify",
+      "validate",
+      "completeMockSettlement"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/categoryMock.ts",
+    "lines": 26,
+    "sha256": "c5e10d0794bf829c22ac7613df09b6ecb390bbb4e48a54caac00eeaf55ec1825",
+    "imports": [
+      "../../types/category",
+      "./mockUtils"
+    ],
+    "exports": [
+      "MOCK_CATEGORIES",
+      "list"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/depositMock.ts",
+    "lines": 65,
+    "sha256": "b7a73ae0f4cb403d273abcf00ae66c123cf708c0f78e2a1fa964b6dd6dce23a8",
+    "imports": [
+      "../../types/deposit",
+      "../apiError",
+      "./liveAuctionMock",
+      "./mockUtils"
+    ],
+    "exports": [
+      "isMockDepositRegistered",
+      "requirement",
+      "register"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/liveAuctionMock.ts",
+    "lines": 324,
+    "sha256": "f8f39aaf71186f1f333064421882fe5d7220e16c07332df27479d81e331e3b71",
+    "imports": [
+      "../../types/auction",
+      "../../types/liveAuction",
+      "../apiError",
+      "./mockAssets",
+      "./mockUtils"
+    ],
+    "exports": [
+      "list",
+      "trendingLots",
+      "tabCounts",
+      "result",
+      "categories",
+      "watchlist",
+      "addToWatchlist",
+      "removeFromWatchlist",
+      "findMockLot",
+      "findMockLotByProduct",
+      "mockBidIncrement",
+      "mockRequiredDeposit"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/mockAssets.ts",
+    "lines": 14,
+    "sha256": "8aaafced10acd62ce30bfa42c15e4112c1ca8693490d252080283c38e55f5a10",
+    "imports": [],
+    "exports": [
+      "MOCK_PRODUCT_IMAGE",
+      "MOCK_WATCH_GALLERY_IMAGES"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/mockUtils.ts",
+    "lines": 7,
+    "sha256": "78fd12e4791f36d1380e1522791d74cb2b15a611ab34bfdb2d9fba5ecad1a168",
+    "imports": [],
+    "exports": [
+      "MOCK_LATENCY_MS",
+      "sleep",
+      "mockDelay"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/productMock.ts",
+    "lines": 478,
+    "sha256": "f6c12e3f0cc5b7193d222dd01a76e334a4b373d557242014cf2d4ca26aff2284",
+    "imports": [
+      "../../types/product",
+      "../apiError",
+      "./categoryMock",
+      "./liveAuctionMock",
+      "./mockAssets",
+      "./mockUtils"
+    ],
+    "exports": [
+      "list",
+      "myProducts",
+      "deleteMyProduct",
+      "createProduct",
+      "uploadProductImages",
+      "getProduct",
+      "getProductImages",
+      "detail"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/mock-api/sellerAuctionMock.ts",
+    "lines": 259,
+    "sha256": "e422147040c5dce76963c3801f945c6c34d0e351bca90dcc1818c057140a5e9a",
+    "imports": [
+      "../../types/sellerAuction",
+      "./mockAssets",
+      "./mockUtils"
+    ],
+    "exports": [
+      "createAuction",
+      "updateAuction",
+      "myAuctions",
+      "mySummary",
+      "getAuctionDetail"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/paymentService.ts",
+    "lines": 45,
+    "sha256": "c8012a46d74a2abacc3f7b26dd308cce688cbb656f39df60bb914128d3f93e88",
+    "imports": [
+      "./api/httpClient",
+      "./apiError",
+      "../types/payment"
+    ],
+    "exports": [
+      "getPaymentOptions",
+      "applyPaymentVoucher",
+      "removePaymentVoucher",
+      "savePaymentAddress",
+      "getSession",
+      "getGhnQuote",
+      "getCheckoutStatus",
+      "getShipment",
+      "startCheckout",
+      "submitPayment"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/payments/options",
+      "/payments/address",
+      "/payments/checkouts/current",
+      "/payments/checkouts"
+    ]
+  },
+  {
+    "source": "frontend/src/services/productService.ts",
+    "lines": 8,
+    "sha256": "63bdd86d8c716ca2d4bc5d098078fba1b2dd53aae3e0afd4e71dd970ed8654c7",
+    "imports": [
+      "./api/productApi",
+      "./mock-api/productMock",
+      "./config"
+    ],
+    "exports": [
+      "productService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/savedAddressService.ts",
+    "lines": 13,
+    "sha256": "cbfca16dc37562e1c8a364189c9c232965154b83987fc9e7a5645c09b88ee606",
+    "imports": [
+      "../types/payment",
+      "./paymentService"
+    ],
+    "exports": [
+      "isValidAddress",
+      "saveDeliveryAddress"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/sellerAuctionService.ts",
+    "lines": 8,
+    "sha256": "7cfd2743cab3cc43314553bd7ebbc56c718ed1a099e32b213f531c0f3a8616d2",
+    "imports": [
+      "./api/sellerAuctionApi",
+      "./mock-api/sellerAuctionMock",
+      "./config"
+    ],
+    "exports": [
+      "sellerAuctionService"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/services/walletService.ts",
+    "lines": 37,
+    "sha256": "60f8207516c0e54f74a8e3e6d6d9d44da0ab63abc27dcec3e53d41d5ce4cbf3d",
+    "imports": [
+      "./api/httpClient",
+      "./apiError"
+    ],
+    "exports": [
+      "WalletTopup",
+      "BuyerWallet",
+      "getWallet",
+      "createTopup"
+    ],
+    "routes": [],
+    "apiPaths": [
+      "/wallet",
+      "/wallet/topups"
+    ]
+  },
+  {
+    "source": "frontend/src/state/authStore.tsx",
+    "lines": 59,
+    "sha256": "7945a50948b0537975c7ea4eb988cde07f2df9f00890e52ffe18a0d49676f069",
+    "imports": [
+      "react",
+      "react",
+      "../services/authService",
+      "../types/auth"
+    ],
+    "exports": [
+      "AuthProvider",
+      "useAuth"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/styles/nexusTheme.css",
+    "lines": 34,
+    "sha256": "49d43c4f7e6864a82682426bd12050ace2bb354aa7c42081843d28676f9720b9",
+    "imports": [],
+    "exports": [],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/auction.ts",
+    "lines": 62,
+    "sha256": "79bf628eeb053688e4e116c51ab3ad3fa08089a41f31b0b3d06bf56feb216968",
+    "imports": [],
+    "exports": [
+      "AuctionStatus",
+      "AuctionSummary",
+      "AuctionDetail",
+      "AuctionListResponse",
+      "AuctionListParams",
+      "RecentResultItem",
+      "RecentResultsResponse",
+      "HomeStats"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/auth.ts",
+    "lines": 33,
+    "sha256": "4e9c9f56a702c8baf0bdfdd1d449bff83bce00d4b5f4749f0b1cddf05035a960",
+    "imports": [],
+    "exports": [
+      "Gender",
+      "User",
+      "RegisterPayload",
+      "LoginPayload",
+      "ResetPasswordPayload"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/autoBid.ts",
+    "lines": 33,
+    "sha256": "64a9ce937fc57de94e3c48da4fd34d7f3152a45502a6a138fa4cf71e423634d3",
+    "imports": [],
+    "exports": [
+      "AutoBidPayload",
+      "AutoBidStatus",
+      "AutoBidResponse",
+      "AutoBidDetail",
+      "DeactivateAutoBidResponse"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/bid.ts",
+    "lines": 99,
+    "sha256": "4584d822cd0a40d441647ee51481339510553743524d7accf28ab76a3d324bc9",
+    "imports": [
+      "./common"
+    ],
+    "exports": [
+      "BidStatus",
+      "DepositStatus",
+      "MyBid",
+      "MyBidsParams",
+      "MyBidsResponse",
+      "BidSummary",
+      "PlaceBidPayload",
+      "PlaceBidResponse",
+      "NextMinimumBid",
+      "AuctionBidStatus",
+      "AuctionBid",
+      "AuctionBidsParams",
+      "AuctionBidsResponse"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/cart.ts",
+    "lines": 41,
+    "sha256": "6f1f38622de7e5a50fa4777d93ac4f342107e253f3e422169419fcb6992e4faa",
+    "imports": [],
+    "exports": [
+      "CartItem",
+      "Cart",
+      "Voucher",
+      "CartValidation"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/category.ts",
+    "lines": 22,
+    "sha256": "c5fff64ab841f59508a3f8446da1c3151ce76ce484958845ac3d37d828c154c7",
+    "imports": [],
+    "exports": [
+      "CategoryStatus",
+      "Category",
+      "CategoryListParams",
+      "CategoryListResponse"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/common.ts",
+    "lines": 10,
+    "sha256": "2558fe5452ca503cd88dd7b25e72118381832083b469a1a9fb3fa75777cf02fc",
+    "imports": [],
+    "exports": [
+      "MessageResponse",
+      "Pagination"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/deposit.ts",
+    "lines": 22,
+    "sha256": "448e3a3884f8b8dbee6a0e90067e86ed238a9ebcc3f19c6352bed390aa97ec09",
+    "imports": [
+      "./bid"
+    ],
+    "exports": [
+      "DepositRequirement",
+      "RegisterDepositResponse"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/liveAuction.ts",
+    "lines": 112,
+    "sha256": "67d908fda0a593e4e17cec0a794d7ddf06fcad2ac7c5001cc12847d44d4d5644",
+    "imports": [
+      "./auction",
+      "./common"
+    ],
+    "exports": [
+      "AuctionTab",
+      "AuctionTabCounts",
+      "AuctionSort",
+      "LotCondition",
+      "LiveAuctionFilters",
+      "LiveAuctionListParams",
+      "LiveAuctionItem",
+      "LiveAuctionListResponse",
+      "AuctionResult",
+      "Category",
+      "CategoryListResponse",
+      "WatchlistMutationResponse",
+      "WatchlistItem",
+      "WatchlistResponse"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/payment.ts",
+    "lines": 35,
+    "sha256": "622dba3850c2ec1e133a47e2dc904dbb73e770f7dc4bf0ce672e206722e84e16",
+    "imports": [
+      "./cart"
+    ],
+    "exports": [
+      "DeliveryAddress",
+      "PaymentMethod",
+      "ShippingOption",
+      "PaymentOptions",
+      "CheckoutSession",
+      "PaymentInput"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/product.ts",
+    "lines": 165,
+    "sha256": "752a94da48ed0c63c896bd8dc60d75e7ed169623ee6e5f988567d953da07085c",
+    "imports": [],
+    "exports": [
+      "ProductStatus",
+      "Product",
+      "ProductListResponse",
+      "ProductDetail",
+      "ProductImagesResponse",
+      "ProductListParams",
+      "MyProduct",
+      "MyProductsParams",
+      "MyProductsResponse",
+      "DeleteProductResponse",
+      "CreateProductRequest",
+      "CreateProductResponse",
+      "ProductImage",
+      "ProductImagesResponse",
+      "UploadProductImagesResponse",
+      "ProductDetail"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/profile.ts",
+    "lines": 42,
+    "sha256": "4634ea7b26558b03d5b8894c0048798978b2a9b8fa3de978a71a4e3163630d3c",
+    "imports": [],
+    "exports": [
+      "ProfileAddress",
+      "UserProfile",
+      "UpdateProfilePayload"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/types/sellerAuction.ts",
+    "lines": 106,
+    "sha256": "8e45b2d75ae1d631ed09dbec3f22c78eab9cfe4b86b86344a73f6397eb3b8c1a",
+    "imports": [
+      "./common"
+    ],
+    "exports": [
+      "SellerAuctionStatus",
+      "SellerAuctionFormat",
+      "SettlementStatus",
+      "SellerAuctionBidRecord",
+      "SellerAuctionUpsertPayload",
+      "SellerAuctionItem",
+      "SellerAuctionTab",
+      "SellerAuctionSort",
+      "SellerAuction",
+      "SellerAuctionListParams",
+      "SellerAuctionListResponse",
+      "SellerAuctionSummary"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/auctionTime.ts",
+    "lines": 33,
+    "sha256": "cec9769aad395e2d4e590add057fed1e20d808a2f6be6a8c53daa3b6bbad0636",
+    "imports": [],
+    "exports": [
+      "daysUntilLabel",
+      "formatOpenDate",
+      "compactMoney",
+      "elapsedPercent"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/cartImages.ts",
+    "lines": 9,
+    "sha256": "5d5214eacc4ff09b7820bcb80f19b670fe0b8410b50356c5256909433f04ba9a",
+    "imports": [],
+    "exports": [
+      "CART_IMAGES"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/cartStyles.ts",
+    "lines": 59,
+    "sha256": "39d0efa13cb205aa637dd0f920ae62a3a66948357ce779f68193023239beeb2f",
+    "imports": [],
+    "exports": [
+      "cartClass"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/constants.ts",
+    "lines": 6,
+    "sha256": "e5984e40fe4e66f5993eb48c7476e1ef603db816a0829aadb1aaa0c6bd759605",
+    "imports": [],
+    "exports": [
+      "BRAND",
+      "EMAIL_RE",
+      "PHONE_RE",
+      "PASSWORD_RE",
+      "OTP_COOLDOWN_SECONDS"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/format.ts",
+    "lines": 25,
+    "sha256": "89a8504ebcff392861d730b5c0fd0c72e0fdcf2c91a91f4a019cda51d296f749",
+    "imports": [],
+    "exports": [
+      "formatVnd",
+      "pad2",
+      "formatUsd",
+      "formatShortDate",
+      "formatAddedDate",
+      "formatUsd2",
+      "formatDateTime"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/liveAuction.ts",
+    "lines": 59,
+    "sha256": "803fb18d436cfbb4c2fd66ab591faad87460365ef37d670efa83a98cea580626",
+    "imports": [
+      "../types/liveAuction",
+      "./auctionTime",
+      "./format"
+    ],
+    "exports": [
+      "TABS",
+      "PriceRangeKey",
+      "PRICE_RANGES",
+      "CONDITIONS",
+      "SORTS",
+      "PAGE_SIZES",
+      "CLOSING_MS",
+      "shortUsd",
+      "hms",
+      "dhm"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/paymentFormat.ts",
+    "lines": 1,
+    "sha256": "07b6a0320ec6e64c0a45a6e310d4e478bf6c318893c6f73cd5aa563f7116f1ef",
+    "imports": [],
+    "exports": [
+      "paymentMoney"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/photos.ts",
+    "lines": 34,
+    "sha256": "a552a4e81174e2f423a5904be720d694163517c47b181b8feb925d2becb26d40",
+    "imports": [],
+    "exports": [
+      "Photo",
+      "MAX_PHOTOS",
+      "MAX_PHOTO_MB",
+      "PHOTO_ACCEPT",
+      "photoProblem",
+      "toPhoto",
+      "revokePhoto"
+    ],
+    "routes": [],
+    "apiPaths": []
+  },
+  {
+    "source": "frontend/src/utils/styles.ts",
+    "lines": 12,
+    "sha256": "28dcbcf423cbae4a0ca4b94e0b141463f8d19a6fd21ac2acb7ade556d40ce3b7",
+    "imports": [],
+    "exports": [
+      "labelCls",
+      "inputCls",
+      "btnPrimary",
+      "btnSecondary"
+    ],
+    "routes": [],
+    "apiPaths": []
+  }
+]

@@ -1,0 +1,1 @@
+ALTER TABLE payment_attempts ADD COLUMN review_required BOOLEAN NOT NULL DEFAULT FALSE;

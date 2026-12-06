@@ -1,0 +1,15 @@
+node_modules/
+dist/
+target/
+.env
+.env.*
+!.env.example
+.cache/
+.local/
+artifacts/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
+.DS_Store
+Thumbs.db

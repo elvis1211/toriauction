@@ -1,0 +1,522 @@
+/**
+ * TORII WASHI DESIGN SYSTEM — PHASE C2 (MY ORDERS & ORDER DETAIL)
+ *
+ * Strictly scoped under [data-torii-theme="washi"].
+ * Visual source: Figma ZMAMK19tQTVTkEkBo3uNt6
+ *   - 1:7056 My Orders (/orders)
+ *   - 1:6622 Order Detail (/orders/:id)
+ */
+
+/* ==========================================================================
+   1. MY ORDERS (/orders) — FIGMA 1:7056 (DEDUPLICATED)
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-orders-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-orders-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+[data-torii-theme="washi"] .washi-orders-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-orders-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  color: var(--washi-ink-secondary);
+  font-family: var(--font-washi-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-orders-tab:hover {
+  background: var(--washi-tray);
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-orders-tab[aria-pressed="true"] {
+  background: var(--washi-ink-dark);
+  border-color: var(--washi-ink-dark);
+  color: var(--washi-ink-inverse);
+}
+
+[data-torii-theme="washi"] .washi-orders-tab-count {
+  font-family: var(--font-washi-mono);
+  font-size: 11.5px;
+  opacity: 0.78;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-orders-search {
+  position: relative;
+  display: flex !important;
+  align-items: center !important;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 !important;
+}
+
+[data-torii-theme="washi"] .washi-orders-search svg {
+  position: absolute;
+  left: 12px;
+  color: var(--washi-ink-secondary);
+  pointer-events: none;
+}
+
+[data-torii-theme="washi"] .washi-orders-search input {
+  width: 100%;
+  height: 40px !important;
+  min-height: 40px !important;
+  margin: 0 !important;
+  padding: 8px 12px 8px 36px !important;
+  background: var(--washi-card) !important;
+  border: 1px solid var(--washi-border) !important;
+  border-radius: var(--washi-radius-sm) !important;
+  color: var(--washi-ink) !important;
+  font-family: var(--font-washi-sans) !important;
+  font-size: 13.5px !important;
+}
+
+[data-torii-theme="washi"] .washi-orders-search input:focus {
+  outline: none;
+  border-color: var(--washi-vermilion) !important;
+  box-shadow: 0 0 0 3px rgba(148, 29, 23, 0.12) !important;
+}
+
+[data-torii-theme="washi"] .washi-orders-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+[data-torii-theme="washi"] .washi-order-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-xs);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-order-card:hover {
+  border-color: var(--washi-border-strong);
+  box-shadow: var(--washi-shadow-sm);
+}
+
+[data-torii-theme="washi"] .washi-order-card-head {
+  background: rgba(245, 243, 239, 0.78);
+  border-bottom: 1px solid var(--washi-border-subtle);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-order-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-order-code {
+  font-family: var(--font-washi-mono);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--washi-ink);
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-order-date {
+  font-size: 12.5px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-order-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-order-card-body {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+
+[data-torii-theme="washi"] .washi-order-summary-col {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-order-thumb {
+  width: 68px;
+  height: 68px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-tray);
+  border: 1px solid var(--washi-border-subtle);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+[data-torii-theme="washi"] .washi-order-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+[data-torii-theme="washi"] .washi-order-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
+[data-torii-theme="washi"] .washi-order-item-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.38;
+  color: var(--washi-ink);
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-order-subline {
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-order-logistics-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+[data-torii-theme="washi"] .washi-order-tracking-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: var(--washi-radius-xs);
+  background: var(--washi-gold-soft);
+  border: 1px solid var(--washi-gold-border);
+  color: #261900;
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+[data-torii-theme="washi"] .washi-order-action-col {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-top: 12px;
+  border-top: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-order-total-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+[data-torii-theme="washi"] .washi-order-total-amount {
+  font-family: var(--font-washi-mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--washi-vermilion-hover);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   2. ORDER DETAIL (/orders/:id) — FIGMA 1:6622
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-order-ribbon {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 20px;
+  box-shadow: var(--washi-shadow-xs);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+[data-torii-theme="washi"] .washi-order-alert-banner {
+  background: var(--washi-gold-soft);
+  border: 1px solid var(--washi-gold-border);
+  border-radius: var(--washi-radius-md);
+  padding: 18px 20px;
+  color: #261900;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+[data-torii-theme="washi"] .washi-order-alert-banner h2 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-order-alert-banner p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-order-progress-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 20px;
+  box-shadow: var(--washi-shadow-xs);
+  margin-bottom: 20px;
+}
+
+[data-torii-theme="washi"] .washi-progress-steps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+[data-torii-theme="washi"] .washi-progress-step {
+  padding: 12px 14px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  color: var(--washi-ink-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+[data-torii-theme="washi"] .washi-progress-step.is-active {
+  border-color: var(--washi-emerald-border);
+  background: var(--washi-emerald-soft);
+  color: var(--washi-emerald);
+}
+
+[data-torii-theme="washi"] .washi-progress-step-label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+[data-torii-theme="washi"] .washi-progress-step-time {
+  font-family: var(--font-washi-mono);
+  font-size: 10.5px;
+  opacity: 0.85;
+}
+
+[data-torii-theme="washi"] .washi-order-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+[data-torii-theme="washi"] .washi-order-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-order-section-card {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-xs);
+}
+
+[data-torii-theme="washi"] .washi-order-section-head {
+  background: var(--washi-bar);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-order-section-head h2 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-order-section-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+[data-torii-theme="washi"] .washi-order-item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-order-item-row:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+[data-torii-theme="washi"] .washi-order-item-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+[data-torii-theme="washi"] .washi-return-card {
+  padding: 14px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border-subtle);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-cancel-box {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-torii-theme="washi"] .washi-cancel-box input {
+  width: 100%;
+  padding: 9px 11px !important;
+  background: var(--washi-card) !important;
+  border: 1px solid var(--washi-border) !important;
+  border-radius: var(--washi-radius-sm) !important;
+  color: var(--washi-ink) !important;
+  font-size: 13.5px !important;
+  margin: 0 !important;
+}
+
+/* Washi Modal readability inside [data-torii-theme="washi"] */
+[data-torii-theme="washi"] dialog.modal {
+  background: var(--washi-card);
+  color: var(--washi-ink);
+  border: 1px solid var(--washi-border);
+}
+
+[data-torii-theme="washi"] dialog.modal :is(select, textarea, input) {
+  background: var(--washi-warm) !important;
+  border: 1px solid var(--washi-border) !important;
+  color: var(--washi-ink) !important;
+}
+
+/* ==========================================================================
+   3. RESPONSIVE BREAKPOINTS (320px, 375px, 768px, 1024px, 1280px, 1920px)
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  [data-torii-theme="washi"] .washi-progress-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  [data-torii-theme="washi"] .washi-order-card-body {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 20px;
+  }
+  [data-torii-theme="washi"] .washi-order-action-col {
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    padding-top: 0;
+    border-top: 0;
+    border-left: 1px solid var(--washi-border-subtle);
+    padding-left: 20px;
+  }
+  [data-torii-theme="washi"] .washi-order-total-block {
+    align-items: flex-end;
+  }
+  [data-torii-theme="washi"] .washi-progress-steps {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-order-detail-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 28px;
+  }
+  [data-torii-theme="washi"] .washi-order-detail-main {
+    grid-column: 1 / span 8;
+  }
+  [data-torii-theme="washi"] .washi-order-detail-aside {
+    grid-column: 9 / span 4;
+    position: sticky;
+    top: 100px;
+  }
+}

@@ -1,0 +1,23 @@
+.auction-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 420px);
+  gap: 32px;
+}
+
+.auction-detail-layout > * {
+  min-width: 0;
+}
+
+.auction-detail-image {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 42vw, 420px);
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .auction-detail-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+}

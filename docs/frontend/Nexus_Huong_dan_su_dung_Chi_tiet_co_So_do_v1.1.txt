@@ -1,0 +1,574 @@
+NEXUS
+HƯỚNG DẪN SỬ DỤNG HỆ THỐNG
+USER MANUAL • BẢN CHI TIẾT CÓ SƠ ĐỒ LUỒNG • v1.1 • 02/11/2026
+Phạm vi: Buyer, Seller, Staff/CSKH, Admin | Bán trực tiếp + Đấu giá | Việt Nam
+Tài liệu được biên soạn độc lập từ nghiệp vụ đã thảo luận với chủ dự án; không sử dụng tài liệu 7 Sprint. Đây là hướng dẫn theo thiết kế nghiệp vụ, không xác nhận mọi chức năng đã được triển khai. Vị trí nút và tên menu là mô tả dự kiến, cần đối chiếu giao diện thật.
+Quy ước: [CHỐT] = nghiệp vụ đã thống nhất; [DỰ KIẾN] = hướng dẫn thao tác/UI chưa được kiểm chứng; [CHƯA CHỐT] = cần quyết định. Sơ đồ minh họa logic, không phải ảnh chụp màn hình.
+MỤC LỤC / ĐỊNH HƯỚNG
+Phần A: Tổng quan, thuật ngữ, sơ đồ luồng tổng thể và hướng dẫn bắt đầu.
+Phần B: Buyer – mua hàng, thanh toán, đấu giá, hủy, trả hàng, ví và thông báo.
+Phần C: Seller – quyền bán, quản lý kho, tạo sản phẩm, xử lý đơn và đấu giá.
+Phần D: Staff/CSKH và Admin – kiểm duyệt, xử lý yêu cầu, giám sát.
+Phần E: Sơ đồ luồng, trạng thái, FAQ, tình huống lỗi và danh sách kiểm tra.
+PHẦN A. GIỚI THIỆU & BẮT ĐẦU
+1. Nexus là gì?
+Nexus là hệ thống giao dịch trực tuyến gồm hai phương thức: (1) bán trực tiếp theo giá niêm yết, (2) đấu giá theo thời gian với giá đặt thủ công. Buyer có thể tham gia cả hai; Seller có hai kho tách biệt; Staff duyệt nội dung và hỗ trợ hậu mãi. Đơn vận chuyển qua GHN; thanh toán bán trực tiếp qua VNPAY sandbox hoặc COD.
+Vai trò
+Bạn có thể làm gì
+Giới hạn quan trọng
+Khách chưa đăng nhập
+Xem thông tin công khai [DỰ KIẾN]
+Không thể đặt hàng hoặc đặt giá khi chưa có tài khoản hợp lệ
+Buyer
+Mua trực tiếp, cọc/đặt giá, thanh toán, yêu cầu hủy/trả hàng
+Phải tuân thủ điều kiện cọc và thời hạn
+Seller
+Đăng hàng, theo dõi kho, xác nhận đơn, giao hàng
+Sản phẩm cần kiểm duyệt; quyền Seller cần xác minh
+Staff/CSKH
+Duyệt hồ sơ, xem xét hoàn trả và tranh chấp
+Thao tác theo phân quyền được cấp
+Admin
+Quản lý danh mục, quyền, giám sát hệ thống
+Không mặc nhiên can thiệp mọi giao dịch
+2. Sơ đồ hành trình tổng quát
+Hình 1. Hành trình chung, lược giản theo nghiệp vụ
+3. Thuật ngữ cần hiểu
+Thuật ngữ
+Giải thích cho người dùng
+Fixed-price
+Mua ngay theo giá niêm yết, không cần trả giá
+Auction Lot
+Một mặt hàng/đơn vị đấu giá trong phiên
+Starting Price
+Giá khởi điểm do bộ phận phụ trách xác lập
+Reserve Price
+Giá sàn phải đạt để Lot được bán thành công
+Buy Now
+Giá mua ngay nếu Lot cho phép
+Manual Bid
+Buyer tự nhập hoặc chọn mức giá đặt, không có tự động đặt giá
+Deposit / Tiền cọc
+Số tiền cần có để tham gia đấu giá, bằng 10% Starting Price
+Available Balance
+Số dư khả dụng trong ví Nexus
+COD
+Thanh toán khi nhận hàng
+VNPAY Sandbox
+Cổng thanh toán thử nghiệm, không đại diện thanh toán thật
+GHN
+Đơn vị vận chuyển và cung cấp cập nhật giao hàng
+Return & Refund
+Yêu cầu trả hàng và hoàn tiền do Buyer gửi
+4. Đăng ký và xác minh email
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Khách mới
+Có email đang sử dụng
+Đăng ký thành công và email được xác minh
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Nexus và chọn Đăng ký [DỰ KIẾN].
+Nhập các trường bắt buộc và email chính xác; đọc thông báo về xác minh.
+Gửi đăng ký; mở hộp thư đến và thư rác để tìm OTP.
+Nhập OTP vào màn hình xác minh; nhấn Xác minh.
+Sau khi hệ thống báo thành công, đăng nhập bằng thông tin đã đăng ký.
+Tình huống cần lưu ý:
+Không nhận được email: kiểm tra thư rác, địa chỉ email, sau đó gửi lại mã khi được phép.
+OTP sai hoặc hết hạn: không kích hoạt tài khoản; yêu cầu mã mới.
+Email đã được xác minh cho tài khoản khác: không đăng ký trùng.
+Lưu ý nghiệp vụ: Email OTP là bước xác minh tài khoản, khác với xác minh danh tính Seller. Ngưỡng 5 phút/60 giây/5 lần nhập sai mới là đề xuất.
+5. Đăng nhập, xem tài khoản và thông báo
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer / Seller
+Đã xác minh email
+Truy cập khu vực đúng vai trò
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Chọn Đăng nhập [DỰ KIẾN].
+Nhập thông tin đăng nhập; kiểm tra thông báo nếu thất bại.
+Mở biểu tượng tài khoản để xem thông tin cá nhân và quyền hiện tại.
+Mở biểu tượng chuông hoặc mục Thông báo [DỰ KIẾN] để xem cập nhật về đơn, Lot và yêu cầu hậu mãi.
+Đăng xuất khi dùng máy công cộng.
+Tình huống cần lưu ý:
+Chưa xác minh email: hoàn thành OTP trước.
+Không có quyền Seller: thực hiện quy trình xác minh Seller.
+Thông báo không thay thế việc kiểm tra trạng thái đơn/đấu giá thực tế.
+PHẦN B. HƯỚNG DẪN BUYER
+6. Sơ đồ mua trực tiếp và thanh toán
+Hình 2. Luồng đặt hàng giá cố định (hai phương thức thanh toán)
+7. Tìm và kiểm tra sản phẩm bán trực tiếp
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Đã đăng nhập, sản phẩm được duyệt
+Chọn được sản phẩm phù hợp
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Vào danh sách sản phẩm bán trực tiếp [DỰ KIẾN].
+Tìm theo từ khóa; lọc danh mục, mức giá hoặc trạng thái nếu giao diện hỗ trợ.
+Mở Chi tiết sản phẩm và xem ảnh, tên, mô tả, tình trạng, giá, số lượng có thể mua.
+Kiểm tra thông tin Seller và những điểm cần xác minh trước khi đặt hàng.
+Chọn số lượng không vượt mức đang được phép đặt; chuyển sang mua hàng.
+Tình huống cần lưu ý:
+Sản phẩm tạm ngừng bán hoặc hết hàng: không thể Checkout.
+Mô tả hoặc tình trạng không rõ: nên hỏi Seller trước khi đặt, nếu hệ thống có chức năng trao đổi.
+8. Đặt hàng và thanh toán VNPAY sandbox
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Có hàng khả dụng và địa chỉ giao hợp lệ
+Đơn đã thanh toán thành công ở môi trường demo, chờ Seller xử lý
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Ở Chi tiết sản phẩm, chọn Mua ngay/Thêm vào giỏ [DỰ KIẾN].
+Kiểm tra tên, số lượng, đơn giá, phí giao dự kiến, địa chỉ và tổng tiền.
+Chọn phương thức VNPAY; xác nhận thông tin trước khi chuyển sang trang thanh toán sandbox.
+Hoàn tất các bước thanh toán thử nghiệm; quay về Nexus khi được điều hướng.
+Mở Chi tiết đơn để kiểm tra trạng thái thanh toán, không dựa duy nhất vào màn hình chuyển hướng.
+Theo dõi Seller xác nhận và vận đơn GHN.
+Tình huống cần lưu ý:
+Thanh toán thất bại/hủy: không coi là đã thanh toán; thử lại khi được phép.
+Trình duyệt đóng giữa chừng: kiểm tra trạng thái đơn trước khi thanh toán lại.
+Seller từ chối: đơn bị hủy, hoàn tiền theo mô phỏng.
+Lưu ý nghiệp vụ: Hệ thống không được tạo đơn đã thanh toán hoặc trừ tiền hai lần do callback lặp.
+9. Đặt hàng COD
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Có hàng và địa chỉ giao hợp lệ
+Đơn COD được tạo, chưa được ghi nhận là đã trả tiền
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Chọn sản phẩm và kiểm tra tổng tiền dự kiến.
+Chọn Thanh toán khi nhận hàng (COD).
+Kiểm tra người nhận, số điện thoại và địa chỉ; xác nhận đặt hàng.
+Theo dõi Seller xác nhận, GHN nhận hàng và giao hàng.
+Khi nhận hàng, thanh toán số tiền COD hợp lệ theo đơn/vận đơn.
+Tình huống cần lưu ý:
+COD không yêu cầu Buyer thanh toán online trước.
+Nếu Seller từ chối trước giao, không có khoản tiền COD cần hoàn.
+Nếu GHN giao không thành công, xem trạng thái và thông báo hỗ trợ.
+10. Theo dõi đơn và vận chuyển GHN
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Có đơn đã được Seller xác nhận
+Biết trạng thái giao hàng và thời điểm giao thành công
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Đơn hàng của tôi [DỰ KIẾN].
+Chọn đơn và xem mã vận đơn nếu đã được tạo.
+Đọc trạng thái: chờ xác nhận, chuẩn bị hàng, đã bàn giao GHN, đang giao, giao thành công hoặc hủy.
+Kiểm tra thông tin GHN khi có cập nhật và chuẩn bị nhận hàng.
+Sau giao thành công, kiểm tra hàng và lưu ý thời hạn 7 ngày gửi yêu cầu hậu mãi.
+Tình huống cần lưu ý:
+Có mã vận đơn nhưng GHN chưa nhận hàng: chưa tính Seller đã bàn giao.
+Không thấy tracking: thử tải lại, kiểm tra thông báo hoặc liên hệ CSKH.
+11. Sơ đồ yêu cầu hủy đơn
+Hình 3. Hủy đơn trước khi GHN nhận hàng
+12. Gửi yêu cầu hủy trước khi giao
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Đơn chưa được GHN xác nhận đã nhận
+Yêu cầu được Seller chấp nhận hoặc từ chối
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Vào Đơn hàng của tôi, chọn đơn cần hủy.
+Kiểm tra trạng thái GHN; chỉ tiếp tục nếu hàng chưa được bàn giao.
+Chọn Yêu cầu hủy [DỰ KIẾN], chọn/nhập lý do cụ thể.
+Xác nhận gửi; theo dõi kết quả Seller xử lý.
+Nếu được chấp nhận, kiểm tra trạng thái hủy và hoàn tiền đối với đơn đã trả VNPAY.
+Tình huống cần lưu ý:
+Seller có thể từ chối với lý do phù hợp; đơn tiếp tục.
+GHN đã nhận hàng: không còn hủy theo luồng thông thường.
+Nếu Seller duyệt hủy hợp lệ, cả hai bên không bị trừ điểm uy tín.
+13. Sơ đồ Return & Refund
+Hình 4. Trả hàng và hoàn tiền trong 7 ngày
+14. Yêu cầu trả hàng và hoàn tiền
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+GHN giao thành công không quá 7 ngày; có lý do hợp lệ
+Được Staff xét duyệt, hoàn tiền sau khi xác nhận hàng trả về nếu được duyệt
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở đơn đã giao thành công và kiểm tra thời hạn 7 ngày.
+Chọn Trả hàng & Hoàn tiền [DỰ KIẾN].
+Chọn lý do: sai sản phẩm, sai mô tả/tình trạng, lỗi/hư hỏng, thiếu hàng hoặc phụ kiện đã cam kết.
+Viết mô tả cụ thể, tải ảnh bằng chứng; gửi yêu cầu.
+Theo dõi Staff/CSKH duyệt hoặc từ chối kèm lý do.
+Nếu được duyệt, làm theo hướng dẫn gửi hàng trả; giữ chứng từ vận chuyển.
+Theo dõi xác nhận hàng trả và trạng thái hoàn tiền.
+Tình huống cần lưu ý:
+Không chấp nhận chỉ vì đổi ý hoặc đặt nhầm sau khi đã nhận.
+Yêu cầu gửi đúng hạn nhưng Staff xử lý sau ngày thứ 7 vẫn có hiệu lực; tiền Seller tiếp tục bị giữ.
+Phí trả hàng và hạn gửi trả đang CHƯA CHỐT; làm theo hướng dẫn Staff trong từng trường hợp.
+15. Sơ đồ đấu giá và xử lý kết quả
+Hình 5. Đấu giá Manual Bid, Buy Now và Reserve Price
+16. Tham gia Lot và đặt giá thủ công
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Lot đang mở; đủ cọc 10% Starting Price
+Bid hợp lệ được ghi nhận hoặc nhận lý do từ chối
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Vào Đấu giá [DỰ KIẾN] và chọn Lot đang hoạt động.
+Đọc ảnh, mô tả, tình trạng, Starting Price, giá hiện tại, Minimum Valid Bid, thời hạn và Buy Now nếu có.
+Xác nhận tham gia và khoản cọc 10% Starting Price.
+Nhập giá thủ công hoặc chọn gợi ý bước 5%, 10%, 15%.
+Xem lại số tiền trước khi xác nhận Bid; chờ hệ thống thông báo hợp lệ.
+Theo dõi giá cao nhất, lịch sử đặt giá và thời gian kết thúc mới nếu được gia hạn.
+Tình huống cần lưu ý:
+Bid thấp hơn Minimum Valid Bid sẽ bị từ chối.
+Bid hợp lệ trong 10 phút cuối kéo dài thời gian thêm 3 phút; có thể lặp lại.
+Không có Auto Bid/Proxy Bid.
+Bid đạt/vượt Buy Now không tự hoàn tất Buy Now; cần xác nhận hành động mua ngay.
+Lưu ý nghiệp vụ: Bước giá tối thiểu là 5% Starting Price, làm tròn mệnh giá theo quy tắc nghiệp vụ.
+17. Sử dụng Buy Now
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Lot đang mở, có Buy Now, Buyer đủ điều kiện cọc
+Lot đóng ngay khi giao dịch Buy Now hợp lệ được chấp nhận
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Kiểm tra Lot có nút Mua ngay (Buy Now) [DỰ KIẾN].
+Đọc chính xác giá Buy Now và các khoản liên quan.
+Đảm bảo đã đáp ứng tiền cọc tham gia Lot.
+Chọn Buy Now và xác nhận lại trên màn hình xác nhận.
+Kiểm tra kết quả: chỉ người có giao dịch hợp lệ được hệ thống chấp nhận trước mới mua thành công.
+Tình huống cần lưu ý:
+Hai Buyer thao tác cùng lúc: chỉ một giao dịch được chấp nhận.
+Mở hộp thoại Buy Now không giữ chỗ sản phẩm.
+Nếu Lot đã đóng, không thể Buy Now.
+18. Kết thúc đấu giá, hoàn cọc và thanh toán Winner
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Lot đã kết thúc
+Hoàn cọc cho người thua; Winner thanh toán đúng hạn hoặc bị xử lý
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Lịch sử đấu giá/Chi tiết Lot [DỰ KIẾN].
+Nếu Lot không đạt Reserve Price, xem trạng thái Unsold và hoàn cọc.
+Nếu không thắng, kiểm tra cọc được hoàn về Available Balance.
+Nếu thắng, kiểm tra số tiền còn lại sau khi trừ cọc và hạn thanh toán 24 giờ.
+Hoàn tất thanh toán theo phương thức được hệ thống hỗ trợ; theo dõi đơn và GHN.
+Tình huống cần lưu ý:
+Winner không trả trong 24 giờ do lỗi của mình: mất cọc, trừ 20 điểm Buyer Reputation, cọc chia 70% Seller/30% Nexus.
+Lỗi do Nexus/nhà cung cấp thanh toán không mặc nhiên bị coi là Buyer bỏ thanh toán.
+Trao quyền thắng cho người đứng thứ hai chưa được chốt.
+19. Kiểm tra ví, tiền cọc và lịch sử
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Buyer
+Có giao dịch ví/đấu giá
+Hiểu số dư khả dụng và trạng thái hoàn cọc
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Số dư tài khoản/Ví [DỰ KIẾN].
+Phân biệt số dư khả dụng với khoản cọc đang giữ.
+Xem lịch sử trừ cọc khi tham gia Lot.
+Khi Lot kết thúc, đối chiếu các khoản hoàn cọc thua/Unsold.
+Nếu thắng, đối chiếu khoản cọc được trừ vào giá phải thanh toán.
+Tình huống cần lưu ý:
+Không được hoàn cọc hai lần cho cùng giao dịch.
+Số dư hiển thị không có nghĩa là có thể rút về ngân hàng nếu chức năng rút tiền chưa được triển khai.
+PHẦN C. HƯỚNG DẪN SELLER
+20. Đăng ký quyền Seller và xác minh danh tính
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Người dùng đã đăng ký
+Email verified; có giấy tờ/dữ liệu xác minh phù hợp
+Được cấp quyền Seller khi xác minh hợp lệ
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Đăng nhập tài khoản và mở khu vực trở thành Seller [DỰ KIẾN].
+Đọc điều kiện và chuẩn bị dữ liệu xác minh danh tính.
+Gửi thông tin theo quy trình eKYC hoặc luồng xác minh đang được triển khai.
+Theo dõi kết quả; nếu được chấp nhận, mở khu vực Seller.
+Tình huống cần lưu ý:
+Thông tin không khớp hoặc trùng danh tính: có thể bị yêu cầu xác minh lại.
+eKYC tự động là hướng dự kiến; màn hình, nhà cung cấp và các ngoại lệ chưa chốt.
+21. Sơ đồ thêm sản phẩm và kiểm duyệt
+Hình 6. Hai luồng tạo sản phẩm và kiểm duyệt
+22. Thêm hàng bán trực tiếp
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Có quyền Seller
+Sản phẩm chờ duyệt và được bán sau khi duyệt
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Kho hàng bán trực tiếp [DỰ KIẾN] và chọn Thêm sản phẩm.
+Bước 1: tải ảnh sản phẩm rõ nét; chọn ảnh đại diện nếu có.
+Nhập tên sản phẩm và chọn danh mục có sẵn của hệ thống.
+Nhập brand nếu có; điền số lượng hàng có thể cung cấp.
+Nhập mô tả bắt buộc; với hàng đã qua sử dụng, điền condition/tình trạng phù hợp.
+Kiểm tra thông tin; gửi duyệt và theo dõi kết quả.
+Nếu Staff trả hồ sơ, đọc lý do, sửa thông tin và gửi lại.
+Tình huống cần lưu ý:
+Không gửi được khi thiếu mô tả hoặc trường bắt buộc.
+Danh mục sai hoặc brand/serial không đáng tin cậy có thể bị trả hồ sơ.
+Nếu nhập serial, quantity mặc định 1.
+Số ký tự tối thiểu/tối đa mô tả CHƯA CHỐT.
+23. Thêm hàng ký gửi đấu giá
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Có quyền Seller và hàng đủ điều kiện ký gửi
+Hồ sơ được Staff thẩm định và đưa vào lịch đấu nếu đạt
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Chọn Kho hàng ký gửi đấu giá [DỰ KIẾN].
+Tải ảnh; nhập tên, danh mục, mô tả bắt buộc và tình trạng bắt buộc.
+Cung cấp các thông tin, hình ảnh/bằng chứng khác nếu được yêu cầu.
+Chọn hình thức ký gửi theo luồng Nexus hỗ trợ: Seller giữ hàng hoặc giao hàng vật lý cho Nexus.
+Gửi hồ sơ chờ duyệt và thẩm định.
+Theo dõi Starting Price, Reserve Price, bước giá và lịch đấu do Staff phụ trách.
+Tình huống cần lưu ý:
+Không tự thiết lập lịch quá sát thời điểm duyệt.
+Không có Reserve Price thì Lot không được công bố.
+Seller xác nhận giá cuối do Staff đề xuất là điểm CHƯA CHỐT.
+24. Quản lý tồn kho và tạm ngừng bán
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Có sản phẩm đã duyệt
+Sản phẩm tạm ngừng bán hoặc được tiếp tục bán theo tình trạng thực
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Kho hàng và chọn sản phẩm bán trực tiếp.
+Xem Available, Reserved và Sold nếu hệ thống hiển thị các trường này.
+Khi hết hàng ở kênh khác, chọn Tạm ngừng bán [DỰ KIẾN] và nêu lý do.
+Khi có hàng trở lại, kiểm tra số lượng và gửi yêu cầu cập nhật nếu quy trình yêu cầu kiểm duyệt.
+Kiểm tra rằng Buyer không thể đặt thêm khi sản phẩm đang pause hoặc Available bằng 0.
+Tình huống cần lưu ý:
+Không tự đặt tình trạng hết hàng chỉ để che đơn đã đặt; phải xử lý đơn tồn.
+Không chỉnh sửa số lượng đang bị giữ cho đơn đã tạo.
+Quy tắc duyệt lại khi tăng số lượng hàng đã đăng CHƯA CHỐT.
+25. Seller xác nhận hoặc từ chối đơn bán trực tiếp
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Có đơn mới chờ xử lý
+Đơn được xác nhận để chuẩn bị giao hoặc từ chối hợp lệ
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở Đơn hàng cần xử lý [DỰ KIẾN].
+Kiểm tra sản phẩm, số lượng, địa chỉ, phương thức thanh toán và trạng thái trả tiền.
+Nếu đủ hàng, chọn Xác nhận; chuyển sang chuẩn bị hàng.
+Nếu không thể đáp ứng, chọn Từ chối, nhập lý do cụ thể.
+Theo dõi hoàn tiền mô phỏng cho đơn VNPAY đã thanh toán; COD chưa thu không hoàn.
+Tình huống cần lưu ý:
+Không được coi VNPAY failed là paid.
+Tự xác nhận sau 30 phút là đề xuất CHƯA CHỐT, không dựa vào chức năng này.
+26. Tạo vận đơn và bàn giao GHN
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Đơn đã xác nhận hoặc đơn thắng đấu giá đã thanh toán
+GHN xác nhận nhận hàng thực tế
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Đóng gói sản phẩm đúng mô tả và số lượng.
+Mở Chi tiết đơn, kiểm tra thông tin nhận hàng.
+Tạo vận đơn GHN theo luồng tích hợp [DỰ KIẾN].
+Bàn giao hàng cho GHN và chờ GHN xác nhận đã nhận.
+Theo dõi tracking, giao thành công và thời gian hậu mãi.
+Tình huống cần lưu ý:
+Cần bàn giao thông thường trong 48 giờ, tối đa 72 giờ; 48 giờ cảnh báo, 72 giờ xử lý hủy/hoàn tiền và uy tín.
+Chỉ tạo mã vận đơn không có nghĩa đã giao hàng.
+Với ký gửi vật lý tại Nexus, Nexus bàn giao thay Seller.
+27. Xử lý yêu cầu hủy của Buyer
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Buyer yêu cầu trước khi GHN nhận hàng
+Duyệt hủy hoặc từ chối có lý do
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở yêu cầu hủy đang chờ trong đơn.
+Đọc lý do Buyer, kiểm tra trạng thái đóng gói và GHN.
+Chọn Đồng ý nếu lý do hợp lệ và có thể hủy trước bàn giao.
+Nếu từ chối, ghi lý do rõ ràng và tiếp tục đơn.
+Khi đồng ý, kiểm tra đơn hủy, hoàn tiền prepaid và không trừ uy tín hai bên.
+Tình huống cần lưu ý:
+Không dùng luồng này khi GHN đã nhận hàng.
+Cần xử lý xung đột giữa yêu cầu hủy đang chờ và thao tác bàn giao [ĐỀ XUẤT khóa bàn giao].
+28. Theo dõi Auction và doanh thu
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Seller
+Có Lot được duyệt hoặc đơn đã giao
+Nắm lịch đấu, kết quả Lot và điều kiện giải ngân
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở khu vực Đấu giá [DỰ KIẾN], xem Lot sắp diễn ra, đang hoạt động, đã kết thúc.
+Theo dõi giá hiện tại, số lượt Bid và kết quả Winner/Unsold.
+Khi có Winner, theo dõi hạn thanh toán 24 giờ.
+Nếu bán thành công, theo dõi GHN giao hàng và thời gian giữ tiền 7 ngày.
+Kiểm tra doanh thu được phép giải ngân sau khi không có yêu cầu hậu mãi đang xử lý.
+Tình huống cần lưu ý:
+Lot Unsold không được tính là đơn đã bán.
+Đang có Return & Refund Request: chưa giải ngân.
+Hàng ký gửi vật lý do Nexus chịu trách nhiệm bàn giao.
+PHẦN D. HƯỚNG DẪN STAFF / CSKH / ADMIN
+29. Staff kiểm duyệt sản phẩm
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Staff có quyền kiểm duyệt
+Có hồ sơ chờ duyệt
+Duyệt hoặc trả hồ sơ kèm lý do
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở danh sách Chờ kiểm duyệt [DỰ KIẾN].
+Xem ảnh, tên, danh mục, brand, mô tả, tình trạng, quantity và serial nếu có.
+Đối chiếu sự phù hợp của thông tin và bằng chứng.
+Chọn Duyệt hoặc Trả về/Từ chối, nhập lý do chi tiết.
+Kiểm tra Seller nhận thông báo và sản phẩm chỉ hiển thị khi đủ điều kiện.
+Tình huống cần lưu ý:
+Sai danh mục: trả về toàn bộ hồ sơ, không tự xác nhận danh mục Seller chọn.
+Brand khả nghi/serial trùng cần kiểm tra theo ngữ cảnh sản phẩm.
+Staff không tự ý thay đổi quy tắc số lượng đã được hệ thống giữ cho đơn.
+30. Staff thẩm định và lập lịch Lot
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Staff được phân quyền Auction
+Hàng ký gửi đủ thông tin
+Lot có giá, bước giá, Reserve và lịch hợp lệ
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở hồ sơ ký gửi đã được chấp nhận.
+Đánh giá sản phẩm và mức giá Seller kỳ vọng.
+Thiết lập Starting Price, Reserve Price bắt buộc, bước giá và Buy Now nếu áp dụng.
+Thiết lập thời điểm bắt đầu/kết thúc đủ thời gian vận hành, kiểm tra lịch.
+Công bố theo quyền được cấp; thông báo Seller.
+Tình huống cần lưu ý:
+Không công bố Lot thiếu Reserve Price.
+Seller xác nhận giá cuối là đề xuất chưa chốt.
+Không dùng lịch do Seller tùy ý đặt quá gần hiện tại khi Staff chưa thể duyệt.
+31. CSKH xử lý Return & Refund
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Staff/CSKH được phân quyền
+Có yêu cầu được Buyer gửi đúng hạn
+Yêu cầu được duyệt/từ chối, tiền giữ/hoàn đúng trạng thái
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở danh sách yêu cầu đang chờ [DỰ KIẾN].
+Kiểm tra ngày GHN giao thành công và thời điểm Buyer gửi yêu cầu.
+Đọc lý do, mô tả, ảnh; đối chiếu thông tin sản phẩm và đơn.
+Duyệt hoặc từ chối, ghi lý do và thông báo Buyer/Seller.
+Nếu duyệt, hướng dẫn Buyer trả hàng và theo dõi chứng từ.
+Khi xác nhận hàng trả về, xử lý hoàn tiền demo và đóng yêu cầu.
+Nếu từ chối, cập nhật trạng thái để tiếp tục xét giải ngân theo chính sách.
+Tình huống cần lưu ý:
+Yêu cầu gửi ngày thứ 6 nhưng xử lý ngày thứ 9 vẫn hợp lệ.
+Không giải ngân khi yêu cầu còn đang xử lý.
+Phí trả hàng CHƯA CHỐT; Staff cần có hướng dẫn xử lý từng trường hợp.
+32. Admin giám sát tài khoản và chính sách
+Đối tượng
+Điều kiện trước khi thực hiện
+Kết quả mong đợi
+Admin
+Có quyền quản trị hợp lệ
+Kiểm soát cấu hình, phân quyền và báo cáo vận hành
+Các bước thao tác [DỰ KIẾN tên nút/menu]:
+Mở khu vực Quản trị [DỰ KIẾN].
+Kiểm tra danh sách tài khoản, Seller, quyền truy cập và các thông báo vi phạm.
+Quản lý danh mục hệ thống theo quy trình phê duyệt.
+Xem log kiểm duyệt, giao dịch, yêu cầu hoàn tiền và thay đổi trạng thái.
+Kiểm tra các trường hợp điểm uy tín bị điều chỉnh và lý do.
+Tình huống cần lưu ý:
+Ngưỡng tự động hạn chế tài khoản theo điểm uy tín CHƯA CHỐT.
+Không sửa thủ công kết quả đấu giá, giao dịch hay giải ngân nếu chưa có quyền/quy tắc rõ ràng.
+PHẦN E. SƠ ĐỒ TRẠNG THÁI, SỰ CỐ VÀ FAQ
+33. Sơ đồ thời gian sau giao hàng
+Hình 7. Điều kiện giữ tiền và giải ngân sau giao thành công
+34. Bảng tra cứu trạng thái
+Đối tượng
+Trạng thái minh họa
+Ý nghĩa
+Sản phẩm
+Chờ duyệt / Được duyệt / Trả về / Tạm ngừng
+Chỉ sản phẩm đủ điều kiện mới được giao dịch
+Đơn hàng
+Chờ Seller / Đã xác nhận / Đang giao / Đã giao / Hủy
+Không đồng nhất trạng thái đơn với thanh toán
+Thanh toán
+Chưa thanh toán / Đã thanh toán / Đang giữ / Hoàn tiền / Đã giải ngân
+Tách khỏi trạng thái vận chuyển
+Auction Lot
+Sắp diễn ra / Đang mở / Kết thúc / Unsold
+Unsold không phải Cancelled
+Yêu cầu hậu mãi
+Đang chờ / Duyệt / Từ chối / Đã hoàn tiền
+Đang xử lý sẽ chặn giải ngân
+35. Tình huống lỗi và cách tự xử lý
+Tình huống
+Bạn nên làm gì
+OTP không tới
+Kiểm tra email và thư rác; đợi thời gian gửi lại; không chia sẻ OTP.
+Không thể đặt hàng
+Kiểm tra số lượng, trạng thái pause và địa chỉ.
+Thanh toán VNPAY thất bại
+Kiểm tra trạng thái đơn trước khi thử lại, tránh thanh toán trùng.
+Không đặt được Bid
+Kiểm tra cọc, Lot còn mở, Minimum Valid Bid và mệnh giá.
+Giá Bid vừa đặt bị vượt
+Đặt lại mức hợp lệ nếu Lot còn mở; không có auto-bid.
+Không nhận được hoàn cọc
+Kiểm tra Lot đã kết thúc và Available Balance; liên hệ CSKH kèm mã Lot.
+Seller đã tạo vận đơn nhưng GHN chưa giao
+Kiểm tra GHN đã nhận hàng hay chưa; tạo nhãn không tính là bàn giao.
+Không thấy nút trả hàng
+Kiểm tra hạn 7 ngày và trạng thái giao thành công; liên hệ CSKH nếu có sai lệch.
+Seller không phản hồi yêu cầu hủy
+Kiểm tra trạng thái và liên hệ CSKH; tự xác nhận 30 phút chưa chốt.
+Đang khiếu nại mà Seller được giải ngân
+Báo ngay CSKH kèm mã yêu cầu; yêu cầu hợp lệ phải chặn giải ngân.
+36. Câu hỏi thường gặp
+Hỏi: Có thể mua ngay hàng đấu giá không?
+Đáp: Chỉ khi Lot có Buy Now; phải xác nhận mua ngay và đáp ứng tiền cọc.
+Hỏi: Bid cao hơn Buy Now có tự mua không?
+Đáp: Không. Cần thao tác xác nhận Buy Now.
+Hỏi: Tôi thua đấu giá có mất cọc không?
+Đáp: Không; cọc hoàn về Available Balance khi Lot kết thúc.
+Hỏi: Lot không đạt Reserve Price thì sao?
+Đáp: Lot Unsold; tất cả tiền cọc được hoàn.
+Hỏi: Thắng đấu giá mà không trả tiền?
+Đáp: Nếu lỗi do Buyer và quá 24 giờ, cọc bị tịch thu, trừ 20 điểm.
+Hỏi: Tôi có thể trả hàng vì đổi ý?
+Đáp: Không. Chỉ các lý do hợp lệ về sai hàng, sai mô tả, lỗi, thiếu hàng/phụ kiện.
+Hỏi: Ngày thứ 7 tôi gửi khiếu nại có được không?
+Đáp: Được nếu gửi trong hạn; Staff có thể xử lý sau đó.
+Hỏi: Đơn COD đã hủy có được hoàn tiền?
+Đáp: Nếu chưa thanh toán COD thì không có khoản để hoàn.
+Hỏi: Seller có thể chuyển hàng bán sang đấu giá?
+Đáp: Không trong MVP; hai kho được quản lý tách biệt.
+Hỏi: Sản phẩm vừa đăng có bán ngay?
+Đáp: Không; cần được kiểm duyệt.
+Hỏi: Sau khi giao thành công, Seller nhận tiền ngay?
+Đáp: Không; thông thường Nexus giữ 7 ngày và không có tranh chấp hợp lệ.
+Hỏi: Có thể rút ví Nexus ra ngân hàng?
+Đáp: Chưa có quyết định/tính năng rút tiền được xác nhận; không nên suy đoán.
+37. Danh sách kiểm tra nhanh trước giao dịch
+Buyer: đọc kỹ ảnh/mô tả/tình trạng, kiểm tra tổng tiền, phương thức thanh toán và địa chỉ.
+Buyer Auction: kiểm tra cọc, Minimum Valid Bid, Reserve/Buy Now và hạn 24 giờ nếu thắng.
+Seller: bảo đảm số lượng thực tế, phản hồi đơn, bàn giao GHN đúng hạn.
+Staff: ghi rõ lý do duyệt/từ chối, kiểm tra yêu cầu hậu mãi trước giải ngân.
+Admin: kiểm soát phân quyền và log, không tự đặt quy tắc chưa được phê duyệt.
+38. Các nội dung cần cập nhật khi triển khai UI thực tế
+Tên menu, nút, ảnh chụp màn hình thực tế, đường dẫn và vị trí thao tác.
+Các ngưỡng OTP và giới hạn mô tả sản phẩm.
+Tự xác nhận đơn Seller sau 30 phút.
+Người chịu phí vận chuyển trả hàng và hạn gửi hàng trả về.
+Ngưỡng điểm uy tín hạn chế tài khoản; chính sách Seller hủy đơn.
+Quy trình xử lý Winner không thanh toán và có/không mời bidder kế tiếp.
+Tích hợp GHN/VNPAY sandbox đã hoàn thiện ở mức nào và trạng thái nào là demo.
+KẾT THÚC TÀI LIỆU — Tài liệu hướng dẫn được tổ chức theo vai trò và theo hành trình người dùng. Các sơ đồ là minh họa nghiệp vụ, không phải ảnh chụp giao diện Nexus.

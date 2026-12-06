@@ -1,0 +1,14 @@
+name: torii
+services:
+  torii-postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: torii_db
+      POSTGRES_USER: torii_app
+      POSTGRES_PASSWORD: ${TORII_DB_PASSWORD:?Set TORII_DB_PASSWORD}
+    ports:
+      - '127.0.0.1:5544:5432'
+    volumes:
+      - torii-postgres-data:/var/lib/postgresql/data
+volumes:
+  torii-postgres-data:

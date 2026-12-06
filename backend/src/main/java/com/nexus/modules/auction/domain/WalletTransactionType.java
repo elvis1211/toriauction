@@ -1,0 +1,17 @@
+package com.nexus.modules.auction.domain;
+
+/**
+ * Loại giao dịch ví điện tử Akatsuki v0.6:
+ * TOPUP, DEPOSIT_LOCK, DEPOSIT_RELEASE, DEPOSIT_APPLIED,
+ * DEPOSIT_FORFEIT_SELLER, DEPOSIT_FORFEIT_PLATFORM, SETTLEMENT_PAYOUT, REFUND
+ */
+public enum WalletTransactionType {
+    TOPUP,
+    DEPOSIT_LOCK,
+    DEPOSIT_RELEASE,
+    DEPOSIT_APPLIED,
+    DEPOSIT_FORFEIT_SELLER,
+    DEPOSIT_FORFEIT_PLATFORM,
+    SETTLEMENT_PAYOUT,
+    REFUND
+}

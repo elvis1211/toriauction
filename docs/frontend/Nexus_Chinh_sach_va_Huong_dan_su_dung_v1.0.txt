@@ -1,0 +1,260 @@
+NEXUS
+CHÍNH SÁCH HỆ THỐNG & HƯỚNG DẪN SỬ DỤNG
+Phiên bản 1.0  |  02/11/2026  |  Tài liệu nghiệp vụ độc lập dành cho MVP sinh viên
+Nguồn: các quyết định do chủ dự án trao đổi và xác nhận. Không sử dụng tài liệu 7 Sprint hay nội dung mã nguồn. Đây là chính sách thiết kế, không phải cam kết tính năng đã triển khai.
+Nhãn
+Ý nghĩa
+ĐÃ CHỐT
+Chính sách đã được thống nhất trong thảo luận
+ĐỀ XUẤT
+Quy trình hướng dẫn hoặc điều kiện cần xác nhận trước khi triển khai
+CHƯA CHỐT
+Chưa có quyết định nghiệp vụ cuối cùng
+PHẦN I — CHÍNH SÁCH HỆ THỐNG
+1. Mục đích, phạm vi và vai trò
+Nexus là nền tảng mua bán giá cố định và đấu giá theo thời gian. Phạm vi ban đầu tại Việt Nam; giao diện hiển thị bằng tiếng Việt. Đối tượng gồm Buyer, Seller, Staff/CSKH, Admin. GHN dùng cho vận chuyển; VNPAY sandbox phục vụ thử nghiệm thanh toán.
+Buyer mua hàng, tham gia đấu giá, theo dõi đơn và yêu cầu hậu mãi.
+Seller đăng sản phẩm, quản lý kho, xử lý đơn và bàn giao hàng.
+Staff/CSKH kiểm duyệt và giải quyết khiếu nại thủ công.
+Admin quản lý quyền và giám sát vận hành.
+2. Đăng ký, email và quyền Seller
+Mã
+Chính sách
+Trạng thái
+POL-ACC-01
+Đăng ký phải xác minh email bằng mã OTP trước khi kích hoạt tài khoản.
+ĐÃ CHỐT
+POL-ACC-02
+Email đã xác minh không được đăng ký trùng.
+ĐÃ CHỐT
+POL-ACC-03
+OTP 6 số, hết hạn 5 phút, gửi lại sau 60 giây; OTP mới vô hiệu mã cũ.
+ĐỀ XUẤT
+POL-ACC-04
+Quyền Seller được cấp khi đáp ứng điều kiện xác minh danh tính.
+ĐÃ CHỐT
+POL-ACC-05
+eKYC tự động và xử lý trùng danh tính là hướng triển khai; cách tích hợp chưa xác nhận.
+CHƯA CHỐT
+3. Đăng sản phẩm và quản lý kho
+[ĐÃ CHỐT] Nexus có kho bán trực tiếp và kho ký gửi đấu giá riêng; không chuyển sản phẩm giữa hai kho trong MVP.
+[ĐÃ CHỐT] Sản phẩm mới phải được kiểm duyệt trước khi đăng bán/đấu giá.
+[ĐÃ CHỐT] Danh mục do hệ thống quản lý; Seller chọn danh mục; Staff có thể trả hồ sơ khi không phù hợp.
+[ĐÃ CHỐT] Hàng bán trực tiếp cần tên, ảnh, danh mục, số lượng, mô tả bắt buộc; brand tùy chọn, tình trạng nếu phù hợp.
+[ĐÃ CHỐT] Hàng ký gửi đấu giá bắt buộc có mô tả và tình trạng; có ảnh minh họa.
+[ĐÃ CHỐT] Serial không bắt buộc; nếu nhập serial thì số lượng mặc định là 1.
+[ĐÃ CHỐT] Seller có thể tạm ngừng bán khi không còn hàng thực tế; không được bán vượt Available Stock.
+[ĐỀ XUẤT] Những thay đổi quan trọng của sản phẩm đã duyệt cần kiểm duyệt lại.
+4. Chính sách mua hàng giá cố định
+Mã
+Chính sách
+Trạng thái
+POL-FP-01
+Buyer được chọn COD hoặc VNPAY sandbox.
+ĐÃ CHỐT
+POL-FP-02
+VNPAY: thanh toán lúc đặt hàng; COD: thanh toán lúc nhận hàng.
+ĐÃ CHỐT
+POL-FP-03
+Seller có quyền xác nhận hoặc từ chối đơn, phải nêu lý do khi từ chối.
+ĐÃ CHỐT
+POL-FP-04
+Tự động xác nhận sau 30 phút nếu Seller không phản hồi.
+CHƯA CHỐT
+POL-FP-05
+Hệ thống quản lý số lượng Available và Reserved để không bán vượt tồn kho.
+ĐÃ CHỐT
+POL-FP-06
+Giữ tạm hàng từ lúc bắt đầu Checkout.
+ĐỀ XUẤT
+5. Chính sách hủy đơn
+[ĐÃ CHỐT] Buyer có thể gửi yêu cầu hủy kèm lý do trước khi GHN xác nhận đã nhận hàng.
+[ĐÃ CHỐT] Seller xét duyệt và có thể chấp nhận hoặc từ chối yêu cầu, căn cứ vào lý do và tình trạng chuẩn bị hàng.
+[ĐÃ CHỐT] Nếu Seller đồng ý hủy hợp lệ, không trừ điểm uy tín của Buyer hoặc Seller.
+[ĐÃ CHỐT] Đơn đã thanh toán online được hoàn đủ tiền; COD chưa thu tiền không cần hoàn.
+[ĐÃ CHỐT] Sau khi GHN đã nhận hàng, không dùng quy trình hủy thông thường; áp dụng chính sách hậu mãi nếu có căn cứ.
+[ĐỀ XUẤT] Khi yêu cầu hủy đang chờ xử lý, hệ thống không cho xác nhận bàn giao hàng để tránh xung đột.
+[ĐỀ XUẤT] Seller có thể tự hủy trước bàn giao kèm lý do; xử lý điểm uy tín nếu lỗi thuộc Seller.
+6. Chính sách vận chuyển
+[ĐÃ CHỐT] Nexus tích hợp GHN API để tạo vận đơn và cập nhật trạng thái.
+[ĐÃ CHỐT] Seller cần bàn giao trong 48 giờ thông thường, tối đa 72 giờ kể từ mốc xử lý đơn tương ứng.
+[ĐÃ CHỐT] Mốc 48 giờ dùng để cảnh báo; quá 72 giờ chưa bàn giao thực tế thì hủy/hoàn tiền và xử lý vi phạm phù hợp.
+[ĐÃ CHỐT] Chỉ tính đã bàn giao khi GHN thực tế nhận hàng; tạo mã vận đơn không đủ.
+[ĐÃ CHỐT] Với hàng ký gửi vật lý đã nằm tại Nexus, Nexus chịu trách nhiệm bàn giao thay Seller.
+7. Chính sách đấu giá
+Mã
+Chính sách
+Trạng thái
+POL-AUC-01
+MVP: một Auction Event có một Auction Lot.
+ĐÃ CHỐT
+POL-AUC-02
+Chỉ Manual Bid, không Auto/Proxy Bid.
+ĐÃ CHỐT
+POL-AUC-03
+Reserve Price bắt buộc, Buy Now Price tùy chọn.
+ĐÃ CHỐT
+POL-AUC-04
+Buyer cọc 10% Starting Price để tham gia đấu giá hoặc Buy Now.
+ĐÃ CHỐT
+POL-AUC-05
+Bước tăng giá tối thiểu 5% Starting Price; gợi ý 5/10/15% và nhập tùy chỉnh.
+ĐÃ CHỐT
+POL-AUC-06
+Làm tròn theo mệnh giá 1.000đ khi bước 5% dưới 10.000đ, còn lại 10.000đ.
+ĐÃ CHỐT
+POL-AUC-07
+Bid hợp lệ trong 10 phút cuối cộng 3 phút vào deadline hiện tại.
+ĐÃ CHỐT
+POL-AUC-08
+Buy Now hợp lệ đóng Lot ngay ở đúng Buy Now Price; xác nhận trước khi mua.
+ĐÃ CHỐT
+POL-AUC-09
+Không đạt Reserve Price: Unsold, hoàn toàn bộ tiền cọc.
+ĐÃ CHỐT
+POL-AUC-10
+Winner có 24 giờ thanh toán; tiền cọc được khấu trừ.
+ĐÃ CHỐT
+POL-AUC-11
+Buyer thua được hoàn cọc về Available Balance khi Lot kết thúc.
+ĐÃ CHỐT
+POL-AUC-12
+Winner không thanh toán do lỗi cá nhân: mất cọc, -20 điểm uy tín.
+ĐÃ CHỐT
+POL-AUC-13
+Cọc bị tịch thu chia 70% Seller / 30% Nexus.
+ĐÃ CHỐT
+POL-AUC-14
+Lỗi Nexus/nhà cung cấp thanh toán không được tính là Buyer bỏ thanh toán.
+ĐÃ CHỐT
+[CHƯA CHỐT] Cách xử lý Lot sau khi Winner không thanh toán: đóng Lot hay trao cơ hội cho người trả giá kế tiếp. MVP có thể chọn đóng Lot để đơn giản.
+8. Chính sách trả hàng và hoàn tiền trong 7 ngày
+[ĐÃ CHỐT] Buyer được gửi Return & Refund Request trong 7 ngày kể từ khi GHN xác nhận giao thành công.
+[ĐÃ CHỐT] Lý do hợp lệ: sai sản phẩm, sai mô tả/tình trạng, hư hỏng/lỗi, thiếu hàng hoặc phụ kiện đã cam kết.
+[ĐÃ CHỐT] Không nhận trả hàng chỉ vì Buyer đổi ý, không thích hoặc đặt nhầm sau khi đã nhận.
+[ĐÃ CHỐT] Buyer cung cấp lý do, mô tả và ảnh bằng chứng; Staff/CSKH xét duyệt thủ công.
+[ĐÃ CHỐT] Có yêu cầu đang xử lý thì tạm dừng giải ngân cho Seller, kể cả khi đã quá ngày thứ 7.
+[ĐÃ CHỐT] Nếu duyệt, Buyer trả hàng; xác nhận hàng trả về rồi mới hoàn tiền. Nếu từ chối, Staff thông báo lý do.
+[CHƯA CHỐT] Bên chịu phí trả hàng và thời hạn gửi hàng trả về; MVP có thể để Staff quyết định từng trường hợp.
+9. Giữ tiền, giải ngân và trạng thái
+[ĐÃ CHỐT] Nexus giữ khoản thanh toán trong 7 ngày sau khi GHN xác nhận giao thành công, nếu không có yêu cầu hậu mãi đang xử lý thì đủ điều kiện giải ngân.
+[ĐÃ CHỐT] COD và VNPAY có thời điểm thu tiền khác nhau; VNPAY chỉ phục vụ sandbox/demo, hoàn tiền có thể mô phỏng.
+[ĐỀ XUẤT] Order Status, Payment Status, Shipping Status và Return Request Status quản lý tách biệt.
+[ĐỀ XUẤT] DELIVERED là giao thành công; COMPLETED là hết thời hạn khiếu nại và không có yêu cầu chờ; SETTLED là trạng thái thanh toán đã giải ngân.
+10. Chính sách điểm uy tín
+Sự kiện
+Điểm
+Trạng thái
+Khởi tạo Buyer Reputation và Seller Reputation
+100 điểm mỗi loại
+ĐÃ CHỐT
+Giao dịch hoàn tất thành công
++2
+ĐÃ CHỐT
+Hủy đơn sai quy định
+−10
+ĐÃ CHỐT
+Winner không thanh toán do lỗi bản thân
+−20
+ĐÃ CHỐT
+Seller không bàn giao nghiêm trọng
+−20
+ĐÃ CHỐT
+Vi phạm nghiêm trọng
+−30
+ĐÃ CHỐT
+Hủy theo yêu cầu Buyer được Seller duyệt hợp lệ
+0
+ĐÃ CHỐT
+[CHƯA CHỐT] Ngưỡng điểm tự động khóa/hạn chế quyền; không tự áp dụng ngưỡng chưa thống nhất.
+PHẦN II — HƯỚNG DẪN SỬ DỤNG HỆ THỐNG
+Các bước dưới đây mô tả thao tác dự kiến theo nghiệp vụ đã thiết kế, không khẳng định chính xác vị trí nút, tên menu hay màn hình của mã nguồn hiện tại. Khi UI hoàn tất, nên bổ sung ảnh chụp màn hình thực tế.
+11. Người dùng mới: đăng ký và đăng nhập
+Mở trang Đăng ký và nhập thông tin bắt buộc.
+Nhập email có thể nhận thư; gửi biểu mẫu đăng ký.
+Mở email và lấy OTP; nhập mã vào màn hình xác minh.
+Nếu mã sai/hết hạn, kiểm tra và yêu cầu gửi lại theo thời gian cho phép.
+Khi email được xác minh thành công, đăng nhập vào tài khoản.
+12. Buyer: mua hàng giá cố định
+Vào khu vực sản phẩm bán trực tiếp, tìm và chọn sản phẩm.
+Đọc mô tả, tình trạng, số lượng và giá; chọn số lượng mua.
+Vào Checkout, nhập địa chỉ nhận và chọn VNPAY (demo) hoặc COD.
+Nếu VNPAY, hoàn tất thanh toán trên môi trường thử nghiệm; nếu COD, xác nhận đặt hàng.
+Theo dõi trạng thái chờ Seller xác nhận, chuẩn bị hàng, GHN vận chuyển và giao thành công.
+Lưu ý: với VNPAY, thanh toán thất bại không được hiểu là đơn đã thanh toán; với COD, Buyer trả tiền khi nhận hàng.
+13. Buyer: yêu cầu hủy đơn
+Mở Chi tiết đơn hàng trước khi GHN nhận hàng.
+Chọn Yêu cầu hủy, nhập lý do cụ thể và gửi.
+Theo dõi kết quả Seller chấp nhận hoặc từ chối.
+Nếu được chấp nhận, đơn hủy; khoản VNPAY đã trả được hoàn theo luồng mô phỏng, COD chưa thu không hoàn.
+14. Buyer: gửi yêu cầu Trả hàng & Hoàn tiền
+Trong vòng 7 ngày từ khi giao thành công, mở Chi tiết đơn hàng.
+Chọn Trả hàng & Hoàn tiền, chọn lý do hợp lệ, viết mô tả và đính kèm ảnh.
+Gửi yêu cầu; theo dõi Staff/CSKH xét duyệt.
+Nếu được duyệt, thực hiện gửi trả hàng theo hướng dẫn của Staff.
+Sau khi hàng trả được xác nhận, theo dõi trạng thái hoàn tiền.
+Không hỗ trợ trả hàng chỉ vì đổi ý. Yêu cầu được gửi đúng hạn vẫn tiếp tục xử lý dù qua ngày thứ 7.
+15. Buyer: tham gia đấu giá
+Mở Lot đấu giá đang hoạt động và xem Starting Price, Reserve/Buy Now (nếu được hiển thị), thời gian kết thúc và bước giá tối thiểu.
+Đảm bảo có đủ tiền cọc 10% Starting Price và xác nhận tham gia.
+Nhập Manual Bid đáp ứng Minimum Valid Bid hoặc chọn mức gợi ý.
+Theo dõi giá cao nhất và thời gian kết thúc; bid hợp lệ trong 10 phút cuối sẽ kéo dài thêm 3 phút.
+Nếu thắng, hoàn tất thanh toán trong 24 giờ; nếu thua hoặc Lot Unsold, theo dõi hoàn cọc vào Available Balance.
+Nếu sử dụng Buy Now, Buyer phải xác nhận hành động mua; Lot kết thúc ngay khi giao dịch hợp lệ được chấp nhận.
+16. Seller: đăng sản phẩm bán trực tiếp
+Đăng nhập tài khoản đã có quyền Seller.
+Vào kho bán trực tiếp và chọn Thêm sản phẩm.
+Tải ảnh, nhập tên, danh mục, số lượng, mô tả bắt buộc; thêm brand và condition nếu phù hợp.
+Gửi hồ sơ để Staff kiểm duyệt.
+Theo dõi kết quả duyệt/trả về; khi được duyệt, quản lý trạng thái bán và tồn kho.
+17. Seller: đăng hàng ký gửi đấu giá
+Vào kho ký gửi đấu giá và chọn thêm hàng.
+Cung cấp ảnh, tên, mô tả bắt buộc, tình trạng bắt buộc và các thông tin cần thiết.
+Gửi hồ sơ; Staff kiểm duyệt, thẩm định và thiết lập thông số đấu giá.
+Theo dõi lịch đấu, Lot đang hoạt động và kết quả bán.
+18. Seller: xử lý đơn và yêu cầu hủy
+Mở danh sách đơn bán trực tiếp; xem phương thức COD/VNPAY và trạng thái thanh toán.
+Xác nhận đơn hoặc từ chối kèm lý do nếu không thể thực hiện.
+Chuẩn bị hàng, tạo vận đơn GHN và bàn giao trong thời hạn.
+Nếu Buyer gửi yêu cầu hủy trước bàn giao, xem lý do và chấp nhận hoặc từ chối.
+Theo dõi GHN giao hàng và trạng thái giải ngân.
+[CHƯA CHỐT] Tự xác nhận sau 30 phút không nên mô tả như chức năng đã triển khai cho đến khi có quyết định cuối.
+19. Staff/CSKH: kiểm duyệt và xử lý hậu mãi
+Mở danh sách sản phẩm chờ duyệt; kiểm tra thông tin và bằng chứng.
+Duyệt hoặc trả hồ sơ kèm lý do cụ thể.
+Đối với yêu cầu Return & Refund, kiểm tra thời hạn 7 ngày, lý do và hình ảnh.
+Chấp nhận hoặc từ chối yêu cầu, ghi rõ lý do; nếu duyệt, hướng dẫn Buyer trả hàng.
+Xác nhận kết quả trả hàng và cập nhật hoàn tiền mô phỏng; giữ tiền khi yêu cầu chưa kết thúc.
+20. Admin: quản lý và giám sát
+Quản lý danh mục, tài khoản và phân quyền theo chức năng được triển khai.
+Xem các giao dịch, trạng thái Order/Auction, khiếu nại và log xử lý.
+Không thay đổi thủ công kết quả Auction hoặc giải ngân nếu chưa có quy tắc phân quyền cho phép.
+PHẦN III — CÂU HỎI THƯỜNG GẶP & PHỤ LỤC
+21. FAQ
+Câu hỏi
+Trả lời
+Tôi đã thanh toán VNPAY nhưng Seller từ chối?
+Đơn được hủy hợp lệ và hoàn tiền theo quy trình demo.
+Tôi chọn COD có cần trả trước?
+Không, Buyer trả khi nhận hàng; riêng Auction cần cọc để tham gia Lot.
+Tôi đổi ý sau khi nhận hàng có trả được không?
+Không; chính sách chỉ chấp nhận lỗi hợp lệ.
+Buyer yêu cầu trả hàng ngày thứ 6 nhưng Staff xử lý ngày 9?
+Yêu cầu vẫn có hiệu lực, Nexus tiếp tục giữ tiền.
+Seller đã tạo vận đơn nhưng GHN chưa lấy hàng?
+Chưa tính là bàn giao hàng.
+Lot không đạt Reserve Price?
+Unsold và hoàn cọc cho các Buyer.
+Winner không thanh toán trong 24 giờ?
+Áp dụng chính sách tịch thu cọc nếu lỗi do Winner.
+Buyer hủy trước khi giao có bị trừ điểm không?
+Không, nếu Seller chấp nhận yêu cầu hợp lệ.
+22. Những điểm chưa chốt cần được cập nhật sau
+Tự động xác nhận đơn sau 30 phút.
+Chi tiết ngưỡng OTP (5 phút, 60 giây, 5 lần sai).
+Phí vận chuyển trả hàng và hạn trả hàng.
+Ngưỡng điểm uy tín bị hạn chế quyền.
+Cách xử lý Lot sau Winner không thanh toán.
+Điều kiện Seller phê duyệt phương án giá đấu giá do Staff thẩm định.
+Tên menu và ảnh chụp giao diện thật khi hoàn thiện sản phẩm.
+Tài liệu này mô tả chính sách thiết kế và hướng dẫn theo nghiệp vụ dự kiến. Khi triển khai, cần đối chiếu trạng thái thực tế và cập nhật phiên bản tài liệu.

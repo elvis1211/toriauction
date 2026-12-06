@@ -1,0 +1,452 @@
+/**
+ * TORII WASHI DESIGN SYSTEM — PHASE D (AUCTION MARKETPLACE & AUCTION DETAIL)
+ *
+ * Strictly scoped under [data-torii-theme="washi"].
+ * Visual source: Figma ZMAMK19tQTVTkEkBo3uNt6
+ *   - 1:5871 Auction Marketplace (/auctions)
+ *   - 1:6306 Auction Detail (/auctions/:id)
+ */
+
+/* ==========================================================================
+   1. AUCTION MARKETPLACE (/auctions) — FIGMA 1:5871
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-auction-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+}
+
+[data-torii-theme="washi"] .washi-auction-live-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: var(--washi-radius-xs);
+  background: var(--washi-vermilion-soft);
+  border: 1px solid var(--washi-vermilion-border);
+  color: var(--washi-vermilion);
+  font-family: var(--font-washi-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+[data-torii-theme="washi"] .washi-auction-telemetry {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 12px 18px;
+  box-shadow: var(--washi-shadow-xs);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .washi-auction-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+[data-torii-theme="washi"] .washi-auction-metric-value {
+  font-family: var(--font-washi-mono);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--washi-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+[data-torii-theme="washi"] .washi-auction-metric-value.is-live {
+  color: var(--washi-vermilion);
+}
+
+[data-torii-theme="washi"] .washi-auction-divider {
+  width: 1px;
+  height: 30px;
+  background: var(--washi-border);
+}
+
+[data-torii-theme="washi"] .washi-auction-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+/* ==========================================================================
+   2. AUCTION DETAIL (/auctions/:id) — FIGMA 1:6306
+   ========================================================================== */
+
+[data-torii-theme="washi"] .washi-auction-detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+[data-torii-theme="washi"] .washi-auction-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-auction-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  max-height: 480px;
+  background: var(--washi-tray);
+  border: 1px solid var(--washi-border-subtle);
+  border-radius: var(--washi-radius-md);
+  overflow: hidden;
+  box-shadow: var(--washi-shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-torii-theme="washi"] .washi-auction-stage .auction-detail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+[data-torii-theme="washi"] .washi-auction-console {
+  background: var(--washi-card);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-md);
+  padding: 22px;
+  box-shadow: var(--washi-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+[data-torii-theme="washi"] .washi-auction-console .washi-btn,
+[data-torii-theme="washi"] .washi-auction-console .washi-buynow-btn {
+  white-space: normal;
+  text-align: center;
+  max-width: 100%;
+}
+
+[data-torii-theme="washi"] .washi-auction-left .washi-order-section-head h2 {
+  font-family: var(--font-washi-sans);
+  letter-spacing: -0.005em;
+  line-height: 1.35;
+}
+
+[data-torii-theme="washi"] .washi-auction-console-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+[data-torii-theme="washi"] .art-timer {
+  background: rgba(27, 28, 26, 0.92);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--washi-radius-sm);
+}
+
+[data-torii-theme="washi"] .art-timer.art-timer-inline {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  margin-bottom: 10px;
+  min-height: 32px;
+  box-sizing: border-box;
+  background: var(--washi-ink, #1b1c1a);
+  color: #ffffff;
+  border: 1px solid rgba(27, 28, 26, 0.12);
+}
+
+[data-torii-theme="washi"] .art-timer.art-timer-inline > span:first-child {
+  display: inline;
+  margin-bottom: 0;
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+[data-torii-theme="washi"] .art-timer.art-timer-inline .mono {
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+}
+
+[data-torii-theme="washi"] .art-timer > span:first-child,
+[data-torii-theme="washi"] .art-timer .mono {
+  color: #ffffff;
+}
+
+[data-torii-theme="washi"] .washi-auction-countdown-box {
+  background: var(--washi-warm);
+  border: 1px solid var(--washi-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+[data-torii-theme="washi"] .washi-auction-countdown-value {
+  font-family: var(--font-washi-mono);
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  font-weight: 700;
+  color: var(--washi-vermilion-hover);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+}
+
+[data-torii-theme="washi"] .washi-auction-price-box {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--washi-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+[data-torii-theme="washi"] .washi-auction-current-price {
+  font-family: var(--font-washi-mono);
+  font-size: clamp(1.6rem, 3.2vw, 2.1rem);
+  font-weight: 700;
+  color: var(--washi-vermilion-hover);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+[data-torii-theme="washi"] .washi-auction-price-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  font-family: var(--font-washi-mono);
+  font-size: 12px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-wallet-strip {
+  background: var(--washi-tray);
+  border-radius: var(--washi-radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-deposit-card {
+  background: var(--washi-gold-soft);
+  border: 1px solid var(--washi-gold-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #261900;
+}
+
+[data-torii-theme="washi"] .washi-deposit-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--washi-ink);
+}
+
+[data-torii-theme="washi"] .washi-bid-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+[data-torii-theme="washi"] .washi-bid-input {
+  width: 100%;
+  padding: 11px 14px !important;
+  background: var(--washi-warm) !important;
+  border: 1px solid var(--washi-border) !important;
+  border-radius: var(--washi-radius-sm) !important;
+  color: var(--washi-ink) !important;
+  font-family: var(--font-washi-mono) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  font-variant-numeric: tabular-nums;
+  margin: 0 !important;
+}
+
+[data-torii-theme="washi"] .washi-bid-input:focus {
+  outline: none;
+  background: var(--washi-card) !important;
+  border-color: var(--washi-vermilion) !important;
+  box-shadow: 0 0 0 3px rgba(148, 29, 23, 0.12) !important;
+}
+
+[data-torii-theme="washi"] .washi-quick-bid-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 8px;
+}
+
+[data-torii-theme="washi"] .washi-quick-bid-btn {
+  padding: 7px 10px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-border);
+  background: var(--washi-warm);
+  color: var(--washi-ink);
+  font-family: var(--font-washi-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-quick-bid-btn:hover:not(:disabled) {
+  border-color: var(--washi-vermilion);
+  background: var(--washi-vermilion-soft);
+  color: var(--washi-vermilion-hover);
+}
+
+[data-torii-theme="washi"] .washi-quick-bid-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] .washi-buynow-btn {
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: var(--washi-radius-sm);
+  border: 1px solid var(--washi-emerald-border);
+  background: var(--washi-emerald-soft);
+  color: var(--washi-emerald);
+  font-family: var(--font-washi-sans);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+[data-torii-theme="washi"] .washi-buynow-btn:hover:not(:disabled) {
+  background: var(--washi-emerald);
+  color: #ffffff;
+}
+
+[data-torii-theme="washi"] .washi-buynow-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+[data-torii-theme="washi"] .washi-winner-card {
+  background: var(--washi-emerald-soft);
+  border: 1px solid var(--washi-emerald-border);
+  border-radius: var(--washi-radius-sm);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+[data-torii-theme="washi"] .washi-winner-card input {
+  width: 100%;
+  padding: 9px 11px !important;
+  background: var(--washi-card) !important;
+  border: 1px solid var(--washi-border) !important;
+  border-radius: var(--washi-radius-sm) !important;
+  color: var(--washi-ink) !important;
+  font-size: 13.5px !important;
+  margin: 0 !important;
+}
+
+[data-torii-theme="washi"] .washi-bid-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+[data-torii-theme="washi"] .washi-bid-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  border-radius: var(--washi-radius-sm);
+  background: var(--washi-warm);
+  font-size: 13.5px;
+}
+
+[data-torii-theme="washi"] .washi-bid-row.is-leading {
+  background: var(--washi-emerald-soft);
+  border: 1px solid var(--washi-emerald-border);
+}
+
+[data-torii-theme="washi"] .washi-auction-trust-notes {
+  border-top: 1px solid var(--washi-border-subtle);
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--washi-ink-secondary);
+}
+
+[data-torii-theme="washi"] .washi-auction-trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   3. RESPONSIVE BREAKPOINTS (320px, 375px, 768px, 1024px, 1280px, 1920px)
+   ========================================================================== */
+
+@media (max-width: 399px) {
+  [data-torii-theme="washi"] .washi-auction-console {
+    padding: 16px;
+  }
+  [data-torii-theme="washi"] .washi-auction-left .washi-spec-row {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+}
+
+@media (min-width: 1024px) {
+  [data-torii-theme="washi"] .washi-auction-detail-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 28px;
+  }
+  [data-torii-theme="washi"] .washi-auction-left {
+    grid-column: 1 / span 7;
+  }
+  [data-torii-theme="washi"] .washi-auction-console {
+    grid-column: 8 / span 5;
+    position: sticky;
+    top: 100px;
+  }
+}

@@ -1,0 +1,27 @@
+# ==============================================================================
+# TORII HTTPS Production Profile Defaults (QA-3A Security Hardening)
+# Note: Production VNPay remains locked by PaymentServiceImpl (P0-1 OPEN)
+# and GHN Production create remains blocked unless explicitly authorized (P0-3).
+# Trusted reverse-proxy RemoteIpValve settings MUST be supplied by
+# infrastructure with exact verified ingress proxy CIDRs (do NOT trust all).
+# ==============================================================================
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+management:
+  endpoint:
+    health:
+      show-details: never
+
+nexus:
+  jwt:
+    cookie-secure: true
+  wallet:
+    allow-direct-topup: false
+
+torii:
+  test-carrier: false

@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #05070a;
+  color: #dfe7e0;
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-synthesis: none;
+}
+#world {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+}
+.veil {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    linear-gradient(#05070a9c, transparent 34%, transparent 68%, #05070ad9),
+    radial-gradient(ellipse at center, transparent 35%, #05070a9c);
+  z-index: 1;
+}
+header,
+footer {
+  position: fixed;
+  left: 5%;
+  right: 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 3;
+}
+header {
+  top: max(28px, env(safe-area-inset-top));
+}
+footer {
+  bottom: max(24px, env(safe-area-inset-bottom));
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  color: #aab4ad;
+}
+.brand {
+  font-size: 16px;
+  letter-spacing: 0.3em;
+  font-weight: 500;
+}
+.brand > span {
+  display: block;
+  font-size: 6px;
+  letter-spacing: 0.21em;
+  margin-top: 8px;
+  color: #9aa5a0;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+#skip {
+  border: 0;
+  background: none;
+  font-size: 10px;
+  padding: 12px 0;
+  color: #abb4af;
+}
+main {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  text-align: center;
+  padding-top: clamp(80px, 11vh, 125px);
+}
+.eyebrow {
+  font-size: 8px;
+  letter-spacing: 0.23em;
+  color: #b3bdb5;
+  margin: 0 0 16px;
+}
+h1 {
+  font-size: clamp(23px, 2.2vw, 31px);
+  font-weight: 300;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+  margin: 0;
+  text-shadow: 0 2px 20px #000;
+}
+.invitation {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 12%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.invitation p {
+  font-size: 11px;
+  color: #b5c0b8;
+  line-height: 1.8;
+  margin: 0 0 18px;
+  text-shadow: 0 1px 10px #000;
+}
+#enter {
+  pointer-events: auto;
+  display: flex;
+  gap: 44px;
+  align-items: center;
+  padding: 16px 25px;
+  border: 1px solid #ce77725e;
+  background: #3b151775;
+  backdrop-filter: blur(12px);
+  font-size: 12px;
+  transition:
+    background 0.3s,
+    border-color 0.3s,
+    transform 0.3s;
+}
+#enter:hover {
+  background: #9d2925a8;
+  border-color: #f2aea5;
+  transform: translateY(-2px);
+}
+#enter span {
+  font-size: 19px;
+  color: #f2b0a4;
+}
+.invitation small {
+  color: #8c9993;
+  font-size: 8px;
+  margin-top: 17px;
+  letter-spacing: 0.03em;
+}
+button:focus-visible {
+  outline: 2px solid #f5b0b6;
+  outline-offset: 6px;
+}
+#fallback {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 37%;
+  transform: translateX(-50%);
+  width: min(70vw, 480px);
+  height: 37%;
+}
+.no-webgl #fallback {
+  display: block;
+}
+.entering main h1,
+.entering .eyebrow,
+.entering .invitation,
+.entering header,
+.entering footer {
+  opacity: 0;
+  transition: opacity 0.7s;
+}
+.entering #world {
+  cursor: default;
+}
+.leaving {
+  opacity: 0;
+  transition: opacity 0.8s;
+}
+#enter:disabled {
+  cursor: default;
+}
+@media (max-width: 560px) {
+  main {
+    padding-top: 17vh;
+  }
+  h1 {
+    font-size: 25px;
+  }
+  .eyebrow {
+    font-size: 7px;
+    letter-spacing: 0.13em;
+  }
+  .invitation {
+    bottom: 13%;
+  }
+  .invitation p {
+    font-size: 10px;
+  }
+  footer {
+    font-size: 6px;
+    letter-spacing: 0.08em;
+  }
+  #skip {
+    font-size: 9px;
+  }
+  #enter {
+    padding: 14px 21px;
+  }
+  .brand {
+    font-size: 14px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,21 @@
+package com.nexus.modules.task.domain;
+
+/**
+ * Các loại nhiệm vụ phát sinh theo luồng nghiệp vụ Akatsuki v0.6
+ */
+public enum StaffTaskType {
+    SELLER_KYC_REVIEW,
+    PRODUCT_FIXED_REVIEW,
+    PRODUCT_CONSIGNMENT_REVIEW,
+    PRODUCT_REVISION_REVIEW,
+    ONLINE_APPRAISAL,
+    PREMIUM_APPRAISAL,
+    WAREHOUSE_RECEIVING,
+    PREMIUM_STUDIO_LOT,
+    AUCTION_SCHEDULING,
+    ORDER_DISPUTE,
+    RETURN_REVIEW,
+    WINNER_DEFAULT_REVIEW,
+    PAYMENT_RECONCILIATION,
+    PAYOUT_APPROVAL
+}
